@@ -1664,3 +1664,23 @@ linear-gradient(180deg,#EEF5FD 0%,#E3EEFB 50%,#EAF2FD 100%)}
 .sbar{background:rgba(255,255,255,.55)!important;-webkit-backdrop-filter:var(--gl-blur)!important;backdrop-filter:var(--gl-blur)!important;border-top:0!important;box-shadow:0 -10px 30px -18px rgba(25,66,140,.25)!important}
 .nmc{background:rgba(246,250,255,.82)!important;-webkit-backdrop-filter:var(--gl-blur);backdrop-filter:var(--gl-blur)}
 </style>
+<script>
+(function () {
+  var sent = {};
+  function tell(name) {
+    if (sent[name] || !window.fbq) return;
+    sent[name] = true;
+    fbq('track', name);
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('.buy');
+    if (b && b.id !== 'nmBtn') tell('InitiateCheckout');
+  }, true);
+  var ok = document.getElementById('nmOk');
+  var trap = document.getElementById('nmWeb');
+  if (!ok) return;
+  new MutationObserver(function () {
+    if (!ok.hidden && !(trap && trap.value)) tell('CompleteRegistration');
+  }).observe(ok, { attributes: true, attributeFilter: ['hidden'] });
+})();
+</script>
