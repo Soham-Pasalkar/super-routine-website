@@ -645,10 +645,9 @@ body{background:linear-gradient(180deg,#E9F2FB 0%,#DDEBF8 25%,#E9F2FB 50%,#DAE9F
   <div class="packs" role="group" aria-label="Choose your pack" id="packs"></div>
   <div class="buyrow"><div class="qty2" role="group" aria-label="Number of boxes, one box per month"><button type="button" id="qm" aria-label="One less">−</button><span id="qv" aria-live="polite">1</span><button type="button" id="qp" aria-label="One more">+</button></div><button class="buy" id="buyInline" type="button">Join the Waitlist</button></div>
   <p class="lnch">Launching February 2027</p>
-  <div class="dtl" aria-label="Delivery timeline"><div class="ds"><span class="dc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></span><b>Ordered</b></div><i class="dl1"></i><div class="ds"><span class="dc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17" cy="17.5" r="1.6"/></svg></span><b>Shipped</b></div><i class="dl1"></i><div class="ds"><span class="dc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-6 8 6v9H4z"/><path d="M10 20v-5h4v5"/></svg></span><b>Delivered</b></div></div>
-  <p class="qmax" id="qMax" hidden>Maximum 5 boxes per Super Routiner.</p>
-  <p class="dfree"><b>Free delivery</b> in 2–3 days across India</p>
+  <p class="dfree fmem"><span><b>No Payment Today.</b> Founding Members</span> <span>get First Access &amp; Additional Discount!</span></p>
   <a class="glassbtn" id="labBtn" href="#lab" data-pdf=""><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6z" stroke="#fff"/><path d="M14 3v4h4" stroke="#fff"/><path d="M9 13h6M9 16.5h4" stroke="#fff" stroke-linecap="round"/></svg><span>View 3<sup>RD</sup> Party Lab Reports</span><em class="cs">Coming soon</em></a>
+  <p class="qmax" id="qMax" hidden>Maximum 5 boxes per Super Routiner.</p>
  </section>
 </div>
 </div>
@@ -825,7 +824,7 @@ g('lvClose').onclick=cl;sh.addEventListener('click',e=>{if(e.target===sh)cl()});
 .ds{width:60px!important;gap:5px!important}.dc{width:38px!important;height:38px!important;background:linear-gradient(150deg,rgba(255,255,255,.66) 0%,rgba(255,255,255,.4) 55%,rgba(255,255,255,.3) 100%)!important;box-shadow:0 10px 30px -14px rgba(25,66,140,.22),0 2px 8px -4px rgba(25,66,140,.1)!important;color:#0B2654!important}.dc svg{width:18px!important;height:18px!important}.ds b{font-size:12.5px!important}
 .dl1{margin-bottom:20px!important;background:repeating-linear-gradient(90deg,#86B8F2 0 6px,transparent 6px 11px)!important}
 .dfree{margin-top:9px!important;font-size:14px!important}
-.buybox .glassbtn,.glassbtn.ltbtn{margin-top:16px!important;min-height:45px!important;padding:7px 14px!important;gap:9px!important;background:linear-gradient(150deg,rgba(255,255,255,.66) 0%,rgba(255,255,255,.4) 55%,rgba(255,255,255,.3) 100%)!important;color:#0B2654!important;box-shadow:0 10px 30px -14px rgba(25,66,140,.22),0 2px 8px -4px rgba(25,66,140,.1)!important}
+.buybox .glassbtn,.glassbtn.ltbtn{margin-top:16px!important;min-height:56px!important;padding:7px 14px!important;gap:9px!important;background:linear-gradient(150deg,rgba(255,255,255,.66) 0%,rgba(255,255,255,.4) 55%,rgba(255,255,255,.3) 100%)!important;color:#0B2654!important;box-shadow:0 10px 30px -14px rgba(25,66,140,.22),0 2px 8px -4px rgba(25,66,140,.1)!important}
 .buybox .glassbtn span,.glassbtn.ltbtn span{font-size:14.5px!important;color:#0B2654!important}
 .buybox .glassbtn svg,.glassbtn.ltbtn svg{width:21px!important;height:21px!important}.buybox .glassbtn svg path,.glassbtn.ltbtn svg path{stroke:#0B2654}
 .buybox .glassbtn .cs,.glassbtn.ltbtn .cs{color:#0B2654;background:rgba(255,255,255,.75);border:0;font-size:9.5px!important}
@@ -843,8 +842,16 @@ g('lvClose').onclick=cl;sh.addEventListener('click',e=>{if(e.target===sh)cl()});
 .packs,.buyrow,.buybox .glassbtn{margin-left:-12px!important;margin-right:-12px!important}.buybox .glassbtn{width:auto!important}
 }
 
-.lnch{margin:16px 0 0!important;text-align:center;font-size:19px!important;font-weight:600!important;letter-spacing:-.02em;line-height:1.3;color:#0B1D45!important}
+.lnch{margin:23px 0 0!important;text-align:center;font-size:22px!important;font-weight:600!important;letter-spacing:-.02em;line-height:1.3;color:#0B1D45!important}
 .buy{white-space:nowrap}
+
+.fmem{width:16.88em;margin:6px auto 0!important;font-size:13px!important;line-height:1.5}.fmem span{display:block;white-space:nowrap;text-align:center;text-align-last:justify}
+
+.dlvw{max-width:480px;margin:0 auto;padding:30px 24px 6px}.dlvw .dtl{margin-top:0!important}
+.buybox .glassbtn span,.glassbtn.ltbtn span{font-size:17px!important;font-weight:500!important;letter-spacing:-.01em!important;white-space:nowrap}
+@media(max-width:380px){.buybox .glassbtn,.glassbtn.ltbtn{padding:7px 8px!important;gap:7px!important}.buybox .glassbtn .cs,.glassbtn.ltbtn .cs{font-size:8.5px!important;padding:3px 6px!important;margin-left:0!important}}
+@media(max-width:350px){.buybox .glassbtn span,.glassbtn.ltbtn span{font-size:17px!important}.buybox .glassbtn>svg,.glassbtn.ltbtn>svg{display:none}}
+.fmem span+span{letter-spacing:.008em}
 </style>
 <main class="w">
  
@@ -855,6 +862,8 @@ g('lvClose').onclick=cl;sh.addEventListener('click',e=>{if(e.target===sh)cl()});
  </main>
 <div class="rhw" id="daynight"><section class="rhead"><h2>Two Packs. <span>One for Day. One for Night.</span></h2><p>Super Routine splits 25 essential nutrients into a Day Pack and a Night Pack. Take one sachet in the morning and one before bed. A 30-day supply is 30 day sachets and 30 night sachets. Tap any supplement for the full details.</p></section></div>
 <div id="routineHost"></div>
+<div class="dlvw"><div class="dtl" aria-label="Delivery timeline"><div class="ds"><span class="dc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></span><b>Ordered</b></div><i class="dl1"></i><div class="ds"><span class="dc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17" cy="17.5" r="1.6"/></svg></span><b>Shipped</b></div><i class="dl1"></i><div class="ds"><span class="dc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-6 8 6v9H4z"/><path d="M10 20v-5h4v5"/></svg></span><b>Delivered</b></div></div>
+ <p class="dfree"><b>Free delivery</b> in 2–3 days across India</p></div>
 <section class="sec sx wide" id="science">
  <div class="lab">The science</div>
  <h2 class="h2">Every dose, <span>with its proof.</span></h2>
