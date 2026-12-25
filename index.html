@@ -1795,6 +1795,19 @@ st.innerHTML=S.map(function(_,k){return '<div class="cell" style="background:url
 function show(n){if(n===i)return;i=n;for(var k=0;k<cells.length;k++)if(!cells[k].innerHTML)cells[k].innerHTML=S[k];dots.forEach(function(d,k){d.setAttribute('aria-current',k===i?'true':'false')});var ad=dots[i],dw=document.getElementById('dots');if(ad&&dw){var l=ad.offsetLeft-dw.clientWidth/2+ad.clientWidth/2;dw.scrollTo({left:l,behavior:'smooth'})}}
 var tm;st.addEventListener('scroll',function(){clearTimeout(tm);tm=setTimeout(function(){show(Math.round(st.scrollLeft/st.clientWidth))},90)},{passive:true});
 dots.forEach(function(d,k){d.onclick=function(){st.scrollTo({left:k*st.clientWidth,behavior:'smooth'})}});
+/* The first small scroll down the page slides the gallery from image 1 to image 2, once. After that only the visitor moves it. */
+(function(){var y0=window.scrollY,ui=false,going=false,done=false,tries=0,calm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function fin(){done=true;window.removeEventListener('scroll',on);window.removeEventListener('touchend',again)}
+function first(){ui=true}
+function slide(){if(done||tries>3)return;tries++;st.scrollTo({left:st.clientWidth,behavior:calm?'auto':'smooth'})}
+function again(){if(going&&!done)setTimeout(function(){if(!done&&st.scrollLeft<st.clientWidth*.5)slide()},120)}
+function on(){if(done||going)return;if(!ui){y0=window.scrollY;return}if(Math.abs(window.scrollY-y0)<20)return;var r=st.getBoundingClientRect();if(r.bottom<140)return;going=true;slide();setTimeout(again,800)}
+st.addEventListener('scroll',function(){if(!done&&(going?st.scrollLeft>st.clientWidth*.6:st.scrollLeft>12))fin()},{passive:true});
+document.getElementById('dots').addEventListener('click',fin);
+['touchstart','wheel','keydown','pointerdown'].forEach(function(e){window.addEventListener(e,first,{passive:true,capture:true})});
+window.addEventListener('scroll',on,{passive:true});window.addEventListener('touchend',again,{passive:true});
+function ready(){var im=cells[1]&&cells[1].querySelector('img');if(im)im.loading='eager'}
+if(document.readyState==='complete')ready();else window.addEventListener('load',ready)})();
 
 var mb=document.getElementById('mb'),mn=document.getElementById('menu');mb.onclick=function(){var o=mn.hidden;mn.hidden=!o;mb.setAttribute('aria-expanded',String(o))};
 show(0);
