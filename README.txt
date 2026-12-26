@@ -71,6 +71,9 @@ Configuring the form endpoint does not, by itself, guarantee that submissions ar
 (25-nutrient formula update, 29 Oct 2026) are stored in `tools/synced_pages.json` and take priority over
 `tools/content.py`; rerun `python3 tools/sync_from_html.py` after any direct HTML edit to keep it in sync.
 New articles: add to SCIENCE in content.py as before.
+To edit a generated page, change `inner`/`faq` in `synced_pages.json` and set its `modified` date to today (YYYY-MM-DD).
+That date drives the "Updated" line, the schema dates and `sitemap.xml`, so only change it when the content really changes.
+The Meta Pixel lives in `tools/meta_pixel.html`. After a build, `git diff` should show only the pages you edited.
 
 ## Security
 

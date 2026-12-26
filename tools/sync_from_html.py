@@ -8,9 +8,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sm = open(os.path.join(ROOT, "sitemap.xml")).read()
 paths = re.findall(r"<loc>https://www.superroutine.in(/[^<]*)</loc>", sm)
 known = {p["path"] for p in PAGES}
-out = {}
+old = json.load(open(os.path.join(ROOT, "tools", "synced_pages.json"), encoding="utf-8"))
+out = {"_blurbs": old.get("_blurbs", {})}  # hub card text is kept as is
 for path in paths:
-    if path == "/": continue
+    if path in ("/", "/waitlist/"): continue  # hand-made pages
     s = open(os.path.join(ROOT, path.strip("/"), "index.html"), encoding="utf-8").read()
     g = lambda pat: re.search(pat, s, re.S)
     ld = json.loads(g(r'<script type="application/ld\+json">(.*?)</script>').group(1))
@@ -28,9 +29,10 @@ for path in paths:
         "description": html.unescape(g(r'<meta name="description" content="(.*?)">').group(1)),
         "h1": h1, "inner": inner, "byline": has_byline, "priority": pri,
         "schema_type": page["@type"], "published": page.get("datePublished"),
+        "modified": page.get("dateModified"), "reviewed": page.get("lastReviewed"),
         "crumb": bc[-1]["name"], "crumbs": [[c["name"], c["item"].replace("https://www.superroutine.in", "")] for c in bc[1:-1]],
         "about": (page.get("about") or {}).get("name"),
         "faq": [[q["name"], q["acceptedAnswer"]["text"]] for q in faq[0]["mainEntity"]] if faq else [],
     }
 json.dump(out, open(os.path.join(ROOT, "tools", "synced_pages.json"), "w"), ensure_ascii=False, indent=1)
-print(len(out), "pages;", "new:", [p for p in out if p not in known])
+print(len(out) - 1, "pages;", "new:", [p for p in out if p not in known and p != "_blurbs"])
