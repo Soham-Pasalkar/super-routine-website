@@ -43,6 +43,14 @@ fbq('init', '1095136076619771');
 fbq('track', 'PageView');
 </script>
 <!-- End Meta Pixel Code -->
+<!-- Google Analytics (live site only; no names or numbers are sent) -->
+<script>
+(function(){if(!/(^|\.)superroutine\.in$/.test(location.hostname))return;
+window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
+gtag('js',new Date());gtag('config','G-G5PSN2D6GD',{allow_google_signals:false,allow_ad_personalization_signals:false});
+var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-G5PSN2D6GD';document.head.appendChild(s)})();
+</script>
+<!-- End Google Analytics -->
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet"></noscript>
 <style>
@@ -1860,6 +1868,7 @@ g('nmForm').addEventListener('submit',async e=>{e.preventDefault();
     try{sessionStorage.setItem('sr_login',String(Date.now()))}catch(_){}
     g('nmOkT').textContent='Thanks, '+name.split(' ')[0]+'. You\'re on the list.';g('nmForm').hidden=true;g('nmOk').hidden=false;
     try{if(window.fbq)fbq('track','Lead',{content_name:'Product page login'})}catch(_){}
+    try{if(window.gtag)gtag('event','generate_lead',{form:'home',pack:p.name})}catch(_){}
   }catch(_){err.textContent='';const wa='https://wa.me/919529966963?text='+encodeURIComponent('Hi, please add me to the Super Routine launch list.\nName: '+name+'\nNumber: '+phone+'\nPack: '+p.name);err.innerHTML='We could not save this right now. <a href="'+wa+'" target="_blank" rel="noopener" style="color:#0B2654;font-weight:600;text-decoration:underline">Tap here to send it on WhatsApp</a> and we\'ll add you.'}
   btn.disabled=false;btn.textContent='Get my ₹200 off'});
 }
@@ -1898,7 +1907,7 @@ linear-gradient(180deg,#EEF5FD 0%,#E3EEFB 50%,#EAF2FD 100%)}
   }
   document.addEventListener('click', function (e) {
     var b = e.target.closest('.buy');
-    if (b && b.id !== 'nmBtn') tell('InitiateCheckout');
+    if (b && b.id !== 'nmBtn') { tell('InitiateCheckout'); if (window.gtag) gtag('event', 'waitlist_open'); }
   }, true);
   var ok = document.getElementById('nmOk');
   var trap = document.getElementById('nmWeb');

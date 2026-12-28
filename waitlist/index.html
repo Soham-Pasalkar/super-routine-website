@@ -652,6 +652,14 @@ src="https://www.facebook.com/tr?id=1423332736630133&ev=PageView&noscript=1"
 /></noscript>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1095136076619771&ev=PageView&noscript=1"/></noscript>
 <!-- End Meta Pixel Code -->
+<!-- Google Analytics (live site only; no names or numbers are sent) -->
+<script>
+(function(){if(!/(^|\.)superroutine\.in$/.test(location.hostname))return;
+window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
+gtag('js',new Date());gtag('config','G-G5PSN2D6GD',{allow_google_signals:false,allow_ad_personalization_signals:false});
+var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-G5PSN2D6GD';document.head.appendChild(s)})();
+</script>
+<!-- End Google Analytics -->
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
@@ -1112,6 +1120,7 @@ $('#nextBtn').addEventListener('click',async()=>{
   $('#doneMsg').textContent=(nm?nm+', y':'Y')+'ou\'re on the Super Routine founding list. We\'ll message you on WhatsApp when Drop 01 opens.';
   $('#shareBtn').href='https://wa.me/?text='+encodeURIComponent('I just joined the Super Routine founding list. Day and night supplements with every dose declared. https://www.superroutine.in');
   try{if(window.fbq)fbq('track','Lead',{content_name:'Founding member signup'})}catch(e){}
+  try{if(window.gtag)gtag('event','generate_lead',{form:'waitlist'})}catch(e){}
   show(9);
 });
 show(2);

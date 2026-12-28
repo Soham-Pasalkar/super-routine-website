@@ -83,10 +83,11 @@ POLICIES = {
 <tr><td>The pack you were viewing, any answers you give in our survey, the date, the page and the site you came from</td><td>To plan stock and see which pages help people</td></tr>
 <tr><td>Order details from launch: name, address, phone, email and what you bought</td><td>To deliver your order, handle returns and keep tax records</td></tr>
 <tr><td>Messages you send us</td><td>To answer you</td></tr>
+<tr><td>Pages you visit, your device type, rough location and how you found us, through Google Analytics and its cookies</td><td>To count visitors and see which pages help people. We do not send it your name or number</td></tr>
 <tr><td>Page visits and sign-ups, through the Meta Pixel and its cookies</td><td>To measure and show our ads on Facebook and Instagram</td></tr>
 </tbody></table></div>
 <ul>
-<li><strong>Who handles it for us:</strong> Google (our sign-up sheet and web fonts), Vercel (website hosting), Meta (Pixel and WhatsApp) and, from launch, our courier and payment partners. They may store data outside India. We may also share data when the law requires it.</li>
+<li><strong>Who handles it for us:</strong> Google (our sign-up sheet, web fonts and Google Analytics), Vercel (website hosting), Meta (Pixel and WhatsApp) and, from launch, our courier and payment partners. They may store data outside India. We may also share data when the law requires it.</li>
 <li><strong>Payment details:</strong> from launch, payments run through a payment partner. We do not store your card number, CVV or UPI PIN.</li>
 <li><strong>Health information:</strong> our calculators run in your browser and send us nothing. Please do not send us medical reports.</li>
 <li><strong>How long we keep it:</strong> sign-up details until you ask us to delete them or we no longer need them. Order records for as long as tax law requires.</li>

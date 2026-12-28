@@ -13,6 +13,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 PIXEL = open(os.path.join(ROOT, "tools", "meta_pixel.html"), encoding="utf-8").read()
 
+GA = open(os.path.join(ROOT, "tools", "ga.html"), encoding="utf-8").read()
+
 NAV = [("Day Pack", "/day-pack/"), ("Night Pack", "/night-pack/"),
        ("Ingredients", "/ingredients/"), ("About", "/about/")]
 
@@ -143,7 +145,7 @@ def page_html(p):
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site/pages.css">
 <script type="application/ld+json">{ld}</script>
-{PIXEL}</head>
+{PIXEL}{GA}</head>
 <body>
 <header class="top"><div class="in"><a class="logo" href="/" aria-label="Super Routine home"><img src="/assets/site/logo.webp" alt="Super Routine" width="350" height="209"></a><nav aria-label="Main">{nav}<a class="cta" href="/#join">Join</a></nav></div></header>
 <main>
