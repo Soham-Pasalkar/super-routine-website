@@ -507,6 +507,207 @@ S_GEPPERT = ("Geppert et al. (2005), Lipids: microalgae DHA supplementation in v
 SCIENCE = [
 # ---------------------------------------------------------------- IS IT SAFE TO TAKE SUPPLEMENTS EVERY DAY
 {
+ "path": SCI + "when-to-take-vitamins-chart/", "crumb": "When to Take Vitamins Chart", "crumbs": SCI_CRUMB,
+ "schema_type": "Article", "published": "2026-12-28", "modified": "2026-12-28", "reviewed": "2026-12-28",
+ "about": "Timing of vitamin and mineral supplements",
+ "title": "When to Take Vitamins Chart: Morning, Night and With Food",
+ "description": "A printable chart of when to take vitamins and supplements: morning or night, with or without food, what to keep apart, and how strong the evidence is.",
+ "h1": "When to take vitamins: a printable timing chart",
+ "blurb": "A one-page printable chart: morning or night, with or without food, what to keep apart, and whether each timing rule is proven or just habit.",
+ "answer": "Take <strong>vitamins A, D, E and K and any multivitamin with a meal that has some fat</strong>. Take <strong>B12 and vitamin C at any time</strong>, usually in the morning. Keep <strong>iron away from calcium and from zinc</strong>. Take <strong>calcium in doses of 500 mg or less</strong>. <strong>Magnesium and ashwagandha</strong> suit the evening, mostly out of habit. Food and spacing matter more than the clock.",
+ "facts": [("With a fatty meal", "A, D, E, K, multivitamin"), ("Any time", "B12, C, magnesium, omega-3"), ("Keep apart", "Iron and calcium"), ("Thyroid tablet", "4 hours from iron, calcium")],
+ "body": '''
+<style>.pbtn{font:700 16px/1 Manrope,Inter,sans-serif;background:#0B2654;color:#fff;border:0;border-radius:999px;padding:14px 22px;cursor:pointer;margin:4px 0 12px}@media print{.printme .noprint{display:none!important}header.top,footer,.join,.crumbs,.pbtn,.noprint,.byline,.answer,.facts,article>h1~*:not(.printme){display:none!important}.printme{display:block!important}h1{display:none}.printme h2{margin:0 0 8px}main,article{padding:0!important;margin:0!important;max-width:none!important}body{background:#fff}.tw{overflow:visible;margin:0}.printme table{font-size:12px;min-width:0;width:100%}.printme td,.printme th{padding:6px!important}.printme p{margin:8px 0 0}@page{size:A4;margin:12mm}}</style>
+<div class="printme"><h2>Vitamin and supplement timing chart</h2>
+<p class="noprint"><small>On a phone, swipe the table sideways to see every column.</small></p>
+<div class="tw"><table><thead><tr><th>Supplement</th><th>Best time</th><th>Food</th><th>Keep apart from</th><th>Is the timing proven?</th></tr></thead><tbody>
+<tr><td>Multivitamin</td><td>Breakfast or lunch</td><td>With a meal containing fat</td><td>A second multivitamin</td><td>Food: yes. Hour: habit</td></tr>
+<tr><td>Vitamin D3 (and A, E, K)</td><td>Your most regular meal</td><td>With fat: milk, curd, eggs, nuts, ghee</td><td>Vitamin K: warfarin</td><td>Food: yes, in trials. Hour: no trial found</td></tr>
+<tr><td>Vitamin B12</td><td>Morning is simplest</td><td>With or without</td><td>Nothing common</td><td>Weak: one small high-dose study on sleep</td></tr>
+<tr><td>Vitamin C</td><td>Any; with iron if you take it</td><td>With or without</td><td>Nothing common</td><td>Yes: it helps absorb iron from plant foods</td></tr>
+<tr><td>Iron</td><td>Same time daily, away from calcium</td><td>Food lowers stomach upset</td><td>Calcium, zinc, thyroid tablet (4 hours), levodopa</td><td>Zinc and medicines: yes. Calcium: not settled</td></tr>
+<tr><td>Calcium</td><td>Split into doses of 500 mg or less</td><td>Carbonate with food; citrate either way</td><td>Iron, thyroid tablet (4 hours), some antibiotics</td><td>Yes</td></tr>
+<tr><td>Zinc</td><td>Any fixed time</td><td>With food if it upsets you</td><td>Iron of 25 mg or more; some antibiotics</td><td>Spacing: yes. Hour: habit</td></tr>
+<tr><td>Magnesium</td><td>Evening suits most people</td><td>With or without</td><td>Some antibiotics; osteoporosis tablets (2 hours)</td><td>Spacing: yes. Hour: habit</td></tr>
+<tr><td>Omega-3 fish oil</td><td>Any meal</td><td>With food</td><td>Blood thinners: ask your doctor</td><td>Hour: habit</td></tr>
+<tr><td>Ashwagandha</td><td>Evening suits most people</td><td>With food if it upsets you</td><td>Sedatives, thyroid medicine: ask your doctor</td><td>Hour: habit</td></tr>
+<tr><td>Melatonin</td><td>Before bed</td><td>With or without</td><td>Other sleep products</td><td>Yes: it signals night to the body clock</td></tr>
+</tbody></table></div>
+<p><small>superroutine.in · General information for healthy adults, not medical advice. Follow your doctor's instructions for anything prescribed.</small></p></div>
+<p class="noprint"><button type="button" class="pbtn" onclick="window.print()">Print or save the chart as PDF</button></p>
+<h2>A simple daily schedule</h2>
+<div class="tw"><table><thead><tr><th>When</th><th>What fits</th></tr></thead><tbody>
+<tr><td>On waking</td><td>Thyroid tablet, if prescribed. Nothing with iron or calcium for 4 hours</td></tr>
+<tr><td>After breakfast</td><td>Multivitamin, vitamin D3, B12, zinc</td></tr>
+<tr><td>Lunch or mid-afternoon</td><td>Iron with a source of vitamin C such as lemon or amla, if a doctor advised iron</td></tr>
+<tr><td>Dinner</td><td>Omega-3, calcium if you need it</td></tr>
+<tr><td>Before bed</td><td>Magnesium, ashwagandha</td></tr>
+</tbody></table></div>
+<p>You do not need every row. Most people need one or two supplements at most, and our <a href="/science/best-daily-supplements-india/">guide to daily supplements in India</a> helps you work out which.</p>
+<h2>The four rules that matter</h2>
+<h3>1. Fat-soluble vitamins go with a meal</h3>
+<p>In a randomised study of 50 older adults, peak vitamin D3 was 32% higher when the dose was taken with a breakfast containing fat than with a fat-free one. The same logic applies to vitamins A, E and K. More detail is in <a href="/science/best-time-to-take-vitamin-d3-and-b12/">the best time to take vitamin D3 and B12</a>.</p>
+<h3>2. Iron travels alone</h3>
+<p>Iron of 25 mg or more can lower zinc absorption. Calcium may reduce iron absorption, although the NIH says this is not firmly established, so taking them at different times is a sensible precaution. The NIH also lists plant polyphenols among the things that reduce iron absorption. Tea and coffee contain them, so keep your chai away from your iron tablet.</p>
+<h3>3. Split large calcium doses</h3>
+<p>Calcium is absorbed best at 500 mg or less at a time. Calcium carbonate needs food; calcium citrate does not.</p>
+<h3>4. Medicines come first</h3>
+<ul>
+<li><strong>Levothyroxine:</strong> 4 hours away from iron and calcium.</li>
+<li><strong>Quinolone and tetracycline antibiotics:</strong> at least 2 hours before, or 4 to 6 hours after, zinc or magnesium.</li>
+<li><strong>Alendronate and similar bone medicines:</strong> 2 hours away from magnesium.</li>
+<li><strong>Warfarin:</strong> do not start vitamin K or fish oil without your doctor.</li>
+</ul>
+<h2>Which vitamins should you not take at night?</h2>
+<p>None is proven harmful at night. High-dose B12 is the one with some reason for caution, and iron or zinc on an empty stomach at bedtime may upset you. A multivitamin with no dinner alongside it is also a poor fit, because the fat-soluble vitamins need food. For what does suit the evening, see <a href="/science/best-supplements-for-night/">the best supplements to take at night</a>.</p>
+<h2>How Super Routine handles timing</h2>
+<p>We built the chart into two sachets. The <a href="/day-pack/">Day Pack</a> goes after breakfast because it holds the fat-soluble vitamins and zinc. The <a href="/night-pack/">Night Pack</a> goes after dinner, with magnesium, ashwagandha and omega-3. There is no iron or calcium in either, so nothing inside competes with them. Questions are answered in the <a href="/faq/">Super Routine FAQ</a>.</p>
+''',
+ "faq": [
+  ("What is the best time of day to take vitamins?", "With breakfast or lunch for most people, because vitamins A, D, E and K need a meal with fat and a daytime meal is easy to remember. The food matters more than the hour."),
+  ("Can I take all my vitamins at once?", "Often yes. Keep iron separate from calcium and zinc, split calcium into doses of 500 mg or less, and follow the spacing for thyroid tablets and antibiotics."),
+  ("Should vitamins be taken before or after food?", "After food for a multivitamin and for vitamins A, D, E and K. B12 and vitamin C work with or without food. Iron causes less stomach upset with food."),
+  ("Can I print this vitamin timing chart?", "Yes. Use the button under the chart to print it or save it as a PDF. You can share it with a link to this page."),
+ ],
+ "sources": [
+  ("Dawson-Hughes et al. (2015), Journal of the Academy of Nutrition and Dietetics: dietary fat increases vitamin D3 absorption", "https://doi.org/10.1016/j.jand.2014.09.014"),
+  ("Mayer et al. (1996), Neuropsychopharmacology: effects of vitamin B12 on performance and circadian rhythm", "https://doi.org/10.1016/S0893-133X(96)00055-3"),
+  S_D, S_B12, S_FE,
+  ("NIH Office of Dietary Supplements: Calcium fact sheet for consumers", ODS + "Calcium-Consumer/"),
+  ("NIH Office of Dietary Supplements: Zinc fact sheet for consumers", ODS + "Zinc-Consumer/"),
+  S_MG, S_ASH, S_MEL],
+},
+{
+ "path": SCI + "supplement-label-calculator/", "crumb": "Supplement Label Calculator", "crumbs": SCI_CRUMB,
+ "schema_type": "WebPage", "published": "2026-12-28", "modified": "2026-12-28", "reviewed": "2026-12-28",
+ "about": "Supplement label calculator",
+ "title": "Vitamin D IU to mcg and Elemental Magnesium Calculator",
+ "description": "Free supplement label calculator: convert vitamin D IU to mcg, find elemental magnesium in glycinate or citrate, and work out omega-3 and cost per day.",
+ "h1": "Supplement label calculator: vitamin D IU to mcg, elemental magnesium and cost per day",
+ "blurb": "Free calculators: vitamin D IU to mcg, elemental magnesium by form, EPA + DHA strength and the real cost per day of any pack.",
+ "answer": "To convert vitamin D, <strong>divide IU by 40 to get mcg</strong>: 600 IU is 15 mcg and 1,000 IU is 25 mcg. To find elemental magnesium, <strong>multiply the compound weight by the magnesium share</strong>, about 14% for glycinate: 1,000 mg of magnesium glycinate gives about 141 mg. The calculators below do both, plus omega-3 strength and cost per day.",
+ "facts": [("Vitamin D", "40 IU = 1 mcg"), ("Magnesium glycinate", "About 14% magnesium"), ("Supplement limit, magnesium", "350 mg/day"), ("Vitamin D limit", "4,000 IU (100 mcg)")],
+ "body": '''
+<style>.calc{background:#fff;border:1px solid #c7d9ee;border-radius:16px;padding:18px;margin:14px 0 22px}.calc .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.calc label{font-weight:600;font-size:15px;display:block}.calc input,.calc select{width:100%;box-sizing:border-box;margin-top:6px;padding:12px;font:500 16px Inter,sans-serif;border:1px solid #8aa6cc;border-radius:10px;background:#fff;color:#0B2654}.calc output{display:block;margin-top:14px;font:700 19px/1.4 Manrope,Inter,sans-serif;color:#0B2654}.calc small{display:block;margin-top:4px}</style>
+<h2>Vitamin D IU to mcg calculator</h2>
+<div class="calc"><div class="g"><label>IU<input id="diu" type="number" inputmode="decimal" min="0" value="600"></label><label>mcg (µg)<input id="dmcg" type="number" inputmode="decimal" min="0" value="15"></label></div><output id="dout" for="diu dmcg">600 IU = 15 mcg</output><small id="dnote">100% of the Indian adult requirement of 600 IU.</small></div>
+<div class="tw"><table><thead><tr><th>Vitamin D in IU</th><th>In mcg</th></tr></thead><tbody>
+<tr><td>200 IU</td><td>5 mcg</td></tr>
+<tr><td>400 IU</td><td>10 mcg</td></tr>
+<tr><td>600 IU</td><td>15 mcg</td></tr>
+<tr><td>800 IU</td><td>20 mcg</td></tr>
+<tr><td>1,000 IU</td><td>25 mcg</td></tr>
+<tr><td>2,000 IU</td><td>50 mcg</td></tr>
+<tr><td>4,000 IU</td><td>100 mcg</td></tr>
+<tr><td>60,000 IU</td><td>1,500 mcg</td></tr>
+</tbody></table></div>
+<p>A 60,000 IU sachet is a weekly or monthly treatment dose used on a doctor's advice, not a daily one. See <a href="/science/vitamin-d-60000-iu-vs-daily-600-iu/">vitamin D 60,000 IU vs daily 600 IU</a>.</p>
+<h2>Elemental magnesium calculator</h2>
+<div class="calc"><div class="g"><label style="grid-column:1/-1">Form<select id="mform"><option value="0.6030">Magnesium oxide</option><option value="0.1616">Magnesium citrate</option><option value="0.1554">Magnesium malate</option><option value="0.1410" selected>Magnesium glycinate (bisglycinate)</option><option value="0.0892">Magnesium taurate</option><option value="0.0825">Magnesium L-threonate</option></select></label><label>Compound per serving (mg)<input id="mmg" type="number" inputmode="decimal" min="0" value="1000"></label></div><output id="mout" for="mform mmg">About 141 mg of elemental magnesium</output><small id="mnote"></small></div>
+<div class="tw"><table><thead><tr><th>Form (pure compound)</th><th>Magnesium share</th><th>In 1,000 mg</th><th>Needed for 300 mg elemental</th></tr></thead><tbody>
+<tr><td>Magnesium oxide</td><td>60.3%</td><td>603 mg</td><td>500 mg</td></tr>
+<tr><td>Magnesium citrate</td><td>16.2%</td><td>162 mg</td><td>1,860 mg</td></tr>
+<tr><td>Magnesium malate</td><td>15.5%</td><td>155 mg</td><td>1,930 mg</td></tr>
+<tr><td>Magnesium glycinate (bisglycinate)</td><td>14.1%</td><td>141 mg</td><td>2,130 mg</td></tr>
+<tr><td>Magnesium taurate</td><td>8.9%</td><td>89 mg</td><td>3,360 mg</td></tr>
+<tr><td>Magnesium L-threonate</td><td>8.3%</td><td>83 mg</td><td>3,640 mg</td></tr>
+</tbody></table></div>
+<p>These shares are calculated from the chemical formula of the pure, dry compound. Real ingredients contain water, and some products are buffered with oxide, so the "elemental magnesium" line on the pack always wins. If a label claims much more than this table allows, ask the brand how. Background: <a href="/science/elemental-magnesium-explained/">elemental magnesium explained</a>.</p>
+<h2>Omega-3 strength calculator</h2>
+<div class="calc"><div class="g"><label>Fish oil per serving (mg)<input id="ofo" type="number" inputmode="decimal" min="1" value="1000"></label><label>EPA (mg)<input id="oepa" type="number" inputmode="decimal" min="0" value="180"></label><label>DHA (mg)<input id="odha" type="number" inputmode="decimal" min="0" value="120"></label></div><output id="oout" for="ofo oepa odha">300 mg EPA + DHA (30% of the oil)</output><small>EPA + DHA is the number to compare, not "1000 mg fish oil".</small></div>
+<h2>Cost per day calculator</h2>
+<div class="calc"><div class="g"><label>Pack price (₹)<input id="cp" type="number" inputmode="decimal" min="0" value="600"></label><label>Tablets in pack<input id="cn" type="number" inputmode="numeric" min="1" value="60"></label><label>Tablets per day<input id="cd" type="number" inputmode="decimal" min="0.5" step="0.5" value="2"></label></div><output id="cout" for="cp cn cd">₹20.00 a day, lasts 30 days</output><small>A "60 tablet" pack at two a day is a one-month pack.</small></div>
+<script>(function(){var $=function(i){return document.getElementById(i)},n=function(i){var v=parseFloat($(i).value);return isFinite(v)&&v>=0?v:0},f=function(x,d){return x.toLocaleString("en-IN",{maximumFractionDigits:d})};
+function dn(iu){$("dout").textContent=f(iu,1)+" IU = "+f(iu/40,3)+" mcg";$("dnote").textContent=iu>4000?"Above the 4,000 IU adult daily upper limit. Only take this on a doctor's advice.":f(iu/6,0)+"% of the Indian adult requirement of 600 IU."}
+$("diu").oninput=function(){var v=n("diu");$("dmcg").value=+(v/40).toFixed(4);dn(v)};$("dmcg").oninput=function(){var v=n("dmcg")*40;$("diu").value=+v.toFixed(2);dn(v)};
+function m(){var e=n("mmg")*parseFloat($("mform").value);$("mout").textContent="About "+f(e,0)+" mg of elemental magnesium";$("mnote").textContent=e>350?"Above the 350 mg adult daily limit for magnesium from supplements. Ask your doctor first.":"Within the 350 mg adult daily limit for magnesium from supplements."}
+$("mform").onchange=m;$("mmg").oninput=m;m();
+function o(){var t=n("oepa")+n("odha"),b=n("ofo");$("oout").textContent=f(t,0)+" mg EPA + DHA"+(b>0?" ("+f(100*t/b,0)+"% of the oil)":"")}["ofo","oepa","odha"].forEach(function(i){$(i).oninput=o});
+function c(){var d=n("cd"),k=n("cn");$("cout").textContent=d>0&&k>0?"₹"+(n("cp")*d/k).toLocaleString("en-IN",{minimumFractionDigits:2,maximumFractionDigits:2})+" a day, lasts "+f(Math.floor(k/d),0)+" days":"Enter the pack size and daily amount"}["cp","cn","cd"].forEach(function(i){$(i).oninput=c})})();</script>
+<h2>How to use these numbers</h2>
+<ul>
+<li>Compare <strong>elemental minerals and EPA + DHA</strong> between products, never compound weight or total oil. We did this for <a href="/science/ace-blend-vs-wellbeing-nutrition/">Ace Blend and Wellbeing Nutrition</a>.</li>
+<li>Compare <strong>cost per day at the dose you would actually take</strong>, not price per pack.</li>
+<li>Add up <strong>every product you use</strong> before checking a limit. A multivitamin already contains vitamin D and often some magnesium.</li>
+</ul>
+<p>The calculators run in your browser. What you type is not sent to us or stored.</p>
+<h2>Super Routine in these units</h2>
+<p>The <a href="/day-pack/">Day Pack</a> has 600 IU (15 mcg) of vitamin D3. The <a href="/night-pack/">Night Pack</a> has about 2.1 g of magnesium glycinate, giving 300 mg elemental, and 580 mg of EPA + DHA. At ₹1,489 for 30 days that is about ₹50 a day.</p>
+''',
+ "faq": [
+  ("How do I convert vitamin D IU to mcg?", "Divide the IU by 40. So 400 IU is 10 mcg, 600 IU is 15 mcg, 1,000 IU is 25 mcg and 2,000 IU is 50 mcg. To go from mcg to IU, multiply by 40."),
+  ("How much elemental magnesium is in 1000 mg of magnesium glycinate?", "About 141 mg if it is pure magnesium bisglycinate, which is about 14.1% magnesium by weight. Buffered products can show more because they contain magnesium oxide."),
+  ("How much elemental magnesium is in magnesium citrate?", "About 16% of the weight of pure, dry trimagnesium citrate, so 1,000 mg gives about 162 mg. Hydrated forms give less."),
+  ("Is 60,000 IU of vitamin D the same as 1,500 mcg?", "Yes. 60,000 divided by 40 is 1,500 mcg. It is a treatment dose taken weekly or monthly on a doctor's advice, not a daily dose."),
+ ],
+ "sources": [S_D, S_MG, S_OM, S_NIN],
+},
+{
+ "path": SCI + "centrum-vs-revital-vs-hk-vitals-vs-carbamide-forte/", "crumb": "Centrum vs Revital vs HK Vitals", "crumbs": SCI_CRUMB,
+ "schema_type": "Article", "published": "2026-12-28", "modified": "2026-12-28", "reviewed": "2026-12-28",
+ "about": "Comparison of multivitamin tablets sold in India",
+ "title": "Centrum vs Revital vs HK Vitals vs Carbamide Forte: Doses",
+ "description": "Centrum, Revital H, HK Vitals and Carbamide Forte multivitamins compared with the Indian daily requirement: vitamin D, B12, zinc, iron and price per day.",
+ "h1": "Centrum vs Revital vs HK Vitals vs Carbamide Forte: which multivitamin covers more?",
+ "blurb": "Four popular multivitamins scored against the ICMR-NIN daily requirement for men: vitamin D, B12, zinc, iron, ginseng and price per day.",
+ "answer": "On the listings we read, <strong>HK Vitals Multivitamin Plus Men</strong> comes closest to the Indian daily requirement, reaching at least 90% for 8 of the 9 nutrients we compared. <strong>Centrum Men</strong> is the low-iron choice with full vitamin D and B12. <strong>Revital H</strong> is mainly a ginseng product with lighter vitamin doses. <strong>Carbamide Forte</strong> costs the least per day. The right one depends on whether you need the iron.",
+ "facts": [("Closest to Indian RDA", "HK Vitals Plus Men"), ("Lowest iron", "Centrum Men, 3.7 mg"), ("Most ginseng", "Revital H, 212.5 mg"), ("Checked", "28 Dec 2026")],
+ "body": '''
+<div class="note"><p><strong>Our interest:</strong> we make Super Routine, which competes with these brands. We have no commercial link with any of them, and we did not lab-test anything. The figures come from the shop and pharmacy listings under Sources. Formulas change, so the pack in your hand is the final word.</p></div>
+<h2>Doses compared with the Indian daily requirement</h2>
+<p>The percentage in brackets is the share of the daily requirement for men in the ICMR-National Institute of Nutrition 2020 brief note. That requirement covers food and supplements together, so a tablet does not need to reach 100%. On a phone, swipe the table sideways to see all four brands.</p>
+<div class="tw"><table><thead><tr><th>Nutrient</th><th>RDA, men</th><th>Revital H (capsule)</th><th>Centrum Men</th><th>HK Vitals Plus Men</th><th>Carbamide Forte with Probiotics</th></tr></thead><tbody>
+<tr><td>Vitamin A</td><td>1,000 mcg</td><td>450 mcg (45%)</td><td>800 mcg (80%)</td><td>1,000 mcg (100%)</td><td>600 mcg (60%)</td></tr>
+<tr><td>Vitamin C</td><td>80 mg</td><td>33 mg (41%)</td><td>80 mg (100%)</td><td>80 mg (100%)</td><td>40 mg (50%)</td></tr>
+<tr><td>Vitamin D</td><td>600 IU</td><td>300 IU (50%)</td><td>600 IU (100%)</td><td>600 IU (100%)</td><td>400 IU (67%)</td></tr>
+<tr><td>Vitamin B6</td><td>2.4 mg</td><td>0.8 mg (33%)</td><td>1.3 mg (54%)</td><td>2.4 mg (100%)</td><td>2 mg (83%)</td></tr>
+<tr><td>Vitamin B12</td><td>2.2 mcg</td><td>0.8 mcg (36%)</td><td>2.2 mcg (100%)</td><td>2.2 mcg (100%)</td><td>1 mcg (45%)</td></tr>
+<tr><td>Zinc</td><td>17 mg</td><td>10.3 mg (61%)</td><td>11 mg (65%)</td><td>17 mg (100%)</td><td>12 mg (71%)</td></tr>
+<tr><td>Iron</td><td>19 mg</td><td>10 mg (53%)</td><td>3.7 mg (19%)</td><td>19 mg (100%)</td><td>8.5 mg (45%)</td></tr>
+<tr><td>Iodine</td><td>150 mcg</td><td>100 mcg (67%)</td><td>140 mcg (93%)</td><td>140 mcg (93%)</td><td>150 mcg (100%)</td></tr>
+<tr><td>Magnesium</td><td>440 mg</td><td>3 mg (1%)</td><td>66 mg (15%)</td><td>132 mg (30%)</td><td>105 mg (24%)</td></tr>
+<tr><td>Ginseng extract</td><td>None set</td><td>212.5 mg</td><td>None listed</td><td>27 mg</td><td>21 mg</td></tr>
+<tr><td>Price per day</td><td></td><td>About ₹10</td><td>About ₹14</td><td>About ₹18</td><td>About ₹5</td></tr>
+</tbody></table></div>
+<p>Prices: Revital H MRP ₹293.64 for 30, Centrum Men MRP ₹720 for 50, HK Vitals listed at ₹529 for 30, Carbamide Forte MRP ₹850 for 180. Discounts and pack sizes change these a lot.</p>
+<h2>Centrum vs Revital</h2>
+<p>These two do different jobs. Centrum Men gives the full requirement of vitamin D, vitamin C and B12, with little iron. Revital H gives about half the vitamin D and a third of the B12, but 212.5 mg of Panax ginseng extract, which Centrum does not contain. For filling vitamin gaps, Centrum covers more. If ginseng is the reason you are buying, Revital H is the one that has a meaningful amount.</p>
+<h2>Centrum vs HK Vitals</h2>
+<p>HK Vitals Plus Men lists higher zinc (17 mg against 11 mg), magnesium and B6. The big difference is iron: <strong>19 mg against 3.7 mg</strong>. That is useful if you are low in iron and unnecessary if you are not. HK Vitals sells several multivitamins with different formulas, so check the exact name on the pack.</p>
+<h2>Carbamide Forte vs HK Vitals</h2>
+<p>Carbamide Forte is far cheaper per tablet, with moderate doses: 67% of the vitamin D requirement, 45% of B12 and 71% of zinc. HK Vitals Plus Men is closer to full requirement for most nutrients at a higher price. Carbamide Forte uses vitamin K2 (MK-7) where HK Vitals and Centrum use K1. The listing we read is the 34-ingredient version; newer packs advertise 45 ingredients, so compare the label you buy.</p>
+<h2>What about Supradyn?</h2>
+<p>Supradyn Daily follows an older high-dose style. Listings show 5,000 IU of vitamin A, 400 IU of vitamin D3 and 500 mcg of B12 per tablet. The vitamin A works out to about 1,500 mcg, which is more than the 1,000 mcg daily requirement for men and half of the 3,000 mcg adult upper limit from the NIH. Do not combine it with another vitamin A supplement, and avoid it in pregnancy unless your doctor advises it.</p>
+<h2>Do you need the iron?</h2>
+<p>This is the most important choice in the table. The NIH upper limit for adults is 45 mg of iron a day from food and supplements, and iron can cause constipation, nausea and stomach pain. Women with heavy periods and vegetarians are more likely to run low. Many men are not. If you are unsure, ask your doctor for a blood test before taking a high-iron multivitamin for months. Keep iron tablets away from children, because an overdose can be fatal.</p>
+<h2>How to choose a multivitamin in India</h2>
+<ol>
+<li><strong>Decide on iron first,</strong> using a blood test if you can.</li>
+<li><strong>Check vitamin D and B12.</strong> Look for amounts near 600 IU and 2.2 mcg. Vegetarians should pay special attention to B12.</li>
+<li><strong>Ignore the ingredient count.</strong> Thirty ingredients in tiny amounts are not better than fifteen in useful amounts.</li>
+<li><strong>Do not stack two multivitamins.</strong> The doses add up; see <a href="/science/is-it-safe-to-take-supplements-every-day/">is it safe to take supplements every day</a>.</li>
+<li><strong>Take it with a meal,</strong> because vitamins A, D, E and K need fat. Our <a href="/science/when-to-take-vitamins-chart/">vitamin timing chart</a> has the rest.</li>
+</ol>
+<h2>Where Super Routine fits</h2>
+<p>The Super Routine <a href="/day-pack/">Day Pack</a> has <a href="/ingredients/multivitamins/">13 vitamins</a> and <a href="/ingredients/trace-minerals/">7 trace minerals</a>, including vitamin D3 600 IU, B12 2.2 mcg and zinc 17 mg, plus 200 mg each of L-theanine and Panax ginseng. It has no iron. The <a href="/night-pack/">Night Pack</a> adds magnesium, ashwagandha and omega-3. At ₹1,489 a month, about ₹50 a day, it costs clearly more than any tablet here, and it launches in February 2027. If you only want a multivitamin, one of the tablets above is the cheaper answer. See <a href="/science/super-routine-vs-separate-supplements/">Super Routine vs separate supplements</a> for the full sums.</p>
+''',
+ "faq": [
+  ("Which is better, Centrum or Revital?", "For vitamins, Centrum Men covers more: 600 IU of vitamin D and 2.2 mcg of B12, against 300 IU and 0.8 mcg in Revital H. Revital H is the one with ginseng, at 212.5 mg per capsule."),
+  ("Which multivitamin is better, Centrum or HK Vitals?", "HK Vitals Multivitamin Plus Men lists more zinc, magnesium and vitamin B6, and much more iron. Centrum Men is the better fit if you do not need extra iron."),
+  ("Is Carbamide Forte better than HK Vitals?", "Carbamide Forte is cheaper per tablet. HK Vitals Plus Men is closer to the full Indian requirement for vitamin D, B12 and zinc. If your diet already covers much of the gap, the cheaper one may be enough."),
+  ("Should men take a multivitamin with iron?", "Only if diet or a blood test shows a need. The adult upper limit is 45 mg a day from all sources, and iron can cause constipation and nausea."),
+ ],
+ "sources": [S_NIN,
+  ("Truemeds: Revital H Men Capsule, composition and MRP", "https://www.truemeds.in/otc/revital-h-capsule-30-tm-cacr1-008139"),
+  ("Truemeds: Centrum Men Tablet, composition and MRP", "https://www.truemeds.in/otc/centrum-men-tablet-50-tm-tacr1-081158"),
+  ("Tata 1mg: HK Vitals Multivitamin Plus Men, composition and price", "https://www.1mg.com/otc/hk-vitals-multivitamin-plus-men-tablet-otc933694"),
+  ("Tata CLiQ: Carbamide Forte Multivitamins with Probiotics, composition", "https://luxury.tatacliq.com/carbamide-forte-multivitamins-probiotics-34-ingredient-vegetarian-tablets-for-immunity--180-pcs/p-mp000000011407534"),
+  ("Truemeds: Carbamide Forte Multivitamin with Probiotics, MRP", "https://truemeds.in/otc/carbamide-forte-multivitamin-with-probiotics-tablet-180-tm-tacr1-079904"),
+  ("Flipkart: Supradyn Daily Multivitamin", "https://www.flipkart.com/supradyn-daily-multivitamin-tablets/p/itm09269032595d1"),
+  S_FE,
+  ("NIH Office of Dietary Supplements: Supplements in pregnancy, table of upper limits", ODS + "Pregnancy-HealthProfessional/")],
+},
+{
  "path": SCI + "ace-blend-vs-wellbeing-nutrition/", "crumb": "Ace Blend vs Wellbeing Nutrition", "crumbs": SCI_CRUMB,
  "schema_type": "Article", "published": "2026-12-28", "modified": "2026-12-28", "reviewed": "2026-12-28",
  "about": "Comparison of Ace Blend and Wellbeing Nutrition supplements",
