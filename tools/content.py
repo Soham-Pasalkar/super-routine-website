@@ -507,6 +507,136 @@ S_GEPPERT = ("Geppert et al. (2005), Lipids: microalgae DHA supplementation in v
 SCIENCE = [
 # ---------------------------------------------------------------- IS IT SAFE TO TAKE SUPPLEMENTS EVERY DAY
 {
+ "path": SCI + "best-multivitamin-in-india/", "crumb": "Best Multivitamin in India", "crumbs": SCI_CRUMB,
+ "schema_type": "Article", "published": "2026-12-28", "modified": "2026-12-28", "reviewed": "2026-12-28",
+ "about": "Choosing a multivitamin and multimineral supplement in India",
+ "title": "Best Multivitamin in India: How to Choose by the Label",
+ "description": "How to pick the best multivitamin in India for daily use: the Indian RDA for men and women, a 7-point label check, iron, side effects and when to take it.",
+ "h1": "Best multivitamin in India: how to choose one by the label",
+ "blurb": "A 7-point label check for any multivitamin multimineral tablet, with the Indian daily requirement for men and women side by side.",
+ "answer": "The best multivitamin is the one that <strong>fills your gaps at close to 100% of the Indian daily requirement</strong>, without megadoses. Look for about <strong>600 IU of vitamin D</strong>, <strong>2.2 mcg of vitamin B12</strong> and <strong>13 to 17 mg of zinc</strong>. Choose iron only if you need it. Take one product, with a meal, and never two multivitamins together.",
+ "facts": [("Vitamin D", "600 IU"), ("Vitamin B12", "2.2 mcg"), ("Zinc", "17 mg men, 13 mg women"), ("Take it", "With a meal")],
+ "body": '''
+<p>Most "best multivitamin" lists rank products by sales or ratings. Ratings tell you about taste and delivery, not about doses. This guide gives you the numbers to check any multivitamin tablet, capsule or sachet yourself. We make a daily supplement too, so we have not ranked or named other brands.</p>
+<h2>Indian daily requirement: what a good multivitamin should be near</h2>
+<div class="tw"><table><thead><tr><th>Nutrient</th><th>Men</th><th>Women</th></tr></thead><tbody>
+<tr><td>Vitamin A</td><td>1,000 mcg</td><td>840 mcg</td></tr>
+<tr><td>Vitamin C</td><td>80 mg</td><td>65 mg</td></tr>
+<tr><td>Vitamin D</td><td>600 IU (15 mcg)</td><td>600 IU (15 mcg)</td></tr>
+<tr><td>Vitamin B1</td><td>1.8 mg</td><td>1.7 mg</td></tr>
+<tr><td>Vitamin B2</td><td>2.5 mg</td><td>2.4 mg</td></tr>
+<tr><td>Vitamin B3</td><td>18 mg</td><td>14 mg</td></tr>
+<tr><td>Vitamin B6</td><td>2.4 mg</td><td>1.9 mg</td></tr>
+<tr><td>Folate</td><td>300 mcg</td><td>220 mcg</td></tr>
+<tr><td>Vitamin B12</td><td>2.2 mcg</td><td>2.2 mcg</td></tr>
+<tr><td>Zinc</td><td>17 mg</td><td>13 mg</td></tr>
+<tr><td>Iron</td><td>19 mg</td><td>29 mg</td></tr>
+<tr><td>Iodine</td><td>150 mcg</td><td>150 mcg</td></tr>
+<tr><td>Magnesium</td><td>440 mg</td><td>370 mg</td></tr>
+<tr><td>Calcium</td><td>1,000 mg</td><td>1,000 mg</td></tr>
+</tbody></table></div>
+<p>These are the adult values in the ICMR-National Institute of Nutrition 2020 brief note. They cover food and supplements together, so a tablet does not need to reach 100% of everything. Pregnancy and breastfeeding change these numbers; use a prenatal product chosen with your doctor.</p>
+<h2>The 7-point multivitamin label check</h2>
+<ol>
+<li><strong>Are the amounts printed for every nutrient?</strong> If the label shows only a blend weight, you cannot judge it.</li>
+<li><strong>Vitamin D near 600 IU.</strong> Some labels use mcg; 15 mcg is the same. Use our <a href="/science/supplement-label-calculator/">vitamin D IU to mcg calculator</a>.</li>
+<li><strong>Vitamin B12 at 2.2 mcg or more.</strong> This matters most for vegetarians, because B12 occurs naturally only in animal foods. The NIH says no form of B12 has been shown to be better than another.</li>
+<li><strong>Zinc between 13 and 17 mg.</strong> The upper limit from all sources is 40 mg a day, and long-term excess can lower copper.</li>
+<li><strong>Iron only if you need it.</strong> See the section below.</li>
+<li><strong>No megadoses of vitamin A.</strong> It is stored in the body. If you eat liver or take cod liver oil, add those up too.</li>
+<li><strong>A batch lab report and an FSSAI licence number.</strong> Ask the brand for the report if it is not on the website.</li>
+</ol>
+<h2>Multivitamin with iron or without?</h2>
+<p>Women need 29 mg of iron a day and men 19 mg, mostly from food. Women with heavy periods and vegetarians are more likely to run short. The upper limit is 45 mg a day from food and supplements, and iron can cause constipation, nausea and stomach pain. If you are unsure, ask your doctor for a blood test first. Keep any iron product away from children, because an overdose can be fatal.</p>
+<h2>Multivitamin vs multimineral: what is the difference?</h2>
+<p>A multivitamin strictly means vitamins only. Most tablets sold as multivitamins also contain minerals, and "multivitamin multimineral" on the label makes that clear. Two minerals rarely fit in full: <strong>calcium and magnesium</strong> are needed in hundreds of milligrams, so a single tablet holds only a small share. If you need more of either, food or a separate product does it better. Read about <a href="/ingredients/trace-minerals/">trace minerals</a> and <a href="/ingredients/magnesium-glycinate/">magnesium glycinate</a>.</p>
+<h2>Best multivitamin for men, women and vegetarians</h2>
+<div class="tw"><table><thead><tr><th>You are</th><th>Check first</th></tr></thead><tbody>
+<tr><td>A man with a mixed diet</td><td>Vitamin D, zinc, little or no iron</td></tr>
+<tr><td>A woman with periods</td><td>Iron need, folate, vitamin D</td></tr>
+<tr><td>Vegetarian or vegan</td><td>B12, zinc, iron; ask whether the vitamin D3 and capsule are vegetarian</td></tr>
+<tr><td>Over 50</td><td>B12 and vitamin D; medicines you take</td></tr>
+<tr><td>Planning a pregnancy</td><td>A prenatal supplement from your doctor, not a general multivitamin</td></tr>
+</tbody></table></div>
+<p>More detail: <a href="/science/daily-vitamins-for-women-india/">daily vitamins for women in India</a> and <a href="/science/supplements-for-men-india/">daily supplements for men in India</a>.</p>
+<h2>Does a daily multivitamin work?</h2>
+<p>It works for what it is meant to do: raise your intake of nutrients you are short of. It is not proven to prevent heart disease or cancer in healthy adults. Do not expect a burst of energy either. The NIH says extra B12, for example, does not improve energy in people who already get enough. If you eat well and your blood tests are normal, you may not need one.</p>
+<h2>Side effects and who should ask a doctor</h2>
+<ul>
+<li>Nausea is more likely on an empty stomach, especially with iron or zinc.</li>
+<li>Vitamin K can interfere with warfarin.</li>
+<li>Iron, zinc, calcium and magnesium can block some antibiotics and thyroid tablets. Our <a href="/science/when-to-take-vitamins-chart/">vitamin timing chart</a> shows the gaps to leave.</li>
+<li>Ask your doctor first if you are pregnant, have kidney disease or take regular medicines.</li>
+</ul>
+<h2>How the Super Routine Day Pack compares with this checklist</h2>
+<p>The <a href="/day-pack/">Super Routine Day Pack</a> is a multivitamin and multimineral sachet with <a href="/ingredients/multivitamins/">13 vitamins</a> and 7 trace minerals: 600 IU of vitamin D3, 2.2 mcg of B12 and 17 mg of zinc, plus L-theanine and Panax ginseng at 200 mg each. It has <strong>no iron and no calcium</strong>, so it is not the right choice if you need those. It comes with a <a href="/night-pack/">Night Pack</a> at ₹1,489 a month and launches in February 2027. If you want only a basic multivitamin, a simple tablet that passes the seven checks will cost less.</p>
+''',
+ "faq": [
+  ("Which multivitamin is best for daily use?", "One that gives vitamins and minerals at close to the Indian daily requirement, with no megadoses: about 600 IU of vitamin D, 2.2 mcg of B12 and 13 to 17 mg of zinc. Choose iron only if you need it."),
+  ("Can I take a multivitamin every day?", "Most healthy adults can take one multivitamin a day when the amounts are near the daily requirement. Do not combine two multivitamins, and ask your doctor if you take regular medicines."),
+  ("When should I take a multivitamin, morning or night?", "With a meal that contains some fat, because vitamins A, D, E and K need it. Breakfast or lunch is easiest to remember. The meal matters more than the hour."),
+  ("Is a multivitamin with minerals better than one without?", "It covers more gaps, such as zinc, iodine and selenium. Check the amounts, and whether you want the version with iron."),
+ ],
+ "sources": [S_NIN, S_MVMS, S_D, S_B12, S_FE, S_ZN],
+},
+{
+ "path": SCI + "magnesium-glycinate-vs-citrate/", "crumb": "Magnesium Glycinate vs Citrate", "crumbs": SCI_CRUMB,
+ "schema_type": "Article", "published": "2026-12-28", "modified": "2026-12-28", "reviewed": "2026-12-28",
+ "about": "Magnesium glycinate compared with magnesium citrate and oxide",
+ "title": "Magnesium Glycinate vs Citrate vs Oxide: Which Is Better?",
+ "description": "Magnesium glycinate vs citrate vs oxide compared: absorption, stomach comfort, elemental magnesium, sleep and constipation, and which form suits you.",
+ "h1": "Magnesium glycinate vs citrate vs oxide: which is better?",
+ "blurb": "Absorption, stomach comfort, elemental magnesium and what the trials really show, plus which form suits sleep, constipation or a daily top-up.",
+ "answer": "For a <strong>daily top-up</strong>, <strong>magnesium glycinate</strong> is the usual choice because it is gentle on the stomach. <strong>Citrate</strong> has better evidence for absorption and suits people who also tend to be constipated. <strong>Oxide</strong> holds the most magnesium per tablet but is absorbed less well. The dose of elemental magnesium matters more than the form.",
+ "facts": [("Gentlest", "Glycinate"), ("Best absorption evidence", "Citrate"), ("Most magnesium by weight", "Oxide, 60%"), ("Limit from supplements", "350 mg/day")],
+ "body": '''
+<h2>Magnesium glycinate vs citrate vs oxide at a glance</h2>
+<div class="tw"><table><thead><tr><th></th><th>Glycinate (bisglycinate)</th><th>Citrate</th><th>Oxide</th></tr></thead><tbody>
+<tr><td>Bound to</td><td>Glycine, an amino acid</td><td>Citric acid</td><td>Oxygen</td></tr>
+<tr><td>Magnesium by weight</td><td>About 14%</td><td>About 11 to 16%</td><td>About 60%</td></tr>
+<tr><td>Absorption evidence</td><td>Small, mixed studies</td><td>More bioavailable than oxide (NIH)</td><td>Lower (NIH)</td></tr>
+<tr><td>Stomach</td><td>Gentle for most people</td><td>Can loosen stools</td><td>Among the forms most linked to diarrhoea</td></tr>
+<tr><td>Usually chosen for</td><td>Daily top-up, evening routine</td><td>Daily top-up with a tendency to constipation</td><td>Antacids and low-cost tablets</td></tr>
+</tbody></table></div>
+<h2>Which form is absorbed best?</h2>
+<p>The NIH says magnesium aspartate, citrate, lactate and chloride are more bioavailable than oxide and sulfate. It does not rank glycinate, and you should be wary of labels that claim it is "the most absorbable".</p>
+<p>Two human studies show why. In 12 patients who had part of the small bowel removed, absorption was almost the same for glycinate and oxide overall (23.5% against 22.8%). Glycinate did better only in the four patients who absorbed oxide worst, and all 12 tolerated it better. In a 2024 study of 40 healthy adults, blood magnesium rose after oxide and after citrate at one time point each, and did not rise significantly after bisglycinate. That study tested a competing ingredient and had authors from the company behind it, so it is not the last word.</p>
+<h2>Which is better for sleep?</h2>
+<p>Glycinate has the most direct trial. In 155 adults with poor sleep, 250 mg of elemental magnesium as bisglycinate lowered an insomnia score slightly more than placebo over four weeks. The authors called the effect small. No large trial has compared glycinate with citrate for sleep, so nobody can say which wins. Details are in our <a href="/ingredients/magnesium-glycinate/">magnesium glycinate guide</a>.</p>
+<h2>Which is better for constipation?</h2>
+<p>Citrate, because it draws water into the bowel. That is also its drawback if your stomach is sensitive. If constipation lasts more than a couple of weeks, or comes with bleeding or weight loss, see a doctor rather than changing supplements.</p>
+<h2>Is magnesium bisglycinate the same as glycinate?</h2>
+<p>Yes, in practice. Bisglycinate means one magnesium bound to two glycine molecules, which is what most labels mean by glycinate. "Chelated magnesium glycinate" describes the same bond. The word to look for is <strong>buffered</strong>: it means magnesium oxide has been added, which raises the magnesium figure and lowers the comfort advantage.</p>
+<h2>How to compare two magnesium labels</h2>
+<ol>
+<li>Find the <strong>elemental magnesium</strong> per serving, not the compound weight.</li>
+<li>Check how many tablets make one serving.</li>
+<li>Keep the total from supplements at or below 350 mg a day.</li>
+<li>Look for "buffered" or "with magnesium oxide" in the ingredients.</li>
+</ol>
+<p>Our free <a href="/science/supplement-label-calculator/">elemental magnesium calculator</a> does the maths, and <a href="/science/elemental-magnesium-explained/">elemental magnesium explained</a> covers other forms.</p>
+<h2>Who should be careful with any form</h2>
+<ul>
+<li><strong>Kidney disease:</strong> do not take magnesium without medical advice.</li>
+<li><strong>Antibiotics such as doxycycline or ciprofloxacin:</strong> take them at least 2 hours before, or 4 to 6 hours after, magnesium.</li>
+<li><strong>Osteoporosis tablets such as alendronate:</strong> keep 2 hours apart.</li>
+<li><strong>Diuretics and long-term acidity medicines:</strong> these can change magnesium levels, so ask your doctor.</li>
+</ul>
+<h2>Why we use glycinate in the Night Pack</h2>
+<p>The Super Routine <a href="/night-pack/">Night Pack</a> uses magnesium glycinate giving 300 mg of elemental magnesium. We chose it for stomach comfort in something taken every evening, not because it is proven to absorb better. If constipation is your main concern, citrate may suit you more.</p>
+''',
+ "faq": [
+  ("Is magnesium glycinate or citrate better?", "Glycinate is the gentler choice for daily use. Citrate has better evidence for absorption and can help if you tend to be constipated. Compare the elemental magnesium per serving either way."),
+  ("Can I take magnesium glycinate and citrate together?", "You can, but add up the elemental magnesium from both and stay at or below 350 mg a day from supplements. There is no clear benefit in combining them."),
+  ("Why is magnesium oxide so common?", "It is cheap and contains about 60% magnesium, so tablets can be small. It is less bioavailable than citrate and is among the forms most linked to diarrhoea."),
+  ("Which magnesium is best to take at night?", "Any form can be taken at night. Many people choose glycinate because it is gentle on the stomach. The sleep evidence is modest."),
+ ],
+ "sources": [S_MG,
+  ("Schuette et al. (1994), JPEN: bioavailability of magnesium diglycinate vs magnesium oxide", "https://doi.org/10.1177/0148607194018005430"),
+  ("Pajuelo et al. (2024), Nutrients: magnesium absorption and side effects across sources", "https://doi.org/10.3390/nu16244367"),
+  ("Schuster et al. (2025), Nature and Science of Sleep: magnesium bisglycinate in adults reporting poor sleep", "https://doi.org/10.2147/NSS.S524348")],
+},
+{
  "path": SCI + "when-to-take-vitamins-chart/", "crumb": "When to Take Vitamins Chart", "crumbs": SCI_CRUMB,
  "schema_type": "Article", "published": "2026-12-28", "modified": "2026-12-28", "reviewed": "2026-12-28",
  "about": "Timing of vitamin and mineral supplements",
