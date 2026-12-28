@@ -82,6 +82,8 @@ def page_html(p):
                   "alternateName": ["SuperRoutine", "Super Routine Supplements", "Super Routine Daily Supplements", "superroutine.in"],
                   "url": SITE + "/", "logo": SITE + "/assets/logo-square.png",
                   "sameAs": ["https://www.instagram.com/super.routine/", "https://www.linkedin.com/company/super-routine/"]})
+    if p.get("merge_org"):
+        graph[-1] = {**graph[-1], **p["merge_org"]}
     if p.get("faq"):
         graph.append({"@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip_tags(a)}}
@@ -111,7 +113,7 @@ def page_html(p):
     join = ('<section class="join"><h2>Join the founding list</h2><p>Get first access and the founding price '
             'when Super Routine launches.</p><a href="/#join">Claim your spot →</a></section>')
     nav = "".join(f'<a href="{u}">{esc(t)}</a>' for t, u in NAV)
-    foot = "".join(f'<a href="{u}">{esc(t)}</a>' for t, u in [("Home", "/")] + NAV[:3] + [("Science", "/science/")] + NAV[3:] + [("FAQ", "/faq/")])
+    foot = "".join(f'<a href="{u}">{esc(t)}</a>' for t, u in [("Home", "/")] + NAV[:3] + [("Science", "/science/")] + NAV[3:] + [("FAQ", "/faq/"), ("Policies", "/policies/"), ("Press", "/press/")])
 
     content = p["inner"] if "inner" in p else "\n".join(
         [answer, facts, p["body"], faq, disclaimer, sources])
@@ -153,7 +155,7 @@ def page_html(p):
 </article>
 {join}
 </main>
-<footer><div class="in"><nav aria-label="Footer">{foot}</nav><p>Super Routine LLP, Shriram Society, Warje, Pune, Maharashtra. FSSAI Lic. No. 11526996001416.</p><p>© 2026 Super Routine. Food supplements are not a substitute for a varied, balanced diet and a healthy lifestyle.</p></div></footer>
+<footer><div class="in"><nav aria-label="Footer">{foot}</nav><p>Super Routine LLP, Shriram Society, Warje, Pune, Maharashtra. FSSAI Lic. No. 11526996001416. Contact: <a href="mailto:superroutineindia@gmail.com">superroutineindia@gmail.com</a>, <a href="tel:+919529966963">+91 95299 66963</a>.</p><p>© {TODAY[:4]} Super Routine. Food supplements are not a substitute for a varied, balanced diet and a healthy lifestyle.</p></div></footer>
 </body>
 </html>
 '''

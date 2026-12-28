@@ -519,6 +519,7 @@ SCIENCE = [
  "body": '''
 <p>Most "best multivitamin" lists rank products by sales or ratings. Ratings tell you about taste and delivery, not about doses. This guide gives you the numbers to check any multivitamin tablet, capsule or sachet yourself. We make a daily supplement too, so we have not ranked or named other brands.</p>
 <h2>Indian daily requirement: what a good multivitamin should be near</h2>
+<p>These figures assume moderate activity. The <a href="/science/indian-rda-chart/">full Indian RDA chart</a> also covers sedentary adults, pregnancy and upper limits.</p>
 <div class="tw"><table><thead><tr><th>Nutrient</th><th>Men</th><th>Women</th></tr></thead><tbody>
 <tr><td>Vitamin A</td><td>1,000 mcg</td><td>840 mcg</td></tr>
 <tr><td>Vitamin C</td><td>80 mg</td><td>65 mg</td></tr>
@@ -570,6 +571,7 @@ SCIENCE = [
 </ul>
 <h2>How the Super Routine Day Pack compares with this checklist</h2>
 <p>The <a href="/day-pack/">Super Routine Day Pack</a> is a multivitamin and multimineral sachet with <a href="/ingredients/multivitamins/">13 vitamins</a> and 7 trace minerals: 600 IU of vitamin D3, 2.2 mcg of B12 and 17 mg of zinc, plus L-theanine and Panax ginseng at 200 mg each. It has <strong>no iron and no calcium</strong>, so it is not the right choice if you need those. It comes with a <a href="/night-pack/">Night Pack</a> at ₹1,489 a month and launches in February 2027. If you want only a basic multivitamin, a simple tablet that passes the seven checks will cost less.</p>
+<p>Still deciding what you need at all? Read our guide to the <a href="/science/best-daily-supplements-india/">best daily supplements in India</a>.</p>
 ''',
  "faq": [
   ("Which multivitamin is best for daily use?", "One that gives vitamins and minerals at close to the Indian daily requirement, with no megadoses: about 600 IU of vitamin D, 2.2 mcg of B12 and 13 to 17 mg of zinc. Choose iron only if you need it."),
@@ -692,6 +694,7 @@ SCIENCE = [
 <p>None is proven harmful at night. High-dose B12 is the one with some reason for caution, and iron or zinc on an empty stomach at bedtime may upset you. A multivitamin with no dinner alongside it is also a poor fit, because the fat-soluble vitamins need food. For what does suit the evening, see <a href="/science/best-supplements-for-night/">the best supplements to take at night</a>.</p>
 <h2>How Super Routine handles timing</h2>
 <p>We built the chart into two sachets. The <a href="/day-pack/">Day Pack</a> goes after breakfast because it holds the fat-soluble vitamins and zinc. The <a href="/night-pack/">Night Pack</a> goes after dinner, with magnesium, ashwagandha and omega-3. There is no iron or calcium in either, so nothing inside competes with them. Questions are answered in the <a href="/faq/">Super Routine FAQ</a>.</p>
+<p>For pairs that clash, see <a href="/science/supplements-not-to-take-together/">which vitamins should not be taken together</a>.</p>
 ''',
  "faq": [
   ("What is the best time of day to take vitamins?", "With breakfast or lunch for most people, because vitamins A, D, E and K need a meal with fat and a daytime meal is easy to remember. The food matters more than the hour."),
@@ -731,7 +734,7 @@ SCIENCE = [
 <tr><td>4,000 IU</td><td>100 mcg</td></tr>
 <tr><td>60,000 IU</td><td>1,500 mcg</td></tr>
 </tbody></table></div>
-<p>A 60,000 IU sachet is a weekly or monthly treatment dose used on a doctor's advice, not a daily one. See <a href="/science/vitamin-d-60000-iu-vs-daily-600-iu/">vitamin D 60,000 IU vs daily 600 IU</a>.</p>
+<p>A 60,000 IU sachet is a weekly or monthly treatment dose used on a doctor's advice, not a daily one. See <a href="/science/vitamin-d-60000-iu-vs-daily-600-iu/">vitamin D 60,000 IU vs daily 600 IU</a>, or our guide to <a href="/ingredients/vitamin-d3-k2/">vitamin D3 with K2</a>.</p>
 <h2>Elemental magnesium calculator</h2>
 <div class="calc"><div class="g"><label style="grid-column:1/-1">Form<select id="mform"><option value="0.6030">Magnesium oxide</option><option value="0.1616">Magnesium citrate</option><option value="0.1554">Magnesium malate</option><option value="0.1410" selected>Magnesium glycinate (bisglycinate)</option><option value="0.0892">Magnesium taurate</option><option value="0.0825">Magnesium L-threonate</option></select></label><label>Compound per serving (mg)<input id="mmg" type="number" inputmode="decimal" min="0" value="1000"></label></div><output id="mout" for="mform mmg">About 141 mg of elemental magnesium</output><small id="mnote"></small></div>
 <div class="tw"><table><thead><tr><th>Form (pure compound)</th><th>Magnesium share</th><th>In 1,000 mg</th><th>Needed for 300 mg elemental</th></tr></thead><tbody>
@@ -745,6 +748,7 @@ SCIENCE = [
 <p>These shares are calculated from the chemical formula of the pure, dry compound. Real ingredients contain water, and some products are buffered with oxide, so the "elemental magnesium" line on the pack always wins. If a label claims much more than this table allows, ask the brand how. Background: <a href="/science/elemental-magnesium-explained/">elemental magnesium explained</a>.</p>
 <h2>Omega-3 strength calculator</h2>
 <div class="calc"><div class="g"><label>Fish oil per serving (mg)<input id="ofo" type="number" inputmode="decimal" min="1" value="1000"></label><label>EPA (mg)<input id="oepa" type="number" inputmode="decimal" min="0" value="180"></label><label>DHA (mg)<input id="odha" type="number" inputmode="decimal" min="0" value="120"></label></div><output id="oout" for="ofo oepa odha">300 mg EPA + DHA (30% of the oil)</output><small>EPA + DHA is the number to compare, not "1000 mg fish oil".</small></div>
+<p>What the forms mean: <a href="/ingredients/omega-3-rtg/">rTG fish oil, EPA, DHA and dose</a>.</p>
 <h2>Cost per day calculator</h2>
 <div class="calc"><div class="g"><label>Pack price (₹)<input id="cp" type="number" inputmode="decimal" min="0" value="600"></label><label>Tablets in pack<input id="cn" type="number" inputmode="numeric" min="1" value="60"></label><label>Tablets per day<input id="cd" type="number" inputmode="decimal" min="0.5" step="0.5" value="2"></label></div><output id="cout" for="cp cn cd">₹20.00 a day, lasts 30 days</output><small>A "60 tablet" pack at two a day is a one-month pack.</small></div>
 <script>(function(){var $=function(i){return document.getElementById(i)},n=function(i){var v=parseFloat($(i).value);return isFinite(v)&&v>=0?v:0},f=function(x,d){return x.toLocaleString("en-IN",{maximumFractionDigits:d})};
@@ -1930,7 +1934,10 @@ SCIENCE_HUB = {
  "sources": [],
 }
 
-PAGES = PAGES + [SCIENCE_HUB] + SCIENCE
+from food_pages import FOOD_PAGES  # noqa: E402
+from policies import POLICIES, PRESS  # noqa: E402
+
+PAGES = PAGES + [SCIENCE_HUB] + FOOD_PAGES + SCIENCE + [POLICIES, PRESS]
 
 # ================================================================ BRAND FAQ
 FAQ_PAGE = {
