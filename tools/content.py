@@ -507,6 +507,96 @@ S_GEPPERT = ("Geppert et al. (2005), Lipids: microalgae DHA supplementation in v
 SCIENCE = [
 # ---------------------------------------------------------------- IS IT SAFE TO TAKE SUPPLEMENTS EVERY DAY
 {
+ "path": SCI + "ace-blend-vs-wellbeing-nutrition/", "crumb": "Ace Blend vs Wellbeing Nutrition", "crumbs": SCI_CRUMB,
+ "schema_type": "Article", "published": "2026-12-28", "modified": "2026-12-28", "reviewed": "2026-12-28",
+ "about": "Comparison of Ace Blend and Wellbeing Nutrition supplements",
+ "title": "Ace Blend vs Wellbeing Nutrition: Magnesium, Omega-3, Multi",
+ "description": "Ace Blend vs Wellbeing Nutrition compared from their product pages: magnesium, omega-3 and multivitamin doses, forms, cost per day and what labels leave out.",
+ "h1": "Ace Blend vs Wellbeing Nutrition: magnesium, omega-3 and multivitamin compared",
+ "blurb": "Two popular Indian brands compared label by label: magnesium forms, EPA + DHA, multivitamins, cost per day and the details to check before you buy.",
+ "answer": "Neither brand wins every category. For <strong>magnesium</strong>, Ace Blend costs less per day and states its elemental dose; Wellbeing Nutrition adds magnesium threonate and a time-release capsule. For <strong>omega-3</strong>, the top products list the <strong>same total, 1,271 mg EPA + DHA</strong> per serving, and Ace Blend has the lower MRP. For a <strong>multivitamin</strong>, Wellbeing Nutrition covers more minerals, while Ace Blend is one capsule a day.",
+ "facts": [("Magnesium MRP per day", "₹29 vs ₹47"), ("EPA + DHA per serving", "1,271 mg each"), ("Omega-3 MRP per day", "₹47 vs ₹67"), ("Checked", "28 Dec 2026")],
+ "body": f'''
+<div class="note"><p><strong>Our interest:</strong> we make Super Routine, a daily supplement that competes with both brands, so read this knowing that. We have no commercial link with either company. Everything below comes from product pages we opened, listed under Sources. We did not test any product in a lab.</p></div>
+<h2>Ace Blend vs Wellbeing Nutrition at a glance</h2>
+<div class="tw"><table><thead><tr><th></th><th>Ace Blend</th><th>Wellbeing Nutrition</th></tr></thead><tbody>
+<tr><td>Magnesium product</td><td>Max Magnesium, 60 tablets</td><td>Triple Magnesium Complex, 60 capsules</td></tr>
+<tr><td>Magnesium MRP</td><td>₹879</td><td>₹1,399</td></tr>
+<tr><td>Omega-3 product</td><td>Outshine, 60 softgels</td><td>4x Strength Omega 3, 60 softgels</td></tr>
+<tr><td>Omega-3 MRP</td><td>₹1,399</td><td>₹1,999</td></tr>
+<tr><td>Men's multivitamin</td><td>Methylated Multivitamin, 60 capsules</td><td>Multi + Omega for Him Slow, 60 capsules</td></tr>
+<tr><td>Multivitamin MRP</td><td>₹1,199</td><td>₹1,399</td></tr>
+</tbody></table></div>
+<p>We use MRP because discounts change from week to week and from shop to shop. Check the live price before you decide.</p>
+<h2>Ace Blend vs Wellbeing Nutrition magnesium</h2>
+<div class="tw"><table><thead><tr><th></th><th>Ace Blend Max Magnesium</th><th>Wellbeing Nutrition Triple Magnesium</th></tr></thead><tbody>
+<tr><td>Forms</td><td>Glycinate, liposomal (Lipoza), Aquamin marine magnesium</td><td>Bisglycinate, threonate, citrate (Aquamin marine magnesium)</td></tr>
+<tr><td>Elemental magnesium per serving</td><td>440 mg</td><td>Not in the page text we could read</td></tr>
+<tr><td>Extras</td><td>Calcium, vitamin D3, vitamin B12 (amounts not stated in the text)</td><td>None listed; time-release capsule</td></tr>
+<tr><td>Directions</td><td>2 tablets a day</td><td>2 capsules a day, after dinner or before bed</td></tr>
+<tr><td>MRP per day</td><td>About ₹29</td><td>About ₹47</td></tr>
+</tbody></table></div>
+<p><strong>The dose needs a second look.</strong> The NIH sets the adult upper limit for magnesium <em>from supplements</em> at 350 mg a day, because higher amounts commonly cause diarrhoea, nausea and cramping. A 440 mg serving is above that, so ask your doctor first, and do not take it without medical advice if you have kidney disease.</p>
+<p><strong>The extras cut both ways.</strong> Added D3, B12 and calcium are convenient if you take nothing else. If you already use a multivitamin, they add to your totals. Wellbeing Nutrition's page does not state a milligram figure in its text, so check the elemental magnesium on the pack. Our guide to <a href="/science/elemental-magnesium-explained/">elemental magnesium</a> shows how, and <a href="/ingredients/magnesium-glycinate/">magnesium glycinate benefits and dose</a> covers what trials found.</p>
+<h2>Ace Blend vs Wellbeing Nutrition omega-3</h2>
+<div class="tw"><table><thead><tr><th>Per serving (2 softgels)</th><th>Ace Blend Outshine</th><th>Wellbeing Nutrition 4x Strength</th></tr></thead><tbody>
+<tr><td>Fish oil</td><td>1,650 mg (listed as total fatty acids)</td><td>1,850 mg</td></tr>
+<tr><td>EPA</td><td>743 mg</td><td>763 mg</td></tr>
+<tr><td>DHA</td><td>528 mg</td><td>508 mg</td></tr>
+<tr><td><strong>EPA + DHA</strong></td><td><strong>1,271 mg</strong></td><td><strong>1,271 mg</strong></td></tr>
+<tr><td>Form</td><td>Not stated on the listing we read</td><td>Triglyceride</td></tr>
+<tr><td>Fish</td><td>Peruvian anchovy</td><td>Wild-caught deep sea fish</td></tr>
+<tr><td>MRP per day</td><td>About ₹47</td><td>About ₹67</td></tr>
+</tbody></table></div>
+<p>On the number that matters most, EPA + DHA, the two are equal. "4x strength" is a marketing phrase on both, so compare milligrams instead. The remaining differences are price, the stated triglyceride form, and lab reports: Wellbeing Nutrition links heavy metal and oxidation reports on its page, while the Ace Blend listing we read says mercury-free without linking a report. Ask either brand for the report for your batch.</p>
+<p>Both are fish-based, so neither suits vegetarians; see <a href="/science/omega-3-for-vegetarians-india/">omega-3 for vegetarians in India</a>. If you take a blood thinner, speak to your doctor before using fish oil.</p>
+<h2>Ace Blend vs Wellbeing Nutrition multivitamin</h2>
+<div class="tw"><table><thead><tr><th></th><th>Ace Blend for Men</th><th>Wellbeing Nutrition for Him</th></tr></thead><tbody>
+<tr><td>Per day</td><td>1</td><td>2 capsules</td></tr>
+<tr><td>Minerals listed</td><td>Zinc, selenium, iodine</td><td>Zinc, selenium, iodine, iron, copper, manganese, chromium, molybdenum, boron</td></tr>
+<tr><td>Folate and B12</td><td>Quatrefolic folate, methylcobalamin</td><td>Folic acid, methylcobalamin</td></tr>
+<tr><td>Extras</td><td>Choline, taurine, lycopene, grapeseed extract</td><td>Algal DHA, digestive enzymes, plant extracts including ginseng</td></tr>
+<tr><td>MRP per day</td><td>About ₹20</td><td>About ₹47</td></tr>
+</tbody></table></div>
+<p>Neither page gave us readable amounts for each nutrient, so we cannot say which is better dosed. Look at the nutrition panel photo or the pack. Two points to check: the Wellbeing Nutrition product contains <strong>iron</strong>, which is best taken only if your diet or a blood test shows a need, and the NIH says no form of B12 has been shown to be better than another, so "methylated" alone is not a reason to pay more.</p>
+<h2>Which should you choose?</h2>
+<ul>
+<li><strong>Lowest MRP per day:</strong> Ace Blend, in all three categories.</li>
+<li><strong>Magnesium threonate or a time-release capsule:</strong> Wellbeing Nutrition.</li>
+<li><strong>Omega-3 with the form and lab reports shown on the page:</strong> Wellbeing Nutrition. For the same EPA + DHA at a lower MRP: Ace Blend.</li>
+<li><strong>Vegetarian or vegan:</strong> neither fish oil. Look for algal oil.</li>
+<li><strong>You need only one nutrient:</strong> a plain single-nutrient product may cost less than either. Start with our <a href="/science/best-daily-supplements-india/">honest guide to the best daily supplements in India</a>.</li>
+</ul>
+<h2>What to check on any supplement label in India</h2>
+<ol>
+<li><strong>Elemental minerals</strong>, not compound weight.</li>
+<li><strong>EPA + DHA</strong> per serving, not total fish oil.</li>
+<li><strong>Serving size.</strong> A pack of 60 lasts 30 days at two a day.</li>
+<li><strong>Overlap.</strong> Add up vitamin D, magnesium and zinc across everything you take. See <a href="/science/supplements-not-to-take-together/">supplements not to take together</a>.</li>
+<li><strong>A batch lab report</strong> and an FSSAI licence number.</li>
+</ol>
+<h2>Where Super Routine fits</h2>
+<p>Super Routine takes a different approach: one routine in two sachets instead of separate bottles. The <a href="/day-pack/">Day Pack</a> has 13 vitamins and 7 trace minerals at 100% RDA, with L-theanine and Panax ginseng. The <a href="/night-pack/">Night Pack</a> has 300 mg of elemental magnesium as glycinate, 600 mg of ashwagandha KSM-66 and 580 mg of EPA + DHA. It costs ₹1,489 a month, about ₹50 a day.</p>
+<p>To be fair about the trade-offs: both brands above give more than twice our EPA + DHA, our omega-3 is also fish oil, and Super Routine launches in February 2027, so you cannot buy it today. If you want high-dose omega-3 or only magnesium, a single product suits you better. <a href="/science/super-routine-vs-separate-supplements/">Super Routine vs separate supplements</a> helps you do the maths, and the <a href="/faq/">Super Routine FAQ</a> covers the rest.</p>
+''',
+ "faq": [
+  ("Is Ace Blend or Wellbeing Nutrition better for magnesium?", "It depends on what you want. Ace Blend Max Magnesium states 440 mg of elemental magnesium per serving and has the lower MRP, but that is above the NIH upper limit of 350 mg a day from supplements. Wellbeing Nutrition adds magnesium threonate and a time-release capsule at a higher MRP."),
+  ("Which has more omega-3, Ace Blend or Wellbeing Nutrition?", "They are equal on EPA + DHA. Ace Blend Outshine lists 743 mg EPA and 528 mg DHA; Wellbeing Nutrition 4x Strength lists 763 mg EPA and 508 mg DHA. Both total 1,271 mg per two softgels."),
+  ("Can I take Ace Blend magnesium with a multivitamin?", "Check the overlap first. Ace Blend Max Magnesium also contains vitamin D3, vitamin B12 and calcium, so those add to whatever is in your multivitamin. Ask your doctor or pharmacist if you take any medicine."),
+  ("Is Super Routine connected to Ace Blend or Wellbeing Nutrition?", "No. Super Routine is an independent brand founded by Shubham Pasalkar and competes with both. Brand names on this page belong to their owners and are used only to compare products."),
+ ],
+ "sources": [
+  ("Wellbeing Nutrition: Triple Magnesium Complex product page", "https://wellbeingnutrition.com/products/triple-magnesium-complex"),
+  ("Wellbeing Nutrition: 4x Strength Omega 3 Fish Oil product page", "https://wellbeingnutrition.com/products/omega-4x"),
+  ("Wellbeing Nutrition: Multi + Omega for Him Slow product page", "https://wellbeingnutrition.com/products/postnatal-vitamin-capsules"),
+  ("Kindlife: Ace Blend Max Magnesium, 60 tablets", "https://www.kindlife.in/440mg-elemental-max-magnesium-1600mg-triple-complex-calcium-vitamin-b12-and-d3-60-tablets/"),
+  ("HyugaLife: Ace Blend Max Magnesium", "https://hyugalife.com/product/ace-blend-max-magnesium-tablets-440mg-magnesium-glycinate-liposomal-lipozar-aquaminr-calcium-vitamin-b12-d3-supplement-tablets-for-men-women"),
+  ("HyugaLife: Ace Blend Outshine Omega-3", "https://hyugalife.com/product/ace-blend-outshine-omega-3-fish-oil-capsules-softgels-180-1650-mg-fatty-acids-2-capsules-for-quadruple-strength-with-743mg-epa-528-mg-dha-no-fishy-burps-supports-heart-brain-joints-eyes"),
+  ("Nykaa Man: Ace Blend Outshine, 60 capsules (MRP)", "https://www.nykaaman.com/ace-blend-outshine-1650-mg-with-743-epa-528-dha-omega-3-fish-oil-capsules/p/26530840"),
+  ("Kindlife: Ace Blend Methylated Multivitamin for Men", "https://www.kindlife.in/methylated-multivitamin-for-men-supports-immunity-focus-and-heart-health-60-capsules/"),
+  S_MG, S_B12, S_OM],
+},
+{
  "path": SCI + "is-it-safe-to-take-supplements-every-day/", "crumb": "Is It Safe to Take Supplements Every Day?", "crumbs": SCI_CRUMB,
  "schema_type": "Article", "published": "2026-10-29", "about": "Safety of taking dietary supplements every day",
  "blurb": "When daily supplements are safe, the upper limits that matter, how doubling up goes wrong, herbs with limited long-term data, and who should ask a doctor first.",
