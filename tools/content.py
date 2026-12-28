@@ -647,13 +647,13 @@ function c(){var d=n("cd"),k=n("cn");$("cout").textContent=d>0&&k>0?"₹"+(n("cp
  "schema_type": "Article", "published": "2026-12-28", "modified": "2026-12-28", "reviewed": "2026-12-28",
  "about": "Comparison of multivitamin tablets sold in India",
  "title": "Centrum vs Revital vs HK Vitals vs Carbamide Forte: Doses",
- "description": "Centrum, Revital H, HK Vitals and Carbamide Forte multivitamins compared with the Indian daily requirement: vitamin D, B12, zinc, iron and price per day.",
+ "description": "Centrum, Revital H, HK Vitals and Carbamide Forte multivitamins compared with the Indian daily requirement: vitamin D, B12, zinc, iron and ginseng.",
  "h1": "Centrum vs Revital vs HK Vitals vs Carbamide Forte: which multivitamin covers more?",
- "blurb": "Four popular multivitamins scored against the ICMR-NIN daily requirement for men: vitamin D, B12, zinc, iron, ginseng and price per day.",
- "answer": "On the listings we read, <strong>HK Vitals Multivitamin Plus Men</strong> comes closest to the Indian daily requirement, reaching at least 90% for 8 of the 9 nutrients we compared. <strong>Centrum Men</strong> is the low-iron choice with full vitamin D and B12. <strong>Revital H</strong> is mainly a ginseng product with lighter vitamin doses. <strong>Carbamide Forte</strong> costs the least per day. The right one depends on whether you need the iron.",
+ "blurb": "Four popular multivitamins scored against the ICMR-NIN daily requirement for men: vitamin D, B12, zinc, iron and ginseng.",
+ "answer": "On the listings we read, <strong>HK Vitals Multivitamin Plus Men</strong> comes closest to the Indian daily requirement, reaching at least 90% for 8 of the 9 nutrients we compared. <strong>Centrum Men</strong> is the low-iron choice with full vitamin D and B12. <strong>Revital H</strong> lists the most ginseng, with smaller vitamin amounts. <strong>Carbamide Forte</strong> sits in the middle for most nutrients. The right one depends on your diet and whether you need the iron.",
  "facts": [("Closest to Indian RDA", "HK Vitals Plus Men"), ("Lowest iron", "Centrum Men, 3.7 mg"), ("Most ginseng", "Revital H, 212.5 mg"), ("Checked", "28 Dec 2026")],
  "body": '''
-<div class="note"><p><strong>Our interest:</strong> we make Super Routine, which competes with these brands. We have no commercial link with any of them, and we did not lab-test anything. The figures come from the shop and pharmacy listings under Sources. Formulas change, so the pack in your hand is the final word.</p></div>
+<div class="note"><p><strong>Our interest:</strong> we make Super Routine, which competes with these brands. We have no commercial link with any of them, and we did not lab-test anything. The figures come from the shop and pharmacy listings under Sources. Formulas change, so the pack in your hand is the final word. Brand names are trademarks of their owners and are used here only to identify the products. We are not affiliated with or endorsed by them. If a figure is wrong or out of date, message us on <a href="https://www.instagram.com/super.routine/" rel="noopener">Instagram</a> and we will check and correct it.</p></div>
 <h2>Doses compared with the Indian daily requirement</h2>
 <p>The percentage in brackets is the share of the daily requirement for men in the ICMR-National Institute of Nutrition 2020 brief note. That requirement covers food and supplements together, so a tablet does not need to reach 100%. On a phone, swipe the table sideways to see all four brands.</p>
 <div class="tw"><table><thead><tr><th>Nutrient</th><th>RDA, men</th><th>Revital H (capsule)</th><th>Centrum Men</th><th>HK Vitals Plus Men</th><th>Carbamide Forte with Probiotics</th></tr></thead><tbody>
@@ -667,45 +667,36 @@ function c(){var d=n("cd"),k=n("cn");$("cout").textContent=d>0&&k>0?"₹"+(n("cp
 <tr><td>Iodine</td><td>150 mcg</td><td>100 mcg (67%)</td><td>140 mcg (93%)</td><td>140 mcg (93%)</td><td>150 mcg (100%)</td></tr>
 <tr><td>Magnesium</td><td>440 mg</td><td>3 mg (1%)</td><td>66 mg (15%)</td><td>132 mg (30%)</td><td>105 mg (24%)</td></tr>
 <tr><td>Ginseng extract</td><td>None set</td><td>212.5 mg</td><td>None listed</td><td>27 mg</td><td>21 mg</td></tr>
-<tr><td>Price per day</td><td></td><td>About ₹10</td><td>About ₹14</td><td>About ₹18</td><td>About ₹5</td></tr>
 </tbody></table></div>
-<p>Prices: Revital H MRP ₹293.64 for 30, Centrum Men MRP ₹720 for 50, HK Vitals listed at ₹529 for 30, Carbamide Forte MRP ₹850 for 180. Discounts and pack sizes change these a lot.</p>
 <h2>Centrum vs Revital</h2>
-<p>These two do different jobs. Centrum Men gives the full requirement of vitamin D, vitamin C and B12, with little iron. Revital H gives about half the vitamin D and a third of the B12, but 212.5 mg of Panax ginseng extract, which Centrum does not contain. For filling vitamin gaps, Centrum covers more. If ginseng is the reason you are buying, Revital H is the one that has a meaningful amount.</p>
+<p>These two are built differently. Centrum Men lists the full requirement of vitamin D, vitamin C and B12, with little iron. Revital H gives about half the vitamin D and a third of the B12, but 212.5 mg of Panax ginseng extract, which Centrum does not contain. On these listings Centrum covers more of the vitamin requirement, and Revital H has the most ginseng of the four.</p>
 <h2>Centrum vs HK Vitals</h2>
 <p>HK Vitals Plus Men lists higher zinc (17 mg against 11 mg), magnesium and B6. The big difference is iron: <strong>19 mg against 3.7 mg</strong>. That is useful if you are low in iron and unnecessary if you are not. HK Vitals sells several multivitamins with different formulas, so check the exact name on the pack.</p>
 <h2>Carbamide Forte vs HK Vitals</h2>
-<p>Carbamide Forte is far cheaper per tablet, with moderate doses: 67% of the vitamin D requirement, 45% of B12 and 71% of zinc. HK Vitals Plus Men is closer to full requirement for most nutrients at a higher price. Carbamide Forte uses vitamin K2 (MK-7) where HK Vitals and Centrum use K1. The listing we read is the 34-ingredient version; newer packs advertise 45 ingredients, so compare the label you buy.</p>
-<h2>What about Supradyn?</h2>
-<p>Supradyn Daily follows an older high-dose style. Listings show 5,000 IU of vitamin A, 400 IU of vitamin D3 and 500 mcg of B12 per tablet. The vitamin A works out to about 1,500 mcg, which is more than the 1,000 mcg daily requirement for men and half of the 3,000 mcg adult upper limit from the NIH. Do not combine it with another vitamin A supplement, and avoid it in pregnancy unless your doctor advises it.</p>
+<p>Carbamide Forte lists moderate amounts: 67% of the vitamin D requirement, 45% of B12 and 71% of zinc. HK Vitals Plus Men lists amounts closer to the full requirement for most nutrients. More is not automatically better, because food supplies part of the requirement too. Carbamide Forte uses vitamin K2 (MK-7) where HK Vitals and Centrum use K1. The listing we read is the 34-ingredient version; newer packs advertise 45 ingredients, so compare the label you buy.</p>
 <h2>Do you need the iron?</h2>
 <p>This is the most important choice in the table. The NIH upper limit for adults is 45 mg of iron a day from food and supplements, and iron can cause constipation, nausea and stomach pain. Women with heavy periods and vegetarians are more likely to run low. Many men are not. If you are unsure, ask your doctor for a blood test before taking a high-iron multivitamin for months. Keep iron tablets away from children, because an overdose can be fatal.</p>
 <h2>How to choose a multivitamin in India</h2>
 <ol>
 <li><strong>Decide on iron first,</strong> using a blood test if you can.</li>
 <li><strong>Check vitamin D and B12.</strong> Look for amounts near 600 IU and 2.2 mcg. Vegetarians should pay special attention to B12.</li>
-<li><strong>Ignore the ingredient count.</strong> Thirty ingredients in tiny amounts are not better than fifteen in useful amounts.</li>
+<li><strong>Compare amounts,</strong> not the number of ingredients on the front of the pack.</li>
 <li><strong>Do not stack two multivitamins.</strong> The doses add up; see <a href="/science/is-it-safe-to-take-supplements-every-day/">is it safe to take supplements every day</a>.</li>
 <li><strong>Take it with a meal,</strong> because vitamins A, D, E and K need fat. Our <a href="/science/when-to-take-vitamins-chart/">vitamin timing chart</a> has the rest.</li>
 </ol>
-<h2>Where Super Routine fits</h2>
-<p>The Super Routine <a href="/day-pack/">Day Pack</a> has <a href="/ingredients/multivitamins/">13 vitamins</a> and <a href="/ingredients/trace-minerals/">7 trace minerals</a>, including vitamin D3 600 IU, B12 2.2 mcg and zinc 17 mg, plus 200 mg each of L-theanine and Panax ginseng. It has no iron. The <a href="/night-pack/">Night Pack</a> adds magnesium, ashwagandha and omega-3. At ₹1,489 a month, about ₹50 a day, it costs clearly more than any tablet here, and it launches in February 2027. If you only want a multivitamin, one of the tablets above is the cheaper answer. See <a href="/science/super-routine-vs-separate-supplements/">Super Routine vs separate supplements</a> for the full sums.</p>
 ''',
  "faq": [
   ("Which is better, Centrum or Revital?", "For vitamins, Centrum Men covers more: 600 IU of vitamin D and 2.2 mcg of B12, against 300 IU and 0.8 mcg in Revital H. Revital H is the one with ginseng, at 212.5 mg per capsule."),
   ("Which multivitamin is better, Centrum or HK Vitals?", "HK Vitals Multivitamin Plus Men lists more zinc, magnesium and vitamin B6, and much more iron. Centrum Men is the better fit if you do not need extra iron."),
-  ("Is Carbamide Forte better than HK Vitals?", "Carbamide Forte is cheaper per tablet. HK Vitals Plus Men is closer to the full Indian requirement for vitamin D, B12 and zinc. If your diet already covers much of the gap, the cheaper one may be enough."),
+  ("Is Carbamide Forte better than HK Vitals?", "Neither is better for everyone. HK Vitals Plus Men lists amounts closer to the full Indian requirement for vitamin D, B12 and zinc. Carbamide Forte lists moderate amounts, which may be enough if your diet already covers part of the need."),
   ("Should men take a multivitamin with iron?", "Only if diet or a blood test shows a need. The adult upper limit is 45 mg a day from all sources, and iron can cause constipation and nausea."),
  ],
  "sources": [S_NIN,
-  ("Truemeds: Revital H Men Capsule, composition and MRP", "https://www.truemeds.in/otc/revital-h-capsule-30-tm-cacr1-008139"),
-  ("Truemeds: Centrum Men Tablet, composition and MRP", "https://www.truemeds.in/otc/centrum-men-tablet-50-tm-tacr1-081158"),
-  ("Tata 1mg: HK Vitals Multivitamin Plus Men, composition and price", "https://www.1mg.com/otc/hk-vitals-multivitamin-plus-men-tablet-otc933694"),
+  ("Truemeds: Revital H Men Capsule, composition", "https://www.truemeds.in/otc/revital-h-capsule-30-tm-cacr1-008139"),
+  ("Truemeds: Centrum Men Tablet, composition", "https://www.truemeds.in/otc/centrum-men-tablet-50-tm-tacr1-081158"),
+  ("Tata 1mg: HK Vitals Multivitamin Plus Men, composition", "https://www.1mg.com/otc/hk-vitals-multivitamin-plus-men-tablet-otc933694"),
   ("Tata CLiQ: Carbamide Forte Multivitamins with Probiotics, composition", "https://luxury.tatacliq.com/carbamide-forte-multivitamins-probiotics-34-ingredient-vegetarian-tablets-for-immunity--180-pcs/p-mp000000011407534"),
-  ("Truemeds: Carbamide Forte Multivitamin with Probiotics, MRP", "https://truemeds.in/otc/carbamide-forte-multivitamin-with-probiotics-tablet-180-tm-tacr1-079904"),
-  ("Flipkart: Supradyn Daily Multivitamin", "https://www.flipkart.com/supradyn-daily-multivitamin-tablets/p/itm09269032595d1"),
-  S_FE,
-  ("NIH Office of Dietary Supplements: Supplements in pregnancy, table of upper limits", ODS + "Pregnancy-HealthProfessional/")],
+  S_FE],
 },
 {
  "path": SCI + "ace-blend-vs-wellbeing-nutrition/", "crumb": "Ace Blend vs Wellbeing Nutrition", "crumbs": SCI_CRUMB,
@@ -718,7 +709,7 @@ function c(){var d=n("cd"),k=n("cn");$("cout").textContent=d>0&&k>0?"₹"+(n("cp
  "answer": "Neither brand wins every category. For <strong>magnesium</strong>, Ace Blend costs less per day and states its elemental dose; Wellbeing Nutrition adds magnesium threonate and a time-release capsule. For <strong>omega-3</strong>, the top products list the <strong>same total, 1,271 mg EPA + DHA</strong> per serving, and Ace Blend has the lower MRP. For a <strong>multivitamin</strong>, Wellbeing Nutrition covers more minerals, while Ace Blend is one capsule a day.",
  "facts": [("Magnesium MRP per day", "₹29 vs ₹47"), ("EPA + DHA per serving", "1,271 mg each"), ("Omega-3 MRP per day", "₹47 vs ₹67"), ("Checked", "28 Dec 2026")],
  "body": f'''
-<div class="note"><p><strong>Our interest:</strong> we make Super Routine, a daily supplement that competes with both brands, so read this knowing that. We have no commercial link with either company. Everything below comes from product pages we opened, listed under Sources. We did not test any product in a lab.</p></div>
+<div class="note"><p><strong>Our interest:</strong> we make Super Routine, a daily supplement that competes with both brands, so read this knowing that. We have no commercial link with either company. Everything below comes from the product and shop listings under Sources. For Wellbeing Nutrition we read its own website; for Ace Blend we read shop listings, which may show less detail than the brand does. We did not test any product in a lab. Brand names are trademarks of their owners and are used here only to identify the products. We are not affiliated with or endorsed by them. If a figure is wrong or out of date, message us on <a href="https://www.instagram.com/super.routine/" rel="noopener">Instagram</a> and we will check and correct it.</p></div>
 <h2>Ace Blend vs Wellbeing Nutrition at a glance</h2>
 <div class="tw"><table><thead><tr><th></th><th>Ace Blend</th><th>Wellbeing Nutrition</th></tr></thead><tbody>
 <tr><td>Magnesium product</td><td>Max Magnesium, 60 tablets</td><td>Triple Magnesium Complex, 60 capsules</td></tr>
@@ -737,7 +728,7 @@ function c(){var d=n("cd"),k=n("cn");$("cout").textContent=d>0&&k>0?"₹"+(n("cp
 <tr><td>Directions</td><td>2 tablets a day</td><td>2 capsules a day, after dinner or before bed</td></tr>
 <tr><td>MRP per day</td><td>About ₹29</td><td>About ₹47</td></tr>
 </tbody></table></div>
-<p><strong>The dose needs a second look.</strong> The NIH sets the adult upper limit for magnesium <em>from supplements</em> at 350 mg a day, because higher amounts commonly cause diarrhoea, nausea and cramping. A 440 mg serving is above that, so ask your doctor first, and do not take it without medical advice if you have kidney disease.</p>
+<p><strong>Check the dose against the limit.</strong> The NIH sets the adult upper limit for magnesium <em>from supplements</em> at 350 mg a day, because higher amounts commonly cause diarrhoea, nausea and cramping. A 440 mg serving is above that, so ask your doctor first, and do not take it without medical advice if you have kidney disease.</p>
 <p><strong>The extras cut both ways.</strong> Added D3, B12 and calcium are convenient if you take nothing else. If you already use a multivitamin, they add to your totals. Wellbeing Nutrition's page does not state a milligram figure in its text, so check the elemental magnesium on the pack. Our guide to <a href="/science/elemental-magnesium-explained/">elemental magnesium</a> shows how, and <a href="/ingredients/magnesium-glycinate/">magnesium glycinate benefits and dose</a> covers what trials found.</p>
 <h2>Ace Blend vs Wellbeing Nutrition omega-3</h2>
 <div class="tw"><table><thead><tr><th>Per serving (2 softgels)</th><th>Ace Blend Outshine</th><th>Wellbeing Nutrition 4x Strength</th></tr></thead><tbody>
@@ -749,7 +740,7 @@ function c(){var d=n("cd"),k=n("cn");$("cout").textContent=d>0&&k>0?"₹"+(n("cp
 <tr><td>Fish</td><td>Peruvian anchovy</td><td>Wild-caught deep sea fish</td></tr>
 <tr><td>MRP per day</td><td>About ₹47</td><td>About ₹67</td></tr>
 </tbody></table></div>
-<p>On the number that matters most, EPA + DHA, the two are equal. "4x strength" is a marketing phrase on both, so compare milligrams instead. The remaining differences are price, the stated triglyceride form, and lab reports: Wellbeing Nutrition links heavy metal and oxidation reports on its page, while the Ace Blend listing we read says mercury-free without linking a report. Ask either brand for the report for your batch.</p>
+<p>On the number that matters most, EPA + DHA, the two are equal. Both are sold as "4x strength", so milligrams are the clearer comparison. Wellbeing Nutrition states the triglyceride form and links lab reports on its own page. The shop listing we read for Ace Blend says mercury-free and does not state the form; we did not check whether Ace Blend publishes this elsewhere. Ask either brand for the report for your batch.</p>
 <p>Both are fish-based, so neither suits vegetarians; see <a href="/science/omega-3-for-vegetarians-india/">omega-3 for vegetarians in India</a>. If you take a blood thinner, speak to your doctor before using fish oil.</p>
 <h2>Ace Blend vs Wellbeing Nutrition multivitamin</h2>
 <div class="tw"><table><thead><tr><th></th><th>Ace Blend for Men</th><th>Wellbeing Nutrition for Him</th></tr></thead><tbody>
@@ -759,12 +750,12 @@ function c(){var d=n("cd"),k=n("cn");$("cout").textContent=d>0&&k>0?"₹"+(n("cp
 <tr><td>Extras</td><td>Choline, taurine, lycopene, grapeseed extract</td><td>Algal DHA, digestive enzymes, plant extracts including ginseng</td></tr>
 <tr><td>MRP per day</td><td>About ₹20</td><td>About ₹47</td></tr>
 </tbody></table></div>
-<p>Neither page gave us readable amounts for each nutrient, so we cannot say which is better dosed. Look at the nutrition panel photo or the pack. Two points to check: the Wellbeing Nutrition product contains <strong>iron</strong>, which is best taken only if your diet or a blood test shows a need, and the NIH says no form of B12 has been shown to be better than another, so "methylated" alone is not a reason to pay more.</p>
+<p>Neither page gave us readable amounts for each nutrient, so we cannot say which is better dosed. Look at the nutrition panel photo or the pack. Two points to check: the Wellbeing Nutrition product contains <strong>iron</strong>, which is best taken only if your diet or a blood test shows a need, and the NIH says no form of B12 has been shown to be better than another, so compare the amounts as well as the form.</p>
 <h2>Which should you choose?</h2>
 <ul>
 <li><strong>Lowest MRP per day:</strong> Ace Blend, in all three categories.</li>
 <li><strong>Magnesium threonate or a time-release capsule:</strong> Wellbeing Nutrition.</li>
-<li><strong>Omega-3 with the form and lab reports shown on the page:</strong> Wellbeing Nutrition. For the same EPA + DHA at a lower MRP: Ace Blend.</li>
+<li><strong>Omega-3:</strong> the listed EPA + DHA is the same, so decide on price, the stated form and the lab report for your batch.</li>
 <li><strong>Vegetarian or vegan:</strong> neither fish oil. Look for algal oil.</li>
 <li><strong>You need only one nutrient:</strong> a plain single-nutrient product may cost less than either. Start with our <a href="/science/best-daily-supplements-india/">honest guide to the best daily supplements in India</a>.</li>
 </ul>
@@ -776,9 +767,6 @@ function c(){var d=n("cd"),k=n("cn");$("cout").textContent=d>0&&k>0?"₹"+(n("cp
 <li><strong>Overlap.</strong> Add up vitamin D, magnesium and zinc across everything you take. See <a href="/science/supplements-not-to-take-together/">supplements not to take together</a>.</li>
 <li><strong>A batch lab report</strong> and an FSSAI licence number.</li>
 </ol>
-<h2>Where Super Routine fits</h2>
-<p>Super Routine takes a different approach: one routine in two sachets instead of separate bottles. The <a href="/day-pack/">Day Pack</a> has 13 vitamins and 7 trace minerals at 100% RDA, with L-theanine and Panax ginseng. The <a href="/night-pack/">Night Pack</a> has 300 mg of elemental magnesium as glycinate, 600 mg of ashwagandha KSM-66 and 580 mg of EPA + DHA. It costs ₹1,489 a month, about ₹50 a day.</p>
-<p>To be fair about the trade-offs: both brands above give more than twice our EPA + DHA, our omega-3 is also fish oil, and Super Routine launches in February 2027, so you cannot buy it today. If you want high-dose omega-3 or only magnesium, a single product suits you better. <a href="/science/super-routine-vs-separate-supplements/">Super Routine vs separate supplements</a> helps you do the maths, and the <a href="/faq/">Super Routine FAQ</a> covers the rest.</p>
 ''',
  "faq": [
   ("Is Ace Blend or Wellbeing Nutrition better for magnesium?", "It depends on what you want. Ace Blend Max Magnesium states 440 mg of elemental magnesium per serving and has the lower MRP, but that is above the NIH upper limit of 350 mg a day from supplements. Wellbeing Nutrition adds magnesium threonate and a time-release capsule at a higher MRP."),
