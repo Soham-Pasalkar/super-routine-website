@@ -505,6 +505,80 @@ S_GEPPERT = ("Geppert et al. (2005), Lipids: microalgae DHA supplementation in v
 
 
 SCIENCE = [
+# ---------------------------------------------------------------- VITAMIN D FROM SUNLIGHT AND FOOD IN INDIA
+{
+ "path": SCI + "vitamin-d-sunlight-and-food-india/", "crumb": "Vitamin D From Sunlight and Food", "crumbs": SCI_CRUMB,
+ "schema_type": "Article", "published": "2026-12-29", "modified": "2026-12-29", "reviewed": "2026-12-29",
+ "about": "Vitamin D from sunlight and food in India",
+ "title": "Vitamin D From Sunlight in India: Best Time, Minutes, Foods",
+ "description": "When Indian sun makes the most vitamin D, how many minutes are suggested, why winter sun in the north may not be enough, and which foods have vitamin D.",
+ "h1": "Vitamin D from sunlight and food in India: what actually works",
+ "blurb": "Indian studies on the best hours for sun, why early morning sun does little, why winter sun in the north may not raise levels, and food sources.",
+ "answer": "Your skin makes vitamin D from UVB light, and Indian studies found UVB is strongest <strong>between about 11 am and 1 or 2 pm</strong>, not in the early morning. The NIH says roughly <strong>5 to 30 minutes of midday sun on the face, arms, hands and legs, at least twice a week</strong>, is often enough. In India, though, low vitamin D is common despite the sunshine, winter sun in the north may not raise levels, and food gives little. Adults need <strong>600 IU a day</strong> (ICMR-NIN).",
+ "facts": [("Adults need", "600 IU/day"), ("Strongest UVB", "About 11 am to 2 pm"), ("Through a window", "No vitamin D"), ("1 egg yolk", "About 44 IU")],
+ "body": '''
+<p>Advice about the "right time" for sunlight is everywhere in India, and much of it disagrees. This guide uses measurements made in India, plus the NIH Office of Dietary Supplements, to answer the practical questions: when, how long, and what to do when sunlight is not enough.</p>
+<h2>What time of day makes the most vitamin D in India?</h2>
+<p>Two Indian studies measured it directly:</p>
+<ul>
+<li><strong>Tirupati, south India:</strong> researchers exposed the skin's vitamin D precursor to sunlight every hour from 8 am to 4 pm for over a year. Conversion to vitamin D was highest <strong>between 11 am and 2 pm in every season</strong>. The authors conclude that sun in those hours promotes vitamin D production year round at that latitude.</li>
+<li><strong>Four zones of India (north, north-east, west and south):</strong> UVB was measured every hour from 10 am to 3 pm for a year. It was highest <strong>between 11 am and 1 pm</strong> throughout the year in all locations. The north-east had consistently low UVB.</li>
+</ul>
+<p>So the popular advice to sit in the 7 to 9 am sun is pleasant, but early morning light carries little UVB. If your goal is vitamin D, late morning to early afternoon is what the Indian measurements support.</p>
+<h2>How many minutes of sun do you need?</h2>
+<p>The NIH says some researchers suggest about <strong>5 to 30 minutes of sun between 10 am and 4 pm</strong>, on the face, arms, hands and legs without sunscreen, daily or at least twice a week, usually leads to enough vitamin D. Treat this as a rough guide, not a prescription. The same fact sheet lists what lowers the amount you make:</p>
+<div class="tw"><table><thead><tr><th>Factor</th><th>Effect on vitamin D made in the skin</th></tr></thead><tbody>
+<tr><td>Time of day</td><td>Little UVB early or late; most around midday</td></tr>
+<tr><td>Season and day length</td><td>Less in winter</td></tr>
+<tr><td>Cloud cover and smog</td><td>Reduce UVB reaching you</td></tr>
+<tr><td>Darker skin</td><td>More melanin means less vitamin D from the same sun</td></tr>
+<tr><td>Older age</td><td>Older skin makes less</td></tr>
+<tr><td>Sunscreen</td><td>SPF 8 or more appears to block the UVB that makes vitamin D</td></tr>
+<tr><td>Glass</td><td>Blocks UVB: sun through a window, or in a closed car, makes none</td></tr>
+<tr><td>Little skin exposed</td><td>The suggestion assumes face, arms, hands and legs</td></tr>
+</tbody></table></div>
+<h2>Is Indian sunshine enough? What the studies found</h2>
+<p>Living in a sunny country does not guarantee good levels:</p>
+<ul>
+<li><strong>Winter in the north:</strong> in the four-zone study, schoolchildren sat in the sun for 30 minutes a day, between 11 am and noon, with about 10% of the body exposed, for four weeks of winter. Their average blood vitamin D did not rise; it fell slightly, from 6.3 to 5.1 ng/mL. The authors concluded that supplements are needed in those months.</li>
+<li><strong>Delhi:</strong> a study of healthy groups found low vitamin D in every group except the one with the most direct sunlight.</li>
+<li><strong>Even very active outdoor adults:</strong> young paramilitary recruits with good diet, plenty of sun and daily outdoor exercise averaged 18.4 ng/mL (men) and 25.3 ng/mL (women). The NIH treats 20 ng/mL or more as generally adequate, so many of the men were below it.</li>
+</ul>
+<p>The honest summary: midday sun helps, especially outside winter, but office work, darker skin, covered clothing, pollution and winter all cut into it. Many Indians end up low despite the sunshine.</p>
+<h2>Vitamin D from food: why it rarely covers 600 IU</h2>
+<p>Few foods contain much vitamin D, and most Indian staples have almost none. These are the NIH's values, shown against the 600 IU Indian requirement:</p>
+<div class="tw"><table><thead><tr><th>Food</th><th>Vitamin D</th><th>Share of 600 IU</th></tr></thead><tbody>
+<tr><td>Cod liver oil, 1 tablespoon</td><td>1,360 IU</td><td>227%</td></tr>
+<tr><td>Trout, cooked, 85 g</td><td>645 IU</td><td>108%</td></tr>
+<tr><td>Salmon, cooked, 85 g</td><td>570 IU</td><td>95%</td></tr>
+<tr><td>Mushrooms exposed to UV light, half a cup</td><td>366 IU</td><td>61%</td></tr>
+<tr><td>Milk fortified with vitamin D, 1 cup</td><td>120 IU</td><td>20%</td></tr>
+<tr><td>Egg, 1 large (in the yolk)</td><td>44 IU</td><td>7%</td></tr>
+</tbody></table></div>
+<p>For a vegetarian, that leaves fortified foods and mushrooms grown under UV light, and only when the label says so. Check the vitamin D amount on any milk or oil sold as fortified.</p>
+<h2>Sun safety: getting vitamin D without harming your skin</h2>
+<ul>
+<li>The NIH calls ultraviolet radiation a carcinogen and says limiting sun exposure is still sensible. Short exposure is the idea; burning is never needed.</li>
+<li>After your few minutes, cover up or use sunscreen as usual.</li>
+<li>Experts do not believe sunlight itself causes vitamin D toxicity. Supplements can: too much raises blood calcium and can cause nausea, vomiting, muscle weakness, extreme thirst and kidney stones.</li>
+<li>If you have had skin cancer or a skin condition, ask your doctor what sun exposure is safe for you.</li>
+</ul>
+<h2>When to test, and when a supplement makes sense</h2>
+<p>The NIH lists people with limited sun exposure, darker skin, obesity, older adults and people with conditions that limit fat absorption as more likely to be low. If that is you, or you work indoors through winter, a blood test for 25(OH)D tells you where you stand. A low result usually means a doctor-led course, then a daily maintenance dose; our guide to <a href="/science/vitamin-d-60000-iu-vs-daily-600-iu/">60,000 IU weekly vs 600 IU daily</a> explains the difference. For daily use, take vitamin D with a meal, as explained in <a href="/science/best-time-to-take-vitamin-d3-and-b12/">the best time to take vitamin D3 and B12</a>.</p>
+<p>The <a href="/day-pack/">Super Routine Day Pack</a> gives 600 IU of vitamin D3 with vitamin K2 after breakfast, matching the adult requirement. Read more about <a href="/ingredients/vitamin-d3-k2/">vitamin D3 and K2: benefits, dosage and timing</a>, or see every daily need in the <a href="/science/indian-rda-chart/">Indian RDA chart</a>. If you take warfarin, ask your doctor before any product with vitamin K2.</p>
+''',
+ "faq": [
+  ("Is morning sunlight at 7 to 8 am good for vitamin D?", "Not very. Indian measurements found UVB, the light that makes vitamin D, is low in the early morning and highest between about 11 am and 1 or 2 pm."),
+  ("How many minutes of sunlight do I need for vitamin D in India?", "The NIH cites a rough guide of 5 to 30 minutes of midday sun on the face, arms, hands and legs, at least twice a week. Darker skin, winter, smog and covered clothing mean you make less, so it is not a guarantee."),
+  ("Does sunlight through a window give vitamin D?", "No. Glass blocks UVB, so sitting by a closed window or in a closed car does not make vitamin D."),
+  ("Which Indian vegetarian food has the most vitamin D?", "Very few have much. Mushrooms grown under UV light and milk or other foods fortified with vitamin D are the main vegetarian options. Check the label for the amount."),
+ ],
+ "sources": [S_D, S_NIN,
+  ("Harinarayan et al. (2013), Dermato-Endocrinology: vitamin D status and sun exposure in India (Tirupati)", "https://doi.org/10.4161/derm.23873"),
+  ("Marwaha et al. (2016), Osteoporosis International: regional and seasonal variations in UVB and vitamin D synthesis in India", "https://doi.org/10.1007/s00198-015-3427-0"),
+  ("Goswami et al. (2000), American Journal of Clinical Nutrition: low 25-hydroxyvitamin D in healthy subjects in Delhi", "https://doi.org/10.1093/ajcn/72.2.472"),
+  ("Tandon et al. (2003), National Medical Journal of India: bone mineral parameters in healthy young Indian adults with optimal vitamin D availability", "https://pubmed.ncbi.nlm.nih.gov/14765619/")],
+},
 # ---------------------------------------------------------------- IS IT SAFE TO TAKE SUPPLEMENTS EVERY DAY
 {
  "path": SCI + "best-multivitamin-in-india/", "crumb": "Best Multivitamin in India", "crumbs": SCI_CRUMB,
@@ -548,7 +622,7 @@ SCIENCE = [
 <li><strong>A batch lab report and an FSSAI licence number.</strong> Ask the brand for the report if it is not on the website.</li>
 </ol>
 <h2>Multivitamin with iron or without?</h2>
-<p>Women need 29 mg of iron a day and men 19 mg, mostly from food. Women with heavy periods and vegetarians are more likely to run short. The upper limit is 45 mg a day from food and supplements, and iron can cause constipation, nausea and stomach pain. If you are unsure, ask your doctor for a blood test first. Keep any iron product away from children, because an overdose can be fatal.</p>
+<p>Women need 29 mg of iron a day and men 19 mg, mostly from food. Women with heavy periods and vegetarians are more likely to run short. The upper limit is 45 mg a day from food and supplements, and iron can cause constipation, nausea and stomach pain. If you are unsure, ask your doctor for a blood test first. Keep any iron product away from children, because an overdose can be fatal. Food comes first: see our chart of <a href="/science/iron-rich-foods-india/">iron rich foods in India</a>.</p>
 <h2>Multivitamin vs multimineral: what is the difference?</h2>
 <p>A multivitamin strictly means vitamins only. Most tablets sold as multivitamins also contain minerals, and "multivitamin multimineral" on the label makes that clear. Two minerals rarely fit in full: <strong>calcium and magnesium</strong> are needed in hundreds of milligrams, so a single tablet holds only a small share. If you need more of either, food or a separate product does it better. Read about <a href="/ingredients/trace-minerals/">trace minerals</a> and <a href="/ingredients/magnesium-glycinate/">magnesium glycinate</a>.</p>
 <h2>Best multivitamin for men, women and vegetarians</h2>

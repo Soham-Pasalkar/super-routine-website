@@ -28,7 +28,7 @@ rank	keyword	main_page	supporting_pages
 26	zinc and magnesium	/science/zinc-and-magnesium-together/	/science/supplements-not-to-take-together/, /ingredients/zinc-picolinate/, /ingredients/magnesium-glycinate/
 27	benefits of zinc and magnesium	/science/zinc-and-magnesium-together/	/science/supplements-not-to-take-together/, /ingredients/zinc-picolinate/, /ingredients/magnesium-glycinate/
 28	can i take zinc and magnesium together	/science/zinc-and-magnesium-together/	/science/supplements-not-to-take-together/, /ingredients/zinc-picolinate/, /ingredients/magnesium-glycinate/
-29	vitamin d3	/ingredients/vitamin-d3-k2/	/science/vitamin-d-60000-iu-vs-daily-600-iu/, /science/best-time-to-take-vitamin-d3-and-b12/, /science/supplement-label-calculator/
+29	vitamin d3	/ingredients/vitamin-d3-k2/	/science/vitamin-d-60000-iu-vs-daily-600-iu/, /science/best-time-to-take-vitamin-d3-and-b12/, /science/supplement-label-calculator/, /science/vitamin-d-sunlight-and-food-india/
 30	vitamin d3 k2	/ingredients/vitamin-d3-k2/	/science/vitamin-d-60000-iu-vs-daily-600-iu/, /science/best-time-to-take-vitamin-d3-and-b12/, /science/supplement-label-calculator/
 31	vitamin d3 and k2 benefits	/ingredients/vitamin-d3-k2/	/science/vitamin-d-60000-iu-vs-daily-600-iu/, /science/best-time-to-take-vitamin-d3-and-b12/, /science/supplement-label-calculator/
 32	how much k2 per day with d3	/ingredients/vitamin-d3-k2/	/science/vitamin-d-60000-iu-vs-daily-600-iu/, /science/best-time-to-take-vitamin-d3-and-b12/, /science/supplement-label-calculator/
@@ -37,10 +37,10 @@ rank	keyword	main_page	supporting_pages
 35	vitamin d3 600 iu vs 60,000 iu	/science/vitamin-d-60000-iu-vs-daily-600-iu/	/ingredients/vitamin-d3-k2/, /science/supplement-label-calculator/
 36	vitamin d 60000 iu weekly	/science/vitamin-d-60000-iu-vs-daily-600-iu/	/ingredients/vitamin-d3-k2/, /science/supplement-label-calculator/
 37	can i take 60000 iu of vitamin d daily	/science/vitamin-d-60000-iu-vs-daily-600-iu/	/ingredients/vitamin-d3-k2/, /science/supplement-label-calculator/
-38	best time to take vitamin d3	/science/best-time-to-take-vitamin-d3-and-b12/	/science/when-to-take-vitamins-chart/, /ingredients/vitamin-d3-k2/
+38	best time to take vitamin d3	/science/best-time-to-take-vitamin-d3-and-b12/	/science/when-to-take-vitamins-chart/, /ingredients/vitamin-d3-k2/, /science/vitamin-d-sunlight-and-food-india/
 39	best time to take vitamin d3 and b12	/science/best-time-to-take-vitamin-d3-and-b12/	/science/when-to-take-vitamins-chart/, /ingredients/vitamin-d3-k2/
 40	can we take vitamin d3 at night	/science/best-time-to-take-vitamin-d3-and-b12/	/science/when-to-take-vitamins-chart/, /ingredients/vitamin-d3-k2/
-41	vitamin d3 when to take	/science/best-time-to-take-vitamin-d3-and-b12/	/science/when-to-take-vitamins-chart/, /ingredients/vitamin-d3-k2/
+41	vitamin d3 when to take	/science/best-time-to-take-vitamin-d3-and-b12/	/science/when-to-take-vitamins-chart/, /ingredients/vitamin-d3-k2/, /science/vitamin-d-sunlight-and-food-india/
 42	vitamin b12	/ingredients/vitamin-b12-methylcobalamin/	/science/low-b12-signs-in-vegetarians/, /science/vitamin-b12-foods-vegetarian-india/
 43	methylcobalamin	/ingredients/vitamin-b12-methylcobalamin/	/science/low-b12-signs-in-vegetarians/, /science/vitamin-b12-foods-vegetarian-india/
 44	methylcobalamin vs cyanocobalamin	/ingredients/vitamin-b12-methylcobalamin/	/science/low-b12-signs-in-vegetarians/, /science/vitamin-b12-foods-vegetarian-india/
@@ -83,11 +83,11 @@ rank	keyword	main_page	supporting_pages
 81	best multivitamin for men	/science/best-multivitamin-in-india/	/ingredients/multivitamins/, /science/indian-rda-chart/, /science/daily-vitamins-for-women-india/, /science/supplements-for-men-india/
 82	multivitamin tablets benefits	/science/best-multivitamin-in-india/	/ingredients/multivitamins/, /science/indian-rda-chart/, /science/daily-vitamins-for-women-india/, /science/supplements-for-men-india/
 83	multimineral tablets	/science/best-multivitamin-in-india/	/ingredients/multivitamins/, /science/indian-rda-chart/, /science/daily-vitamins-for-women-india/, /science/supplements-for-men-india/
-84	multivitamin for women	/science/daily-vitamins-for-women-india/	/science/best-multivitamin-in-india/, /science/indian-rda-chart/
-85	best multivitamin for women in india	/science/daily-vitamins-for-women-india/	/science/best-multivitamin-in-india/, /science/indian-rda-chart/
+84	multivitamin for women	/science/daily-vitamins-for-women-india/	/science/best-multivitamin-in-india/, /science/indian-rda-chart/, /science/iron-rich-foods-india/
+85	best multivitamin for women in india	/science/daily-vitamins-for-women-india/	/science/best-multivitamin-in-india/, /science/indian-rda-chart/, /science/iron-rich-foods-india/
 86	supplements for men	/science/supplements-for-men-india/	/science/best-multivitamin-in-india/, /science/indian-rda-chart/
 87	best supplements for men	/science/supplements-for-men-india/	/science/best-multivitamin-in-india/, /science/indian-rda-chart/
-88	rda chart india	/science/indian-rda-chart/	/science/best-multivitamin-in-india/, /ingredients/multivitamins/, /ingredients/trace-minerals/
+88	rda chart india	/science/indian-rda-chart/	/science/best-multivitamin-in-india/, /ingredients/multivitamins/, /ingredients/trace-minerals/, /science/iron-rich-foods-india/
 89	multivitamin with 100 rda	/science/indian-rda-chart/	/science/best-multivitamin-in-india/, /ingredients/multivitamins/, /ingredients/trace-minerals/
 90	trace minerals	/ingredients/trace-minerals/	/science/indian-rda-chart/, /science/zinc-rich-foods-india/
 91	best supplements in india	/science/best-daily-supplements-india/	/science/indian-food-nutrient-calculator/, /science/best-multivitamin-in-india/, /science/is-it-safe-to-take-supplements-every-day/

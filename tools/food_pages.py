@@ -69,6 +69,12 @@ $("fnote").textContent=M.length?(low.length?"Below 70% of the daily need: "+low.
 $("fadd").onclick=function(){var g=parseFloat($("fg").value);if(!(g>0))return;M.push([+S.value,Math.min(g,2000)]);draw()};$("fw").onchange=$("fm").onchange=draw;$("fclr").onclick=function(){M=[];draw()};
 EX.forEach(function(e){F.some(function(f,i){if(f[0]===e[0]){M.push([i,e[1]]);return true}})});draw()})();</script>'''.replace("__DATA__", json.dumps(calc, ensure_ascii=False, separators=(",", ":")))
 
+FE = ["C020","C002","A003","A009","A002","C033","C026","A010","B012","B025","A019","A005","B016","C019","A011","B013","B002","B020","B001","B006","H011","B011","E018","H005","B021","H012","H008","M004","P034","N003","L003","F001","A015"]
+fe_day, fe_rows = day([("A011",50,"Poha for breakfast (50 g)"),("A003",60,"2 bajra rotis (60 g flour)"),("A019",60,"2 wheat rotis (60 g atta)"),("B013",30,"1 katori masoor dal (30 g dry)"),("B002",30,"1 katori kala chana (30 g dry)"),("C020",100,"Methi sabzi (100 g raw leaves)"),("H011",10,"1 tablespoon til (10 g)")], "fe")
+VC = ["E028","D033","C019","C002","C020","C026","D036","E049","E047","D061"]
+vc_rows = "".join(f'<tr><td>{BY[c]["name"]}</td><td>{num(BY[c]["vc"]*BY[c]["portion"]/100)} mg in {BY[c]["portion"]} g</td></tr>' for c in sorted(VC, key=lambda c: -BY[c]["vc"]*BY[c]["portion"]))
+S_FE = ("NIH Office of Dietary Supplements: Iron fact sheet for health professionals", ODS + "Iron-HealthProfessional/")
+
 FOOD_PAGES = [
 {**D0, "path": SCI + "indian-food-nutrient-calculator/", "crumb": "Indian Food Nutrient Calculator", "schema_type": "WebPage",
  "about": "Nutrients in Indian foods",
@@ -97,11 +103,11 @@ FOOD_PAGES = [
 <li><strong>Cooking lowers some values.</strong> Vitamin C and folate fall most with heat and water, so treat those two as a best case.</li>
 <li><strong>Your body absorbs only part of it.</strong> Iron and zinc from plants are absorbed less well than from meat or fish. The Indian requirements already allow for typical Indian diets.</li>
 <li><strong>Look at a week, not a day.</strong> One low day does not matter.</li>
-<li><strong>Vitamin B12 and vitamin D are missing</strong> because the national tables do not give B12, and most vitamin D comes from sunlight. See <a href="/science/vitamin-b12-foods-vegetarian-india/">vitamin B12 foods for vegetarians</a>.</li>
+<li><strong>Vitamin B12 and vitamin D are missing</strong> because the national tables do not give B12, and most vitamin D comes from sunlight (see <a href="/science/vitamin-d-sunlight-and-food-india/">vitamin D from sunlight and food in India</a>). See <a href="/science/vitamin-b12-foods-vegetarian-india/">vitamin B12 foods for vegetarians</a>.</li>
 </ul>
 <p>If your result shows a gap week after week, our guide to the <a href="/science/best-daily-supplements-india/">best daily supplements in India</a> explains which ones are worth it.</p>
 <h2>Charts made from the same data</h2>
-<div class="cards"><a class="card" href="/science/magnesium-rich-foods-india/"><strong>Magnesium rich Indian foods</strong><span>Ranked by a normal portion</span></a><a class="card" href="/science/zinc-rich-foods-india/"><strong>Zinc rich Indian foods</strong><span>Vegetarian sources first</span></a><a class="card" href="/science/omega-3-foods-india/"><strong>Omega-3 foods in India</strong><span>Seeds, oils and Indian fish</span></a><a class="card" href="/science/indian-rda-chart/"><strong>Indian RDA chart</strong><span>What men and women need each day</span></a></div>
+<div class="cards"><a class="card" href="/science/magnesium-rich-foods-india/"><strong>Magnesium rich Indian foods</strong><span>Ranked by a normal portion</span></a><a class="card" href="/science/zinc-rich-foods-india/"><strong>Zinc rich Indian foods</strong><span>Vegetarian sources first</span></a><a class="card" href="/science/iron-rich-foods-india/"><strong>Iron rich Indian foods</strong><span>Methi, bajra, dals and til by portion</span></a><a class="card" href="/science/omega-3-foods-india/"><strong>Omega-3 foods in India</strong><span>Seeds, oils and Indian fish</span></a><a class="card" href="/science/indian-rda-chart/"><strong>Indian RDA chart</strong><span>What men and women need each day</span></a></div>
 ''',
  "faq": [
   ("Where does the nutrition data come from?", "From the Indian Food Composition Tables 2017 by ICMR-National Institute of Nutrition, which measured Indian foods collected from across the country. Daily needs come from the ICMR-NIN 2020 requirements for a sedentary adult."),
@@ -168,7 +174,7 @@ FOOD_PAGES = [
 </ol>
 <p>Our guide to <a href="/science/best-multivitamin-in-india/">choosing a multivitamin in India</a> covers the rest of the label. For your group, see <a href="/science/daily-vitamins-for-women-india/">daily vitamins for women</a> or <a href="/science/supplements-for-men-india/">supplements for men</a>. The <a href="/day-pack/">Super Routine Day Pack</a> gives 13 vitamins and <a href="/ingredients/trace-minerals/">7 trace minerals</a> at about 100% of the RDA for a sedentary man.</p>
 <h2>Can food alone cover the RDA?</h2>
-<p>For many nutrients, yes. Try your own meals in the <a href="/science/indian-food-nutrient-calculator/">Indian food nutrient calculator</a>. The common gaps are vitamin D, which comes mostly from sunlight, and vitamin B12 for vegetarians. Charts for <a href="/science/magnesium-rich-foods-india/">magnesium</a>, <a href="/science/zinc-rich-foods-india/">zinc</a> and <a href="/science/vitamin-b12-foods-vegetarian-india/">vitamin B12</a> show the best Indian foods for each.</p>
+<p>For many nutrients, yes. Try your own meals in the <a href="/science/indian-food-nutrient-calculator/">Indian food nutrient calculator</a>. The common gaps are vitamin D, which comes mostly from <a href="/science/vitamin-d-sunlight-and-food-india/">sunlight</a>, vitamin B12 for vegetarians, and <a href="/science/iron-rich-foods-india/">iron</a> for women. Charts for <a href="/science/magnesium-rich-foods-india/">magnesium</a>, <a href="/science/zinc-rich-foods-india/">zinc</a> and <a href="/science/vitamin-b12-foods-vegetarian-india/">vitamin B12</a> show the best Indian foods for each.</p>
 ''',
  "faq": [
   ("What is the RDA of vitamin D in India?", "600 IU (15 mcg) a day for adult men and women, according to ICMR-NIN 2020. The adult upper limit is 4,000 IU a day."),
@@ -346,5 +352,63 @@ FOOD_PAGES = [
   ("Naik et al. (2013), Nutrition Journal: daily milk intake improves vitamin B12 status in young vegetarian Indians", "https://pmc.ncbi.nlm.nih.gov/articles/PMC3851996/"),
   ("Mahalle et al. (2019), Nutrients: bioavailability of synthetic B12 and B12 in cow and buffalo milk in lactovegetarian Indians", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6412291"),
   ("FSSAI: fortified food and the +F logo", "https://fssai.gov.in/cms/fortified-food.php"), S_RDA],
+},
+{**D0, "path": SCI + "iron-rich-foods-india/", "crumb": "Iron Rich Foods in India",
+ "published": "2026-12-29", "modified": "2026-12-29", "reviewed": "2026-12-29",
+ "about": "Iron in Indian foods",
+ "title": "Iron Rich Foods in India: Vegetarian Chart by Portion",
+ "description": "Iron rich Indian foods ranked by a normal portion: methi, chaulai, bajra, rajgira, dals and til. ICMR-NIN data, a vegetarian day and how to absorb more.",
+ "h1": "Iron rich foods in India: a vegetarian chart by portion",
+ "blurb": "Methi, chaulai, bajra, rajgira, dals and til ranked by the iron in a normal portion, plus the tea habit that cuts absorption.",
+ "answer": f"The best everyday Indian sources of iron are <strong>green leafy vegetables such as methi and chaulai, bajra, rajgira, ragi, kulith, soya and other whole dals, and til</strong>. 100 g of methi leaves has about {num(BY['C020']['fe'])} mg. Women need <strong>29 mg a day</strong> and men 19 mg (ICMR-NIN). A well-chosen vegetarian day gives about <strong>{fe_day:.0f} mg</strong>, so for women the gap is real. Eat these foods with vitamin C, and keep tea away from meals.",
+ "facts": [("Women need", "29 mg/day"), ("Men need", "19 mg/day"), ("Upper limit", "45 mg/day"), ("Methi, 100 g", f"{num(BY['C020']['fe'])} mg")],
+ "body": STYLE + '''
+<p>Most iron food lists give values per 100 g, which makes til and garden cress seeds look like the answer. Nobody eats 100 g of til. This chart ranks foods by a <strong>normal home portion</strong>, using the official Indian Food Composition Tables from ICMR-National Institute of Nutrition.</p>
+<h2>Iron in Indian foods, ranked by portion</h2>
+''' + rank(FE, "fe", "mg", [("Women's need", 29), ("Men's need", 19)], "") + RAW + f'''
+<h2>Three foods that are weaker than their reputation</h2>
+<ul>
+<li><strong>Beetroot.</strong> 50 g has about {num(BY['F001']['fe']*.5)} mg, less than one tenth of a bowl of methi. Its red colour has nothing to do with iron.</li>
+<li><strong>Spinach (palak).</strong> A fair source at {num(BY['C033']['fe'])} mg per 100 g, but methi ({num(BY['C020']['fe'])} mg), chaulai ({num(BY['C002']['fe'])} mg) and sarson ({num(BY['C026']['fe'])} mg) give the same or more.</li>
+<li><strong>Dates.</strong> 30 g of dry dates has about {num(BY['E018']['fe']*.3)} mg. Helpful, but a katori of kala chana gives more with far less sugar.</li>
+</ul>
+<h2>A vegetarian day: how close does it get?</h2>
+<div class="tw"><table><thead><tr><th>Food</th><th>Iron</th></tr></thead><tbody>{fe_rows}<tr><td><strong>Total</strong></td><td><strong>{fe_day:.1f} mg</strong></td></tr></tbody></table></div>
+<p>This is a well-chosen day, yet it gives {100*fe_day/19:.0f}% of a man's requirement and only {100*fe_day/29:.0f}% of a woman's. Swap the bajra rotis for 60 g of white rice and the methi for 100 g of potato, and the total falls by about {BY['A003']['fe']*.6 + BY['C020']['fe'] - BY['A015']['fe']*.6 - BY['F006']['fe']:.0f} mg. Check your own meals in the <a href="/science/indian-food-nutrient-calculator/">Indian food nutrient calculator</a>.</p>
+<h2>Why the iron on your plate is not the iron you absorb</h2>
+<p>Plant foods contain only non-haem iron. Meat, fish and poultry also contain haem iron, which the body absorbs more easily. The NIH says people absorb about 14% to 18% of the iron in mixed diets and only <strong>5% to 12% from vegetarian diets</strong>. For this reason it estimates that vegetarians need about 1.8 times as much iron as people who eat meat.</p>
+<p>Phytate in whole grains and dals, and polyphenols in many plant foods, reduce absorption. Vitamin C, and meat or fish in the same meal, increase it.</p>
+<h2>Tea and coffee with meals: the habit that matters most</h2>
+<p>In a study using radio-labelled iron, drinking black tea with a bread meal cut iron absorption by <strong>79% to 94%</strong> compared with water. Coffee, cocoa and herbal teas also reduced it, and adding milk to tea or coffee made little or no difference. A review of the evidence advises people at risk of low iron to drink tea <strong>between meals</strong> rather than with them, and to add vitamin C to meals.</p>
+<p>In practice: have your chai an hour before or after breakfast and lunch, not with them.</p>
+<h2>Vitamin C foods to pair with iron</h2>
+<div class="tw"><table><thead><tr><th>Food</th><th>Vitamin C in one portion</th></tr></thead><tbody>{vc_rows}</tbody></table></div>
+<p>A squeeze of lemon on dal or sabzi also adds vitamin C; lemon is not in our data table, so we give no number. Heat destroys some vitamin C, so raw guava, orange or a fresh salad at the same meal works best.</p>
+<h2>Kitchen steps that help</h2>
+<ul>
+<li><strong>Combine</strong> an iron food and a vitamin C food at the same meal: rajma with salad, methi paratha with a guava, poha with lemon and green peas.</li>
+<li><strong>Soak, sprout or ferment</strong> dals and grains. Our <a href="/science/zinc-rich-foods-india/">zinc rich foods guide</a> explains how this helps with phytate.</li>
+<li><strong>Space calcium.</strong> Calcium may reduce iron absorption, so do not take a calcium tablet with your most iron-rich meal.</li>
+<li><strong>If you eat fish or eggs</strong>, adding them to a meal of dal and grains helps the plant iron too.</li>
+</ul>
+<h2>When food is not enough, and who should be careful</h2>
+<p>Women with heavy periods, pregnant women, frequent blood donors and vegetarians are the groups most likely to run short. If you feel unusually tired or breathless, ask your doctor for a haemoglobin and ferritin test before you buy iron tablets. Iron is not a just-in-case supplement:</p>
+<ul>
+<li>The adult upper limit is <strong>45 mg a day</strong>. Supplement doses at that level often cause nausea and constipation.</li>
+<li>People with haemochromatosis (iron overload) should not take iron or vitamin C supplements.</li>
+<li>Iron lowers the absorption of thyroid medicine (levothyroxine), so keep them at least 4 hours apart. Acid-reducing medicines (PPIs) lower iron absorption.</li>
+<li><strong>Keep iron tablets away from children.</strong> Accidental iron overdose is a leading cause of fatal poisoning in children under 6.</li>
+</ul>
+<p>The <a href="/day-pack/">Super Routine Day Pack</a> deliberately contains <strong>no iron</strong>, because many people, including most men, do not need extra. Our guide to <a href="/science/daily-vitamins-for-women-india/">daily vitamins for women in India</a> covers iron, folate and calcium together, and <a href="/science/best-multivitamin-in-india/">how to choose a multivitamin</a> explains when one with iron makes sense. Every daily need is in the <a href="/science/indian-rda-chart/">Indian RDA chart</a>.</p>
+''',
+ "faq": [
+  ("Which Indian food has the most iron?", f"By normal portion, green leafy vegetables lead: 100 g of methi leaves has about {num(BY['C020']['fe'])} mg and chaulai about {num(BY['C002']['fe'])} mg. By weight, garden cress seeds (about {num(BY['H008']['fe'])} mg per 100 g) and til (about {num(BY['H011']['fe'])} mg) are highest, but we eat them in small amounts."),
+  ("Which dal has the most iron?", f"Kulith (horse gram) is highest in this chart at about {num(BY['B012']['fe'])} mg per 100 g dry, followed by soya bean, matki and masoor dal. Toor dal and moong dal have about {num(BY['B021']['fe'])} mg."),
+  ("Is beetroot good for iron?", f"Not really. Beetroot has about {num(BY['F001']['fe'])} mg per 100 g, far less than methi, bajra or dals."),
+  ("Should I stop drinking tea to get more iron?", "You do not have to stop. Drink it between meals instead of with them. In a study, black tea taken with a meal cut iron absorption by 79% to 94%, and milk in the tea did not prevent this."),
+ ],
+ "sources": [S_IFCT, S_BRIEF, S_FE,
+  ("Hurrell, Reddy and Cook (1999), British Journal of Nutrition: inhibition of non-haem iron absorption by polyphenol-containing beverages", "https://doi.org/10.1017/S0007114599000537"),
+  ("Zijp, Korver and Tijburg (2000), Critical Reviews in Food Science and Nutrition: effect of tea and other dietary factors on iron absorption", "https://doi.org/10.1080/10408690091189194")],
 },
 ]
