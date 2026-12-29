@@ -1921,10 +1921,10 @@ linear-gradient(180deg,#EEF5FD 0%,#E3EEFB 50%,#EAF2FD 100%)}
 {const g=document.getElementById('go3');
 if(g)g.addEventListener('click',()=>{const p=document.querySelectorAll('#packs .pk');if(p[2])p[2].click();document.getElementById('prBlock').scrollIntoView({behavior:'smooth',block:'start'})});}
 </script><script>
-/* Ad visitors only: show the waitlist form once, after 5 seconds on the page. */
+/* Ad visitors only: show the waitlist form once, after 7 seconds on the page. */
 (function () {
   if (!/[?&]utm_medium=paid(&|$)/.test(location.search)) return;
-  var sheet = document.getElementById('nmSheet'), KEY = 'sr_form_shown', left = 5;
+  var sheet = document.getElementById('nmSheet'), KEY = 'sr_form_shown', left = 7;
   function seen() { try { return sessionStorage.getItem(KEY) || sessionStorage.getItem('sr_login'); } catch (e) { return false; } }
   function mark() { try { sessionStorage.setItem(KEY, '1'); } catch (e) {} }
   if (!sheet || seen()) return;
