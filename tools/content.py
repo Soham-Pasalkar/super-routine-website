@@ -504,7 +504,85 @@ S_LANE_O3 = ("Lane et al. (2021), Critical Reviews in Food Science and Nutrition
 S_GEPPERT = ("Geppert et al. (2005), Lipids: microalgae DHA supplementation in vegetarians, randomised trial", "https://doi.org/10.1007/s11745-005-1442-9")
 
 
+S_NIAC = ("NIH Office of Dietary Supplements: Niacin fact sheet for consumers", ODS + "Niacin-Consumer/")
+S_RIBO = ("NIH Office of Dietary Supplements: Riboflavin fact sheet", ODS + "Riboflavin-HealthProfessional/")
+S_NCCIH_SLEEP = ("NCCIH (NIH): Sleep disorders and complementary health approaches", "https://www.nccih.nih.gov/health/sleep-disorders-in-depth")
 SCIENCE = [
+# ---------------------------------------------------------------- MULTIVITAMIN SIDE EFFECTS
+{
+ "path": SCI + "multivitamin-side-effects/", "crumb": "Multivitamin Side Effects", "crumbs": SCI_CRUMB,
+ "schema_type": "Article", "published": "2026-12-30", "modified": "2026-12-30", "reviewed": "2026-12-30",
+ "about": "Side effects of multivitamin and multimineral supplements",
+ "title": "Multivitamin Side Effects: Causes, Fixes and Night Use",
+ "description": "Multivitamin side effects, from nausea and constipation to yellow urine, and the nutrient behind each. Can you take it at night, and who should be careful.",
+ "h1": "Multivitamin side effects: what causes them and how to avoid them",
+ "blurb": "Nausea, constipation, bright yellow urine and flushing traced to the nutrient behind each, plus whether you can take a multivitamin at night.",
+ "answer": "A multivitamin with doses near the daily requirement is unlikely to harm a healthy adult, says the NIH. The side effects people notice usually come from <strong>one ingredient</strong>: <strong>nausea</strong> from iron or zinc on an empty stomach, <strong>constipation</strong> from iron or calcium, <strong>bright yellow urine</strong> from vitamin B2 (harmless), and <strong>flushing</strong> from the nicotinic acid form of niacin. Most are avoided by taking it <strong>with a meal</strong>. Real risks come from stacking products above the upper limits.",
+ "facts": [("Take it", "With a meal"), ("Yellow urine", "Vitamin B2, harmless"), ("Iron upper limit", "45 mg/day"), ("Zinc upper limit", "40 mg/day")],
+ "body": '''
+<p>"Side effects" lists for multivitamins usually read like a medicine leaflet: nausea, headache, upset stomach, all with no explanation. A multivitamin is 15 to 25 separate nutrients, and when something goes wrong it is almost always one of them. Find that one and you can usually fix the problem without stopping. This guide uses the NIH Office of Dietary Supplements fact sheets.</p>
+<h2>Side effect finder: symptom, likely cause, what to do</h2>
+<div class="tw"><table><thead><tr><th>What you notice</th><th>Most likely cause</th><th>What helps</th></tr></thead><tbody>
+<tr><td>Nausea or stomach upset soon after</td><td>Iron or zinc taken without food</td><td>Take it with a full meal, not with tea on an empty stomach</td></tr>
+<tr><td>Constipation</td><td>Iron; calcium carbonate</td><td>Take with food; ask whether you need the iron; calcium citrate causes less</td></tr>
+<tr><td>Gas or bloating</td><td>Calcium carbonate</td><td>Split calcium into doses of 500 mg or less, with meals</td></tr>
+<tr><td>Bright yellow urine</td><td>Vitamin B2 (riboflavin)</td><td>Nothing; it is harmless</td></tr>
+<tr><td>Red, warm, tingling skin on face and chest</td><td>Niacin as nicotinic acid, 30 mg or more</td><td>Choose a product with nicotinamide, or a lower dose</td></tr>
+<tr><td>Headache or dizziness</td><td>High zinc or high nicotinic acid</td><td>Check the label against the upper limits below</td></tr>
+<tr><td>Loose stools</td><td>Magnesium, if the product has a lot</td><td>Keep supplemental magnesium under 350 mg a day</td></tr>
+</tbody></table></div>
+<p>If a symptom is severe, does not settle, or you have a rash, swelling or breathing trouble, stop the product and see a doctor.</p>
+<h2>Nausea: the most common complaint</h2>
+<p>Iron is the usual cause. The NIH says supplemental iron at 45 mg a day or more can cause nausea and constipation, and that stomach upset, abdominal pain and vomiting are worse <strong>when food is not taken at the same time</strong>. Zinc is the second suspect: high intakes can cause nausea, vomiting, loss of appetite, dizziness and headaches. The adult upper limit for zinc is 40 mg a day.</p>
+<p>The fix is usually simple: take the multivitamin in the middle of or right after a proper meal, not first thing in the morning with only chai. If nausea continues, look at the iron. Many adults, including most men, do not need a multivitamin with iron at all; our guide to <a href="/science/best-multivitamin-in-india/">choosing the best multivitamin in India</a> explains who does.</p>
+<h2>Constipation and bloating</h2>
+<p>Iron and calcium carbonate are the two common causes. The NIH notes that calcium carbonate causes more gas, bloating and constipation than calcium citrate, especially in older adults. A general multivitamin rarely has much calcium; a separate calcium tablet usually does. If you need calcium, food may be the gentler route: see <a href="/science/calcium-rich-foods-india/">calcium rich foods in India</a>.</p>
+<h2>Bright yellow urine: harmless</h2>
+<p>Vitamin B2 (riboflavin) is a yellow compound, and the body passes out what it does not need in urine. The NIH lists discoloured urine as a minimal side effect even at 400 mg a day, about 160 times the Indian requirement, and no upper limit has been set for riboflavin. Neon-yellow urine after a B-complex or multivitamin does not mean the vitamins are "wasted" or that your kidneys are struggling.</p>
+<h2>Flushing: check which form of niacin is on the label</h2>
+<p>The NIH says <strong>30 mg or more of nicotinic acid</strong> from supplements can turn the skin of the face, arms and chest red, with burning, tingling or itching, and sometimes headache or dizziness. The adult upper limit for supplemental niacin is 35 mg a day. Most daily multivitamins use <strong>nicotinamide</strong> (niacinamide) at near the requirement instead; flushing is not listed for nicotinamide, whose side effects appear only at 500 mg a day or more.</p>
+<h2>Too much: the side effects that matter more</h2>
+<p>The NIH says a basic multivitamin with nutrients near the recommended amounts should pose no safety risk to healthy people. The risk rises when people take <strong>several supplements plus fortified foods</strong> and add up past the upper limits. The ones to watch:</p>
+<div class="tw"><table><thead><tr><th>Nutrient</th><th>Indian daily need (adult)</th><th>Upper limit (NIH)</th><th>Why it matters</th></tr></thead><tbody>
+<tr><td>Vitamin A (preformed, retinyl)</td><td>1,000 mcg men, 840 mcg women</td><td>3,000 mcg (10,000 IU)</td><td>Excess in pregnancy can cause birth defects</td></tr>
+<tr><td>Iron</td><td>19 mg men, 29 mg women</td><td>45 mg</td><td>Nausea, constipation; fatal poisoning in young children</td></tr>
+<tr><td>Zinc</td><td>17 mg men, 13 mg women</td><td>40 mg</td><td>50 mg or more for weeks can lower copper</td></tr>
+<tr><td>Niacin (nicotinic acid)</td><td>18 mg men, 14 mg women</td><td>35 mg from supplements</td><td>Flushing from 30 mg</td></tr>
+<tr><td>Folic acid</td><td>300 mcg men, 220 mcg women (folate)</td><td>1,000 mcg from supplements</td><td>About 4% of folic acid supplement users exceed it</td></tr>
+<tr><td>Calcium</td><td>1,000 mg</td><td>2,500 mg (2,000 mg over 50)</td><td>Constipation; kidney stone risk at high supplement intakes</td></tr>
+</tbody></table></div>
+<p>Indian requirements are from ICMR-NIN (2020). The full list is in our <a href="/science/indian-rda-chart/">Indian RDA chart</a>, and <a href="/science/is-it-safe-to-take-supplements-every-day/">is it safe to take supplements every day?</a> covers how daily stacks go over the limits. Two more warnings from the NIH:</p>
+<ul>
+<li><strong>Smokers</strong> (and possibly former smokers) should avoid products with large amounts of beta-carotene or vitamin A. In trials, high-dose beta-carotene raised lung cancer rates in smokers.</li>
+<li><strong>Warfarin:</strong> vitamin K can reduce its effect. Talk to your doctor before any multivitamin with vitamin K, including vitamin K2.</li>
+</ul>
+<h2>Can you take a multivitamin at night?</h2>
+<p>Yes, if night is when you eat a proper meal. What matters is the food, not the clock:</p>
+<ul>
+<li>Vitamins A, D, E and K need some fat to be absorbed. In a clinic study, people who moved their vitamin D to their <strong>largest meal</strong> of the day raised their blood levels by about half.</li>
+<li>Iron and zinc cause less nausea with food, and calcium carbonate is absorbed best with a meal.</li>
+<li>Taking it on an empty stomach at bedtime is the version most likely to upset your stomach.</li>
+</ul>
+<p>Some people say B vitamins at night keep them awake. We found no good trial evidence either way. If you notice it, move the multivitamin to breakfast or lunch. Our <a href="/science/when-to-take-vitamins-chart/">vitamin timing chart</a> shows which supplements suit morning and which suit night, and <a href="/science/best-supplements-to-take-in-the-morning/">the best supplements to take in the morning</a> covers breakfast in detail.</p>
+<h2>Who should check with a doctor first</h2>
+<ul>
+<li>Pregnant women or women planning pregnancy: use a prenatal product chosen with your doctor, because of vitamin A and folate.</li>
+<li>Anyone taking warfarin, thyroid medicine, antibiotics or other regular medicines. Iron, zinc and calcium can block some antibiotics and thyroid tablets; leave the gaps shown in our timing chart.</li>
+<li>People with kidney disease, or a history of kidney stones.</li>
+<li>Smokers choosing a product with beta-carotene.</li>
+<li>Parents: keep every iron-containing supplement out of children's reach. Iron is a leading cause of poisoning deaths in children under 6.</li>
+</ul>
+<h2>How the Super Routine Day Pack is built around these side effects</h2>
+<p>The <a href="/day-pack/">Super Routine Day Pack</a> is a multivitamin and multimineral sachet taken after breakfast. Its 13 vitamins and 7 trace minerals are at 100% of the requirement, with niacin as nicotinamide (14 mg), zinc at 17 mg, vitamin A at 1,000 mcg, and <strong>no iron and no calcium</strong>. It does contain vitamin B2, so yellow urine is expected, and vitamin K2, so ask your doctor first if you take warfarin. If you are pregnant, ask your doctor before using it. See <a href="/ingredients/multivitamins/">every vitamin, its form and dose</a>.</p>
+''',
+ "faq": [
+  ("What are the side effects of taking a multivitamin daily?", "At doses near the daily requirement, usually none. The ones people notice are nausea (often from iron or zinc on an empty stomach), constipation (iron or calcium), bright yellow urine (vitamin B2, harmless) and flushing (nicotinic acid). Taking it with a meal prevents most of them."),
+  ("Why does my urine turn bright yellow after a multivitamin?", "Vitamin B2 (riboflavin) is yellow, and the body passes out what it does not need in urine. The NIH treats discoloured urine as a minimal, harmless side effect."),
+  ("Can multivitamins cause constipation?", "Yes, mainly those with iron, and calcium carbonate tablets. Taking them with food helps. If you do not need iron, a multivitamin without it may suit you better."),
+  ("Is it OK to take a multivitamin at night?", "Yes, if you take it with your evening meal. Fat-soluble vitamins need food, and iron and zinc cause less nausea with a meal. An empty stomach at bedtime is the version most likely to upset your stomach."),
+ ],
+ "sources": [S_MVMS, S_FE, S_ZN, S_NIAC, S_RIBO, S_CA, S_NCCIH_SLEEP, S_NIN, S_MULLIGAN],
+},
 # ---------------------------------------------------------------- VITAMIN D FROM SUNLIGHT AND FOOD IN INDIA
 {
  "path": SCI + "vitamin-d-sunlight-and-food-india/", "crumb": "Vitamin D From Sunlight and Food", "crumbs": SCI_CRUMB,
@@ -624,7 +702,7 @@ SCIENCE = [
 <h2>Multivitamin with iron or without?</h2>
 <p>Women need 29 mg of iron a day and men 19 mg, mostly from food. Women with heavy periods and vegetarians are more likely to run short. The upper limit is 45 mg a day from food and supplements, and iron can cause constipation, nausea and stomach pain. If you are unsure, ask your doctor for a blood test first. Keep any iron product away from children, because an overdose can be fatal. Food comes first: see our chart of <a href="/science/iron-rich-foods-india/">iron rich foods in India</a>.</p>
 <h2>Multivitamin vs multimineral: what is the difference?</h2>
-<p>A multivitamin strictly means vitamins only. Most tablets sold as multivitamins also contain minerals, and "multivitamin multimineral" on the label makes that clear. Two minerals rarely fit in full: <strong>calcium and magnesium</strong> are needed in hundreds of milligrams, so a single tablet holds only a small share. If you need more of either, food or a separate product does it better. Read about <a href="/ingredients/trace-minerals/">trace minerals</a> and <a href="/ingredients/magnesium-glycinate/">magnesium glycinate</a>.</p>
+<p>A multivitamin strictly means vitamins only. Most tablets sold as multivitamins also contain minerals, and "multivitamin multimineral" on the label makes that clear. Two minerals rarely fit in full: <strong>calcium and magnesium</strong> are needed in hundreds of milligrams, so a single tablet holds only a small share. If you need more of either, food or a separate product does it better; see <a href="/science/calcium-rich-foods-india/">calcium rich foods in India</a>. Read about <a href="/ingredients/trace-minerals/">trace minerals</a> and <a href="/ingredients/magnesium-glycinate/">magnesium glycinate</a>.</p>
 <h2>Best multivitamin for men, women and vegetarians</h2>
 <div class="tw"><table><thead><tr><th>You are</th><th>Check first</th></tr></thead><tbody>
 <tr><td>A man with a mixed diet</td><td>Vitamin D, zinc, little or no iron</td></tr>
@@ -643,6 +721,7 @@ SCIENCE = [
 <li>Iron, zinc, calcium and magnesium can block some antibiotics and thyroid tablets. Our <a href="/science/when-to-take-vitamins-chart/">vitamin timing chart</a> shows the gaps to leave.</li>
 <li>Ask your doctor first if you are pregnant, have kidney disease or take regular medicines.</li>
 </ul>
+<p>For each symptom and the nutrient usually behind it, see <a href="/science/multivitamin-side-effects/">multivitamin side effects and how to avoid them</a>.</p>
 <h2>How the Super Routine Day Pack compares with this checklist</h2>
 <p>The <a href="/day-pack/">Super Routine Day Pack</a> is a multivitamin and multimineral sachet with <a href="/ingredients/multivitamins/">13 vitamins</a> and 7 trace minerals: 600 IU of vitamin D3, 2.2 mcg of B12 and 17 mg of zinc, plus L-theanine and Panax ginseng at 200 mg each. It has <strong>no iron and no calcium</strong>, so it is not the right choice if you need those. It comes with a <a href="/night-pack/">Night Pack</a> at ₹1,489 a month and launches in February 2027. If you want only a basic multivitamin, a simple tablet that passes the seven checks will cost less.</p>
 <p>Still deciding what you need at all? Read our guide to the <a href="/science/best-daily-supplements-india/">best daily supplements in India</a>.</p>

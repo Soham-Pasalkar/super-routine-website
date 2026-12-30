@@ -75,6 +75,13 @@ VC = ["E028","D033","C019","C002","C020","C026","D036","E049","E047","D061"]
 vc_rows = "".join(f'<tr><td>{BY[c]["name"]}</td><td>{num(BY[c]["vc"]*BY[c]["portion"]/100)} mg in {BY[c]["portion"]} g</td></tr>' for c in sorted(VC, key=lambda c: -BY[c]["vc"]*BY[c]["portion"]))
 S_FE = ("NIH Office of Dietary Supplements: Iron fact sheet for health professionals", ODS + "Iron-HealthProfessional/")
 
+CA = ["L003","L002","L001","A010","C020","C019","C002","C026","L004","H011","A009","A002","B012","B025","C033","B016","H001","B002","D056","B020","P071","S006","H014","B011","M004","B006","H020","A019"]
+CA_ITEMS = [("L002",200,"1 glass of cow milk (200 ml)"),("L003",50,"Paneer (50 g)"),("A010",60,"Ragi roti or porridge (60 g ragi flour)"),("C020",100,"Methi sabzi (100 g raw leaves)"),("B020",30,"1 katori rajma (30 g dry)"),("H011",10,"1 tablespoon til (10 g)"),("H001",20,"A small handful of almonds (20 g)"),("A019",60,"2 wheat rotis (60 g atta)")]
+ca_day, ca_rows = day(CA_ITEMS, "ca")
+ca_dairy = BY["L002"]["ca"]*2 + BY["L003"]["ca"]*.5
+S_CA = ("NIH Office of Dietary Supplements: Calcium fact sheet for health professionals", ODS + "Calcium-HealthProfessional/")
+S_CA_C = ("NIH Office of Dietary Supplements: Calcium fact sheet for consumers", ODS + "Calcium-Consumer/")
+
 FOOD_PAGES = [
 {**D0, "path": SCI + "indian-food-nutrient-calculator/", "crumb": "Indian Food Nutrient Calculator", "schema_type": "WebPage",
  "about": "Nutrients in Indian foods",
@@ -107,7 +114,7 @@ FOOD_PAGES = [
 </ul>
 <p>If your result shows a gap week after week, our guide to the <a href="/science/best-daily-supplements-india/">best daily supplements in India</a> explains which ones are worth it.</p>
 <h2>Charts made from the same data</h2>
-<div class="cards"><a class="card" href="/science/magnesium-rich-foods-india/"><strong>Magnesium rich Indian foods</strong><span>Ranked by a normal portion</span></a><a class="card" href="/science/zinc-rich-foods-india/"><strong>Zinc rich Indian foods</strong><span>Vegetarian sources first</span></a><a class="card" href="/science/iron-rich-foods-india/"><strong>Iron rich Indian foods</strong><span>Methi, bajra, dals and til by portion</span></a><a class="card" href="/science/omega-3-foods-india/"><strong>Omega-3 foods in India</strong><span>Seeds, oils and Indian fish</span></a><a class="card" href="/science/indian-rda-chart/"><strong>Indian RDA chart</strong><span>What men and women need each day</span></a></div>
+<div class="cards"><a class="card" href="/science/magnesium-rich-foods-india/"><strong>Magnesium rich Indian foods</strong><span>Ranked by a normal portion</span></a><a class="card" href="/science/zinc-rich-foods-india/"><strong>Zinc rich Indian foods</strong><span>Vegetarian sources first</span></a><a class="card" href="/science/iron-rich-foods-india/"><strong>Iron rich Indian foods</strong><span>Methi, bajra, dals and til by portion</span></a><a class="card" href="/science/calcium-rich-foods-india/"><strong>Calcium rich Indian foods</strong><span>Paneer, ragi, methi and til by portion</span></a><a class="card" href="/science/omega-3-foods-india/"><strong>Omega-3 foods in India</strong><span>Seeds, oils and Indian fish</span></a><a class="card" href="/science/indian-rda-chart/"><strong>Indian RDA chart</strong><span>What men and women need each day</span></a></div>
 ''',
  "faq": [
   ("Where does the nutrition data come from?", "From the Indian Food Composition Tables 2017 by ICMR-National Institute of Nutrition, which measured Indian foods collected from across the country. Daily needs come from the ICMR-NIN 2020 requirements for a sedentary adult."),
@@ -388,7 +395,7 @@ FOOD_PAGES = [
 <ul>
 <li><strong>Combine</strong> an iron food and a vitamin C food at the same meal: rajma with salad, methi paratha with a guava, poha with lemon and green peas.</li>
 <li><strong>Soak, sprout or ferment</strong> dals and grains. Our <a href="/science/zinc-rich-foods-india/">zinc rich foods guide</a> explains how this helps with phytate.</li>
-<li><strong>Space calcium.</strong> Calcium may reduce iron absorption, so do not take a calcium tablet with your most iron-rich meal.</li>
+<li><strong>Space calcium.</strong> Calcium may reduce iron absorption, so do not take a calcium tablet with your most iron-rich meal. Our chart of <a href="/science/calcium-rich-foods-india/">calcium rich Indian foods</a> shows where else to get it.</li>
 <li><strong>If you eat fish or eggs</strong>, adding them to a meal of dal and grains helps the plant iron too.</li>
 </ul>
 <h2>When food is not enough, and who should be careful</h2>
@@ -410,5 +417,67 @@ FOOD_PAGES = [
  "sources": [S_IFCT, S_BRIEF, S_FE,
   ("Hurrell, Reddy and Cook (1999), British Journal of Nutrition: inhibition of non-haem iron absorption by polyphenol-containing beverages", "https://doi.org/10.1017/S0007114599000537"),
   ("Zijp, Korver and Tijburg (2000), Critical Reviews in Food Science and Nutrition: effect of tea and other dietary factors on iron absorption", "https://doi.org/10.1080/10408690091189194")],
+},
+{**D0, "path": SCI + "calcium-rich-foods-india/", "crumb": "Calcium Rich Foods in India",
+ "published": "2026-12-30", "modified": "2026-12-30", "reviewed": "2026-12-30",
+ "about": "Calcium in Indian foods",
+ "title": "Calcium Rich Foods in India: Vegetarian Chart by Portion",
+ "description": "Calcium rich Indian foods ranked by a normal portion: milk, paneer, ragi, methi, drumstick leaves and til, and why palak calcium is poorly absorbed.",
+ "h1": "Calcium rich foods in India: a vegetarian chart by portion",
+ "blurb": "Paneer, milk, ragi, methi, drumstick leaves and til ranked by the calcium in a normal portion, and why palak is a poor source.",
+ "answer": f"The best everyday Indian sources of calcium are <strong>milk, curd and paneer, ragi, low-oxalate greens such as methi and drumstick leaves, and til</strong>. 50 g of paneer has about {num(BY['L003']['ca']*.5)} mg and 60 g of ragi about {num(BY['A010']['ca']*.6)} mg. Adults need <strong>1,000 mg a day</strong> (ICMR-NIN). Palak and chaulai look rich on paper, but most of their calcium is locked up by oxalate and poorly absorbed.",
+ "facts": [("Adults need", "1,000 mg/day"), ("Upper limit", "2,500 mg/day (2,000 mg over 50)"), ("Paneer, 50 g", f"{num(BY['L003']['ca']*.5)} mg"), ("Ragi, 60 g", f"{num(BY['A010']['ca']*.6)} mg")],
+ "body": STYLE + '''
+<p>Most calcium lists rank foods per 100 g, which puts til and khoa at the top. Nobody eats 100 g of til. This chart ranks foods by a <strong>normal home portion</strong>, using the official Indian Food Composition Tables from ICMR-National Institute of Nutrition, and then asks the question most lists skip: how much of that calcium does your body actually absorb?</p>
+<h2>Calcium in Indian foods, ranked by portion</h2>
+''' + rank(CA, "ca", "mg", [("Daily need", 1000)], "") + RAW + f'''
+<h2>Why palak is a poor calcium source (and methi is a good one)</h2>
+<p>Some leafy vegetables contain a lot of oxalate, which binds calcium into a form the gut cannot absorb. In a controlled study, people absorbed <strong>27.6% of the calcium from milk but only 5.1% from spinach</strong>, with the same amount of calcium in each meal. Kale, a low-oxalate green, was absorbed at least as well as milk in a later study by the same team.</p>
+<p>A study of 11 leafy vegetables grown in India found that <strong>spinach, green and purple amaranth (chaulai, math) and colocasia leaves were high in oxalate</strong>, while <strong>methi, drumstick leaves, curry leaves, shepu, coriander, radish leaves and onion stalks</strong> contained only the insoluble form, at lower levels. So:</p>
+<div class="tw"><table><thead><tr><th>Leafy vegetable</th><th>Calcium per 100 g (IFCT)</th><th>Oxalate</th><th>As a calcium source</th></tr></thead><tbody>
+<tr><td>Methi leaves</td><td>{num(BY['C020']['ca'])} mg</td><td>Lower, insoluble only</td><td>Good</td></tr>
+<tr><td>Drumstick leaves (moringa)</td><td>{num(BY['C019']['ca'])} mg</td><td>Lower, insoluble only</td><td>Good</td></tr>
+<tr><td>Amaranth leaves (chaulai)</td><td>{num(BY['C002']['ca'])} mg</td><td>High</td><td>Poor despite the high number</td></tr>
+<tr><td>Spinach (palak)</td><td>{num(BY['C033']['ca'])} mg</td><td>High</td><td>Poor: about 5% absorbed</td></tr>
+</tbody></table></div>
+<p>Palak and chaulai are still worth eating for folate, iron and fibre. Just do not count on their calcium. The Indian study also found that adding milk or another calcium source to the mix reduced the oxalate available for absorption, so palak paneer is a better pairing than it looks.</p>
+<h2>A vegetarian day: how close does it get?</h2>
+<div class="tw"><table><thead><tr><th>Food</th><th>Calcium</th></tr></thead><tbody>{ca_rows}<tr><td><strong>Total</strong></td><td><strong>{ca_day:,.0f} mg</strong></td></tr></tbody></table></div>
+<p>This day reaches about {100*ca_day/1000:.0f}% of the 1,000 mg requirement. Take away the glass of milk and the paneer and it falls to about <strong>{ca_day-ca_dairy:,.0f} mg</strong>. That is why people who skip dairy are the ones most likely to fall short. Without dairy, the strongest swaps are ragi, methi or drumstick leaves, til, kulith and soya. Try your own meals in the <a href="/science/indian-food-nutrient-calculator/">Indian food nutrient calculator</a>.</p>
+<h2>How to absorb more of the calcium you eat</h2>
+<ul>
+<li><strong>Spread it across the day.</strong> The NIH says the body absorbs a smaller share as the amount rises: about 36% of a 300 mg dose but 28% of a 1,000 mg dose. Milk at breakfast and paneer at dinner beats both at one meal.</li>
+<li><strong>Get your vitamin D.</strong> Your body needs vitamin D to absorb calcium well. Many Indians are low; our guide to <a href="/science/vitamin-d-sunlight-and-food-india/">vitamin D from sunlight and food in India</a> explains why.</li>
+<li><strong>Choose low-oxalate greens</strong> for calcium, as in the table above.</li>
+<li><strong>Keep calcium and iron tablets apart.</strong> Calcium might reduce iron absorption, so some experts suggest taking them at different times of day. See <a href="/science/iron-rich-foods-india/">iron rich foods in India</a>.</li>
+</ul>
+<h2>Calcium tablets: when food is not enough</h2>
+<p>If you eat little dairy, or your doctor has found low bone density, a supplement may help. Points from the NIH fact sheets:</p>
+<ul>
+<li><strong>Calcium carbonate</strong> is 40% calcium and is best taken with a meal. <strong>Calcium citrate</strong> is 21% calcium and can be taken with or without food; it suits people with low stomach acid.</li>
+<li>Take <strong>500 mg or less at a time</strong>. If you need 1,000 mg from tablets, split it into two doses.</li>
+<li>Gas, bloating and constipation are the common side effects, more often with carbonate.</li>
+<li>Count food and tablets together. The NIH upper limit is <strong>2,500 mg a day for adults up to 50 and 2,000 mg after 50</strong>. Higher supplement intakes may raise the risk of kidney stones.</li>
+</ul>
+<h2>Who should be careful with calcium supplements</h2>
+<ul>
+<li><strong>Thyroid medicine (levothyroxine):</strong> keep it at least 4 hours away from calcium carbonate.</li>
+<li><strong>Quinolone antibiotics</strong> such as ciprofloxacin: take them 2 hours before or 2 hours after calcium.</li>
+<li><strong>Lithium</strong> and the HIV medicine <strong>dolutegravir</strong> also interact with calcium; ask your doctor.</li>
+<li>If you have had kidney stones or high blood calcium, ask a doctor before taking calcium tablets.</li>
+</ul>
+<p>The <a href="/day-pack/">Super Routine Day Pack</a> contains <strong>no calcium</strong>: 1,000 mg will not fit in a sachet with 20 other nutrients, and food does it better for most people. Read <a href="/science/daily-vitamins-for-women-india/">daily vitamins for women in India</a> for calcium, iron and folate together, or check every daily need in the <a href="/science/indian-rda-chart/">Indian RDA chart</a>. For other minerals, see <a href="/science/magnesium-rich-foods-india/">magnesium rich foods</a> and <a href="/science/zinc-rich-foods-india/">zinc rich foods</a>.</p>
+''',
+ "faq": [
+  ("Which Indian food has the most calcium?", f"By normal portion, paneer and milk lead: 50 g of paneer has about {num(BY['L003']['ca']*.5)} mg and a 200 ml glass of cow milk about {num(BY['L002']['ca']*2)} mg. Among plant foods, ragi, methi, drumstick leaves and til are the strongest."),
+  ("Is ragi a good source of calcium?", f"Yes. Ragi has about {num(BY['A010']['ca'])} mg per 100 g, far more than wheat atta (about {num(BY['A019']['ca'])} mg). Ragi rotis or porridge made with 60 g of flour give about {num(BY['A010']['ca']*.6)} mg."),
+  ("Is palak rich in calcium?", "On paper, yes, but little of it is absorbed. Spinach is high in oxalate, and in a controlled study people absorbed about 5% of its calcium against about 28% from milk. Methi and drumstick leaves are better choices."),
+  ("How can I get 1,000 mg of calcium without milk?", f"Combine ragi, methi or drumstick leaves, til, kulith and soya through the day. Our sample day without milk and paneer gives about {ca_day-ca_dairy:,.0f} mg, so many people who avoid dairy need a calcium-fortified food or a supplement. Ask your doctor which suits you."),
+ ],
+ "sources": [S_IFCT, S_BRIEF, S_CA, S_CA_C,
+  ("Heaney, Weaver and Recker (1988), American Journal of Clinical Nutrition: calcium absorbability from spinach", "https://doi.org/10.1093/ajcn/47.4.707"),
+  ("Heaney and Weaver (1990), American Journal of Clinical Nutrition: calcium absorption from kale", "https://doi.org/10.1093/ajcn/51.4.656"),
+  ("Radek and Savage (2008), International Journal of Food Sciences and Nutrition: oxalates in some Indian green leafy vegetables", "https://doi.org/10.1080/09637480701791176"),
+  S_FE],
 },
 ]
