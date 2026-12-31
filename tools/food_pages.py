@@ -141,7 +141,7 @@ FOOD_PAGES = [
 <tr><td>Vitamin B2 (riboflavin)</td><td>2.0 mg</td><td>1.9 mg</td><td>2.7 mg</td><td>Not set</td></tr>
 <tr><td>Vitamin B3 (niacin)</td><td>14 mg</td><td>11 mg</td><td>13 mg</td><td>35 mg</td></tr>
 <tr><td>Vitamin B6</td><td>1.9 mg</td><td>1.9 mg</td><td>2.3 mg</td><td>100 mg</td></tr>
-<tr><td>Folate (B9)</td><td>300 mcg</td><td>220 mcg</td><td>570 mcg</td><td>1,000 mcg</td></tr>
+<tr><td><a href="/science/folate-vs-folic-acid/">Folate (B9)</a></td><td>300 mcg</td><td>220 mcg</td><td>570 mcg</td><td>1,000 mcg</td></tr>
 <tr><td>Vitamin B12</td><td>2.2 mcg</td><td>2.2 mcg</td><td>2.45 mcg</td><td>Not set</td></tr>
 <tr><td>Vitamin C</td><td>80 mg</td><td>65 mg</td><td>80 mg</td><td>2,000 mg</td></tr>
 <tr><td>Vitamin D</td><td>600 IU (15 mcg)</td><td>600 IU (15 mcg)</td><td>600 IU (15 mcg)</td><td>4,000 IU (100 mcg)</td></tr>
@@ -298,7 +298,7 @@ FOOD_PAGES = [
 <li><strong>Pregnant or feeding a young child?</strong> Ask your doctor which fish to choose. Large predatory fish can carry more mercury. The NIH lists salmon and sardines among the fish that are higher in omega-3 and lower in mercury.</li>
 </ul>
 <h2>If you rarely eat fish</h2>
-<p>A fish oil or algal oil supplement is the other route. Compare the EPA + DHA line, not the "1000 mg fish oil" on the front. Our <a href="/science/supplement-label-calculator/">label calculator</a> does the maths, and <a href="/ingredients/omega-3-rtg/">rTG fish oil: EPA, DHA and dose</a> explains the forms. The <a href="/night-pack/">Super Routine Night Pack</a> has 580 mg of EPA + DHA from fish oil. Ask your doctor first if you take a blood thinner.</p>
+<p>A fish oil or algal oil supplement is the other route. Compare the EPA + DHA line, not the "1000 mg fish oil" on the front. Our <a href="/science/supplement-label-calculator/">label calculator</a> does the maths, and <a href="/ingredients/omega-3-rtg/">rTG fish oil: EPA, DHA and dose</a> explains the forms. The <a href="/night-pack/">Super Routine Night Pack</a> has 580 mg of EPA + DHA from fish oil. Ask your doctor first if you take a blood thinner, and see <a href="/science/fish-oil-side-effects/">fish oil side effects</a> for what is common and why the dose matters.</p>
 ''',
  "faq": [
   ("Which Indian fish is highest in omega-3?", "Among common fish caught in India, hilsa (about 1,160 mg of EPA + DHA per 100 g) and seer fish or surmai (about 1,050 mg) lead in the Indian tables. Atlantic salmon has about 1,600 mg."),

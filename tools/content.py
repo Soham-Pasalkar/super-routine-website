@@ -507,7 +507,169 @@ S_GEPPERT = ("Geppert et al. (2005), Lipids: microalgae DHA supplementation in v
 S_NIAC = ("NIH Office of Dietary Supplements: Niacin fact sheet for consumers", ODS + "Niacin-Consumer/")
 S_RIBO = ("NIH Office of Dietary Supplements: Riboflavin fact sheet", ODS + "Riboflavin-HealthProfessional/")
 S_NCCIH_SLEEP = ("NCCIH (NIH): Sleep disorders and complementary health approaches", "https://www.nccih.nih.gov/health/sleep-disorders-in-depth")
+
+S_OM_C = ("NIH Office of Dietary Supplements: Omega-3 fatty acids fact sheet for consumers", ODS + "Omega3FattyAcids-Consumer/")
+S_NCCIH_OM = ("NCCIH (NIH): Omega-3 supplements, what you need to know", "https://www.nccih.nih.gov/health/omega3-supplements-what-you-need-to-know")
+S_GENCER = ("Gencer et al. (2021), Circulation: long-term marine omega-3 supplementation and atrial fibrillation, meta-analysis of 7 trials", "https://doi.org/10.1161/CIRCULATIONAHA.121.055654")
+S_JAVAID = ("Javaid et al. (2024), Journal of the American Heart Association: bleeding risk with omega-3 fatty acids, meta-analysis of 11 trials", "https://doi.org/10.1161/JAHA.123.032390")
+S_CHANG_O3 = ("Chang et al. (2018), Prostaglandins, Leukotrienes and Essential Fatty Acids: safety and tolerability of prescription omega-3, meta-analysis of 21 trials", "https://doi.org/10.1016/j.plefa.2018.01.001")
+S_LAWSON = ("Lawson & Hughes (1988), Biochemical and Biophysical Research Communications: EPA and DHA absorption from fish oil with a high-fat meal", "https://doi.org/10.1016/s0006-291x(88)80937-9")
+S_FOL = ("NIH Office of Dietary Supplements: Folate fact sheet", ODS + "Folate-HealthProfessional/")
+S_FSSAI_FORT = ("FSSAI: Compendium of Food Safety and Standards (Fortification of Foods) Regulations, 2022", "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Food_Fortification_Regulations_05_06_2022.pdf")
+S_IFCT = ("ICMR-NIN: Indian Food Composition Tables 2017", "https://nin.res.in/ebooks/IFCT2017.pdf")
 SCIENCE = [
+# ---------------------------------------------------------------- FISH OIL SIDE EFFECTS
+{
+ "path": SCI + "fish-oil-side-effects/", "crumb": "Fish Oil Side Effects", "crumbs": SCI_CRUMB,
+ "schema_type": "Article", "published": "2026-12-31", "modified": "2026-12-31", "reviewed": "2026-12-31",
+ "about": "Side effects and safety of fish oil (omega-3) supplements",
+ "title": "Fish Oil Side Effects: Burps, Heart Rhythm and Safe Doses",
+ "description": "Fish oil side effects explained: fishy burps, nausea, loose stools, bleeding and heart rhythm risk by dose, what the trials show, and who should be careful.",
+ "h1": "Fish oil side effects: what is common, what is rare and what dose matters",
+ "blurb": "Fishy burps, nausea and loose stools, plus what large trials show about bleeding and heart rhythm at doses below and above 1 g a day.",
+ "answer": "Fish oil side effects are <strong>usually mild</strong>, says the NIH: an unpleasant taste, bad breath, <strong>fishy burps</strong>, heartburn, nausea, loose stools, headache and smelly sweat. Two rarer risks depend on dose. In large trials, omega-3 supplements raised the risk of an irregular heartbeat (<strong>atrial fibrillation</strong>) a little at 1 g a day or less and more above 1 g. Bleeding was not raised overall, but people on <strong>warfarin or other blood thinners</strong> should ask their doctor first.",
+ "facts": [("Most common", "Taste, burps, stomach upset"), ("Heart rhythm risk", "Higher above 1 g/day"), ("FDA ceiling", "5 g/day EPA + DHA"), ("Take it", "With a meal")],
+ "body": '''
+<p>Most lists of fish oil side effects stop at "burping and upset stomach". That is the common part. The part that matters more, and is missing from most lists, is <strong>how the risk changes with dose</strong>: what a normal 250 to 1,000 mg of EPA + DHA does compared with the 2 to 4 g used in heart trials. This guide uses the NIH Office of Dietary Supplements, the NIH National Center for Complementary and Integrative Health (NCCIH) and three meta-analyses covering more than 220,000 trial participants.</p>
+<h2>Common fish oil side effects and what helps</h2>
+<div class="tw"><table><thead><tr><th>What you notice</th><th>How common</th><th>What helps</th></tr></thead><tbody>
+<tr><td>Fishy taste or burps</td><td>Common; more belching with EPA + DHA products than placebo in trials</td><td>Take it with a meal; keep the total dose modest</td></tr>
+<tr><td>Heartburn, nausea, stomach discomfort</td><td>Common, usually mild</td><td>Take it in the middle of a meal, not on an empty stomach</td></tr>
+<tr><td>Loose stools or diarrhoea</td><td>Listed by the NIH</td><td>Lower the dose; check total EPA + DHA across products</td></tr>
+<tr><td>Bad breath, smelly sweat</td><td>Listed by the NIH</td><td>Usually fades; lower the dose if not</td></tr>
+<tr><td>Headache</td><td>Listed by the NIH</td><td>Stop if it persists and talk to a doctor</td></tr>
+<tr><td>Rash or itching</td><td>Seen more often than placebo in prescription omega-3 trials</td><td>Stop and talk to a doctor; ask about fish allergy</td></tr>
+</tbody></table></div>
+<p>The NIH and NCCIH both describe these effects as <strong>usually mild</strong>. A 2018 meta-analysis of 21 trials of prescription omega-3 (24,460 people) found no definite serious side effect. It did find more fishy taste and skin problems (rash, itching) than with placebo, and products with both EPA and DHA caused more belching and nausea. Those products also raised LDL cholesterol slightly, by about 4 mg/dL on average.</p>
+<h2>Fish oil and irregular heartbeat: the dose matters</h2>
+<p>This is the side effect most people have not heard of. In 2021, researchers pooled 7 large trials with 81,210 participants (average age 65) followed for about 5 years. Omega-3 supplements were linked to a higher risk of <strong>atrial fibrillation</strong>, an irregular heart rhythm:</p>
+<div class="tw"><table><thead><tr><th>Daily omega-3 dose in the trials</th><th>Change in atrial fibrillation risk</th></tr></thead><tbody>
+<tr><td>1 g a day or less</td><td>About 12% higher (hazard ratio 1.12)</td></tr>
+<tr><td>More than 1 g a day</td><td>About 49% higher (hazard ratio 1.49)</td></tr>
+<tr><td>Each extra 1 g a day</td><td>About 11% higher</td></tr>
+</tbody></table></div>
+<p>Two points keep this in proportion. These were older adults, many with heart disease or risk factors, so the absolute risk for a healthy 30-year-old is likely far smaller. And these are relative increases: a 12% rise on a small risk is still a small risk. But the pattern is clear enough that <strong>more is not better</strong>. If you have had atrial fibrillation or palpitations, talk to your doctor before taking fish oil at any dose.</p>
+<h2>Does fish oil cause bleeding?</h2>
+<p>Less than its reputation suggests. A 2024 meta-analysis of 11 trials with 120,643 people found <strong>no overall increase in bleeding</strong> with omega-3 compared with control, including bleeding in the brain or gut. The exception was high-dose purified EPA, used as a prescription medicine for very high triglycerides: bleeding rose by about half in relative terms, but only by about 0.6 percentage points in absolute terms.</p>
+<p>The NIH still advises caution: high doses of omega-3 may cause bleeding problems when taken with <strong>warfarin or other anticoagulant medicines</strong>. If you take one, tell your doctor before starting fish oil. They may want to check your INR.</p>
+<h2>How much fish oil is too much?</h2>
+<div class="tw"><table><thead><tr><th>EPA + DHA a day</th><th>What it is</th></tr></thead><tbody>
+<tr><td>250–500 mg</td><td>A common amount in one or two everyday softgels</td></tr>
+<tr><td>Up to 1 g</td><td>Typical supplement range; smallest increase in heart-rhythm risk in trials</td></tr>
+<tr><td>2–4 g</td><td>Doses used in heart trials and prescription products, under medical care</td></tr>
+<tr><td>5 g</td><td>The US FDA's ceiling for EPA + DHA from supplements</td></tr>
+</tbody></table></div>
+<p>Count <strong>EPA + DHA</strong>, not "fish oil". A capsule labelled 1,000 mg fish oil may hold only about 300 mg of EPA + DHA, and you will not know until you read the back of the label. Our <a href="/science/supplement-label-calculator/">supplement label calculator</a> does the maths. Note that the ICMR-NIN figure of about 2.2 g of omega-3 fats a day for Indian adults covers <strong>all</strong> omega-3 fats, mostly plant ALA from foods like mustard oil and flaxseed, not EPA and DHA alone.</p>
+<h2>Fish oil capsules: when to take them to reduce side effects</h2>
+<p>Take fish oil <strong>with a meal that contains some fat</strong>. A classic absorption study found that taking fish oil with a high-fat meal raised EPA absorption from natural fish oil from 69% to 90%, and roughly tripled absorption from ethyl ester concentrates, to about 60%. Taking it mid-meal rather than on an empty stomach is also the simplest step against heartburn and nausea. Morning or night matters less than taking it at the same meal each day. For more on timing and on rTG versus ethyl ester forms, see <a href="/ingredients/omega-3-rtg/">when to take fish oil and which form to choose</a>.</p>
+<p>You will see tips such as freezing capsules or choosing enteric-coated softgels to cut burps. We found no good trials on these, so treat them as worth a try rather than proven.</p>
+<h2>Cod liver oil is different</h2>
+<p>The NCCIH points out that cod liver oil also contains <strong>vitamins A and D</strong>, in amounts that vary from product to product, and both can be harmful in excess. If you take cod liver oil with a multivitamin, add up the vitamin A and D from both. Plain fish oil and algal oil do not carry this issue.</p>
+<h2>Who should check with a doctor first</h2>
+<ul>
+<li>Anyone taking <strong>warfarin or another blood thinner</strong>.</li>
+<li>People with <strong>atrial fibrillation</strong>, palpitations or other heart rhythm problems.</li>
+<li>People with a <strong>fish or shellfish allergy</strong>.</li>
+<li>Anyone due for <strong>surgery</strong>: tell the surgeon about every supplement you take.</li>
+<li>Pregnant or breastfeeding women, and anyone with a medical condition or on regular medicines.</li>
+</ul>
+<p>Prescription omega-3 medicines are not the same as supplements. The NCCIH notes that their make-up and testing differ, so their effects, good or bad, may not carry over to ordinary fish oil.</p>
+<h2>How the Super Routine Night Pack fits</h2>
+<p>The <a href="/night-pack/">Super Routine Night Pack</a> contains <strong>580 mg of EPA + DHA</strong> (360 mg EPA, 220 mg DHA) from fish oil in rTG form, taken after dinner. We kept it under 1 g a day on purpose, because of the dose pattern above. If you already take a separate fish oil, count both. Vegetarians who do not eat fish can read <a href="/science/omega-3-for-vegetarians-india/">omega-3 for vegetarians in India</a>, and anyone who would rather eat their omega-3 can see <a href="/science/omega-3-foods-india/">omega-3 rich fish and foods in India</a>.</p>
+''',
+ "faq": [
+  ("What are the side effects of fish oil capsules?", "Usually mild: an unpleasant or fishy taste, burps, bad breath, heartburn, nausea, stomach discomfort, loose stools, headache and smelly sweat. Taking the capsule with a meal helps most people."),
+  ("Is it safe to take fish oil every day?", "For most healthy adults, a daily dose up to about 1 g of EPA + DHA is a common supplement range. Large trials found a small rise in irregular heartbeat at 1 g or less and a larger rise above 1 g, so more is not better. Ask your doctor first if you take a blood thinner or have a heart rhythm problem."),
+  ("Why does fish oil make me burp?", "Taking it in the middle of a meal that contains some fat is the simplest fix. Trials of prescription omega-3 found belching more often with products containing both EPA and DHA."),
+  ("Does fish oil thin your blood?", "A 2024 analysis of 11 trials with over 120,000 people found no overall rise in bleeding with omega-3. High-dose purified EPA raised it slightly. The NIH still advises talking to your doctor if you take warfarin or another anticoagulant."),
+ ],
+ "sources": [S_OM_C, S_NCCIH_OM, S_GENCER, S_JAVAID, S_CHANG_O3, S_LAWSON, S_NIN],
+},
+# ---------------------------------------------------------------- FOLATE VS FOLIC ACID
+{
+ "path": SCI + "folate-vs-folic-acid/", "crumb": "Folate vs Folic Acid", "crumbs": SCI_CRUMB,
+ "schema_type": "Article", "published": "2026-12-31", "modified": "2026-12-31", "reviewed": "2026-12-31",
+ "about": "Folate, folic acid and methylfolate (vitamin B9)",
+ "title": "Folate vs Folic Acid vs Methylfolate: What's the Difference?",
+ "description": "Folate is the vitamin B9 in food, folic acid the man-made form, methylfolate the active form. How they compare, Indian needs, Indian foods and the DFE maths.",
+ "h1": "Folate vs folic acid vs methylfolate: what is the difference?",
+ "blurb": "Food folate, folic acid and methylfolate compared: absorption, the DFE maths, the Indian requirement, the best Indian foods and who should be careful.",
+ "answer": "<strong>Folate</strong> is vitamin B9 as it occurs in food. <strong>Folic acid</strong> is the man-made form used in most tablets and fortified atta; it is absorbed better than food folate (about 85% with food versus about 50%). <strong>Methylfolate</strong> (L-5-MTHF) is the active form your blood already carries, and the NIH says it is absorbed as well as or better than folic acid. Indian adults need <strong>300 mcg DFE (men)</strong> and <strong>220 mcg DFE (women)</strong> a day. The upper limit of 1,000 mcg applies to folic acid, not food folate.",
+ "facts": [("Indian need", "300 mcg men, 220 mcg women"), ("Folic acid with food", "About 85% absorbed"), ("Food folate", "About 50% absorbed"), ("Upper limit", "1,000 mcg folic acid")],
+ "body": '''
+<p>The three names describe the same vitamin, B9, in different chemical forms. The differences matter for three practical questions: how much you actually absorb, how to read a label, and whether a pricier "methylfolate" product is worth it. This guide uses the NIH Office of Dietary Supplements folate fact sheet, the ICMR-NIN 2020 requirements for Indians, FSSAI fortification rules and the ICMR-NIN Indian Food Composition Tables.</p>
+<h2>Folate, folic acid and methylfolate compared</h2>
+<div class="tw"><table><thead><tr><th></th><th>Food folate</th><th>Folic acid</th><th>Methylfolate (L-5-MTHF)</th></tr></thead><tbody>
+<tr><td>What it is</td><td>Natural forms in food (mostly polyglutamates)</td><td>Fully oxidised, man-made form</td><td>The main form of folate in blood</td></tr>
+<tr><td>Where you find it</td><td>Greens, dals, beans, fruit</td><td>Most tablets, fortified atta, maida and rice</td><td>Some supplements</td></tr>
+<tr><td>How much is absorbed</td><td>About 50%</td><td>At least 85% with food; nearly 100% on an empty stomach</td><td>Same as or more than folic acid (NIH)</td></tr>
+<tr><td>Needs converting by the body?</td><td>Yes</td><td>Yes, in several steps</td><td>No, already active</td></tr>
+<tr><td>Upper limit applies?</td><td>No</td><td>Yes, 1,000 mcg a day</td><td>No formal limit set</td></tr>
+</tbody></table></div>
+<h2>DFE: the unit on labels, explained</h2>
+<p>Because the forms are absorbed differently, requirements are set in <strong>dietary folate equivalents (DFE)</strong>. The NIH conversion is:</p>
+<ul>
+<li>1 mcg DFE = 1 mcg food folate</li>
+<li>1 mcg DFE = 0.6 mcg folic acid taken with food (so 1 mcg folic acid = 1.7 mcg DFE)</li>
+<li>1 mcg DFE = 0.5 mcg folic acid on an empty stomach</li>
+</ul>
+<p>So a tablet with <strong>100 mcg of folic acid</strong> counts as <strong>170 mcg DFE</strong>. There is no official factor for methylfolate; US rules let makers use 1.7 or a lower factor of their own. When you compare labels, compare DFE, and check whether the label also shows the folic acid amount separately, because the upper limit is counted in folic acid, not DFE.</p>
+<h2>How much folate do Indians need?</h2>
+<div class="tw"><table><thead><tr><th></th><th>India (ICMR-NIN 2020)</th><th>US (NIH)</th></tr></thead><tbody>
+<tr><td>Men</td><td>300 mcg DFE</td><td>400 mcg DFE</td></tr>
+<tr><td>Women</td><td>220 mcg DFE</td><td>400 mcg DFE</td></tr>
+<tr><td>Upper limit (adults)</td><td colspan="2">1,000 mcg a day of folic acid from supplements and fortified food (NIH)</td></tr>
+</tbody></table></div>
+<p>Indian figures come from the ICMR-NIN brief note, which uses reference weights of 65 kg for men and 55 kg for women. Pregnancy needs are higher and are set by your doctor; this guide does not cover them. For every nutrient on one page, see the <a href="/science/indian-rda-chart/">Indian RDA chart</a>.</p>
+<h2>Best Indian foods for folate</h2>
+<p>Values per normal portion from the ICMR-NIN Indian Food Composition Tables (raw weight; cooking can lower folate, so treat these as upper figures):</p>
+<div class="tw"><table><thead><tr><th>Food</th><th>Portion</th><th>Folate</th><th>% of women's need (220 mcg)</th></tr></thead><tbody>
+<tr><td>Palak (spinach)</td><td>100 g</td><td>142 mcg</td><td>65%</td></tr>
+<tr><td>Kesar mango</td><td>150 g</td><td>136 mcg</td><td>62%</td></tr>
+<tr><td>Sarson (mustard leaves)</td><td>100 g</td><td>110 mcg</td><td>50%</td></tr>
+<tr><td>Matki (moth bean)</td><td>30 g dry</td><td>105 mcg</td><td>48%</td></tr>
+<tr><td>Rajma</td><td>30 g dry</td><td>95 mcg</td><td>43%</td></tr>
+<tr><td>Papaya</td><td>150 g</td><td>91 mcg</td><td>41%</td></tr>
+<tr><td>Soya bean</td><td>30 g dry</td><td>86 mcg</td><td>39%</td></tr>
+<tr><td>Methi leaves</td><td>100 g</td><td>75 mcg</td><td>34%</td></tr>
+<tr><td>Lobia (chawli)</td><td>30 g dry</td><td>75 mcg</td><td>34%</td></tr>
+<tr><td>Kala chana</td><td>30 g dry</td><td>70 mcg</td><td>32%</td></tr>
+<tr><td>Bhindi</td><td>100 g</td><td>64 mcg</td><td>29%</td></tr>
+<tr><td>Toor dal</td><td>30 g dry</td><td>32 mcg</td><td>15%</td></tr>
+</tbody></table></div>
+<p><strong>A typical day, worked out.</strong> Poha with milk for breakfast, four rotis, a small bowl of rice, two katoris of toor dal, aloo-tamatar sabzi and a banana come to about <strong>166 mcg</strong> of folate: below the need for both women and men. Add one serving of palak or sarson and the same day reaches about <strong>308 mcg</strong>. The difference between a low-folate and a good-folate day is often <strong>one bowl of greens or a whole-bean dal</strong>. Try your own meals in the <a href="/science/indian-food-nutrient-calculator/">Indian food nutrient calculator</a>.</p>
+<h2>Fortified atta and rice: how much folic acid they add</h2>
+<p>Under FSSAI fortification standards, fortified atta, maida and rice carry <strong>75 to 125 mcg of folic acid per kilogram</strong>, and the pack must say "fortified with" and show the fortification logo. That is 4.5 to 7.5 mcg in 60 g of atta (about two rotis), or roughly 8 to 13 mcg DFE. Useful, but small next to a bowl of greens. Fortification is voluntary unless the government makes it mandatory for a food, so check the pack.</p>
+<h2>Is methylfolate better than folic acid?</h2>
+<p>For most people, the honest answer is: <strong>not proven</strong>. Points from the NIH fact sheet:</p>
+<ul>
+<li>Methylfolate is absorbed <strong>as well as or better than</strong> folic acid, and does not need converting.</li>
+<li>Some people carry a common <strong>MTHFR</strong> gene variant (677C&gt;T) that makes the body less efficient at producing active folate. About 10% of Asians and Caucasians carry two copies. Research on whether they benefit from methylfolate instead of folic acid is <strong>inconclusive</strong>.</li>
+<li>For people who could become pregnant, the US CDC recommends <strong>400 mcg of folic acid</strong> a day, not methylfolate, even for those with the MTHFR variant.</li>
+<li>When folic acid intake is high, <strong>unmetabolised folic acid</strong> appears in the blood. Small studies found it after single doses of 300 to 400 mcg but not 100 to 200 mcg. Whether this matters for health is not known.</li>
+</ul>
+<p>So methylfolate is a reasonable choice, and it is the form we use, but it is not a reason to pay much more or to switch from a folic acid product your doctor prescribed.</p>
+<h2>Why too much folic acid can hide low B12</h2>
+<p>The 1,000 mcg upper limit exists because of vitamin B12. Both deficiencies cause the same type of anaemia. High folic acid can correct the anaemia of B12 deficiency without fixing the nerve damage, so the B12 problem can go unnoticed, and the NIH notes concern that high folate may make B12-related anaemia and memory symptoms worse. This matters in India, where many vegetarians are low in B12. If you take folic acid, make sure your B12 is covered too: see <a href="/science/low-b12-signs-in-vegetarians/">signs of low B12 in vegetarians</a>.</p>
+<h2>Who should be careful</h2>
+<ul>
+<li><strong>Methotrexate</strong>: folate can interfere with it in cancer treatment; talk to your oncologist. With low-dose methotrexate for arthritis or psoriasis, folate may reduce stomach side effects, so follow your doctor's plan.</li>
+<li><strong>Anti-seizure medicines</strong> (phenytoin, carbamazepine, valproate): they can lower folate, and folate can lower their blood levels. Ask your doctor before adding any.</li>
+<li><strong>Sulfasalazine</strong>: it reduces folate absorption; ask your doctor whether you need extra.</li>
+<li>Women planning pregnancy: ask your doctor about the right dose and form.</li>
+</ul>
+<p>Low folate shows up as tiredness, weakness, poor concentration, headache, palpitations or a sore tongue, the same signs as low B12. A blood test, not guesswork, tells them apart.</p>
+<h2>Folate in the Super Routine Day Pack</h2>
+<p>The <a href="/day-pack/">Super Routine Day Pack</a> contains <strong>300 mcg DFE of folate as L-methylfolate</strong>, 100% of the Indian requirement for men and more than the 220 mcg for women, together with 2.2 mcg of vitamin B12, taken after breakfast. It is not a pregnancy supplement. See <a href="/ingredients/multivitamins/">every vitamin in the Day Pack with its form and dose</a>, how it compares in <a href="/science/best-multivitamin-in-india/">choosing a multivitamin in India</a>, and what women in particular need in <a href="/science/daily-vitamins-for-women-india/">daily vitamins for women in India</a>.</p>
+''',
+ "faq": [
+  ("What is the difference between folate and folic acid?", "Folate is vitamin B9 as it occurs naturally in food such as greens and dals. Folic acid is the man-made form used in tablets and fortified flour. Folic acid is absorbed better: about 85% with food, against about 50% for food folate."),
+  ("Is methylfolate better than folic acid?", "Methylfolate is the active form and is absorbed as well as or better than folic acid, says the NIH. Evidence that it gives better results for most people, including those with the MTHFR variant, is inconclusive. For pregnancy planning, the CDC recommends folic acid."),
+  ("How much folate do I need a day in India?", "ICMR-NIN (2020) sets 300 mcg DFE a day for adult men and 220 mcg DFE for adult women. Pregnancy needs are higher and should be set by your doctor."),
+  ("Which Indian foods are highest in folate?", "Per normal portion: palak, mango, sarson, matki, rajma, papaya, soya bean, methi and lobia. One serving of greens can supply half or more of a woman's daily need."),
+ ],
+ "sources": [S_FOL, S_NIN, S_FSSAI_FORT, S_IFCT],
+},
 # ---------------------------------------------------------------- MULTIVITAMIN SIDE EFFECTS
 {
  "path": SCI + "multivitamin-side-effects/", "crumb": "Multivitamin Side Effects", "crumbs": SCI_CRUMB,
