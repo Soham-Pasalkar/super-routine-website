@@ -32,7 +32,7 @@ Responses are intended to be stored in Google Sheets, with the following columns
 **Google Sheets destination:** kept private. Do not paste the sheet link in this repository, because the repository is public.
 
 **Apps Script Web App endpoint:**  
-https://script.google.com/macros/s/AKfycbyMRQyWq9Ju2evRYLQQa7RuwrSKNQ7B4rOBm8hAWiDkCXG5XeklnPxgoWKFIrxaHajveg/exec
+(kept in the Vercel setting SHEET_ENDPOINT / api/lead.js)
 
 ### Before Going Live
 
