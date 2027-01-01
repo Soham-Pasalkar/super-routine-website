@@ -517,7 +517,144 @@ S_LAWSON = ("Lawson & Hughes (1988), Biochemical and Biophysical Research Commun
 S_FOL = ("NIH Office of Dietary Supplements: Folate fact sheet", ODS + "Folate-HealthProfessional/")
 S_FSSAI_FORT = ("FSSAI: Compendium of Food Safety and Standards (Fortification of Foods) Regulations, 2022", "https://fssai.gov.in/upload/uploadfiles/files/Compendium_Food_Fortification_Regulations_05_06_2022.pdf")
 S_IFCT = ("ICMR-NIN: Indian Food Composition Tables 2017", "https://nin.res.in/ebooks/IFCT2017.pdf")
+S_NCCIH_ASH = ("NCCIH (NIH): Ashwagandha", "https://www.nccih.nih.gov/health/ashwagandha")
+S_AYUSH_ROOT = ("Ministry of Ayush (15 April 2026): mandatory use of ashwagandha roots in Ayush products, letter published in FSSAI advisories", "https://fssai.gov.in/upload/advisories/2026/04/69e0d84fcac2fAdvisory%20on%20non%20use%20of%20ashwagandha%20leaves%20in%20crude%20or%20extract%20or%20any%20other%20form%20in%20food%20products-%20reg.pdf")
+S_AVULA = ("Avula et al. (2026), Phytotherapy Research: British and US Pharmacopoeia standards and the quality of ashwagandha supplements", "https://doi.org/10.1002/ptr.70148")
+S_ANKAD = ("Ankad et al. (2020), Journal of Chromatographic Science: withaferin A and withanolides in ashwagandha leaves and roots (ICMR-NITM)", "https://doi.org/10.1093/chromsci/bmaa057")
+S_SABIR = ("Sabir et al. (2013), Protoplasma: withanolide profiles in different tissues of ashwagandha (CSIR-CIMAP)", "https://doi.org/10.1007/s00709-012-0438-y")
+S_AKHGARJAND = ("Akhgarjand et al. (2022), Phytotherapy Research: ashwagandha for anxiety and stress, meta-analysis of 12 randomised trials", "https://doi.org/10.1002/ptr.7598")
+S_CHEAH = ("Cheah et al. (2021), PLoS One: effect of ashwagandha extract on sleep, systematic review and meta-analysis", "https://doi.org/10.1371/journal.pone.0257843")
+S_LPI_B12 = ("Linus Pauling Institute, Oregon State University: Vitamin B12", "https://lpi.oregonstate.edu/mic/vitamins/vitamin-b12")
+S_COCHRANE_B12 = ("Wang et al. (2018), Cochrane Database of Systematic Reviews: oral vs intramuscular vitamin B12 for vitamin B12 deficiency", "https://doi.org/10.1002/14651858.CD004655.pub3")
+S_MAZUR = ("Mazur et al. (2025), Frontiers in Pharmacology: sublingual and oral vs intramuscular vitamin B12, systematic review and meta-analysis of 16 studies", "https://doi.org/10.3389/fphar.2025.1602976")
 SCIENCE = [
+# ---------------------------------------------------------------- ASHWAGANDHA ROOT VS LEAF
+{
+ "path": SCI + "ashwagandha-root-vs-leaf-extract/", "crumb": "Ashwagandha Root vs Leaf", "crumbs": SCI_CRUMB,
+ "schema_type": "Article", "published": "2027-01-01", "modified": "2027-01-01", "reviewed": "2027-01-01",
+ "about": "Ashwagandha (Withania somnifera) root and leaf extracts and withanolides",
+ "title": "Ashwagandha Root vs Leaf Extract: Withanolides Explained",
+ "description": "Why ashwagandha root and leaf extracts differ, what the withanolide % on a label means, India's 2026 root-only rule, and 5 label checks before you buy.",
+ "h1": "Ashwagandha root vs leaf extract: what withanolides and the label really tell you",
+ "blurb": "Root and leaf contain different withanolides, most trials used root, and India's Ministry of Ayush now requires root only in Ayush products. How to read the label.",
+ "answer": "Choose a <strong>root extract</strong>. Almost all the human trials on stress and sleep used ashwagandha root, and the leaves are richer in a different compound, <strong>withaferin A</strong>. In April 2026 India's Ministry of Ayush ordered Ayush medicine makers to use <strong>only the root</strong> and prohibited leaves in any form, citing a 2024 expert safety dossier. The withanolide percentage on a label is a quality marker, not a strength ranking: in tests of 25 supplements, most contained leaves or stems, declared or not, and only 2 were confirmed as root-only.",
+ "facts": [("Used in most trials", "Root extract"), ("Leaves are richer in", "Withaferin A"), ("India, April 2026", "Root only in Ayush products"), ("Studied dose", "250–600 mg extract/day")],
+ "body": '''
+<p>Most articles on ashwagandha stop at "take 300 to 600 mg". The question that decides what is actually in the capsule comes earlier: <strong>which part of the plant</strong> was used, and how the withanolide figure on the label was measured. This guide covers both, with the Indian rules that changed in 2026. It uses the NIH, the Ministry of Ayush and laboratory studies from Indian research institutes.</p>
+<h2>Root vs leaf vs root-and-leaf at a glance</h2>
+<div class="tw"><table><thead><tr><th></th><th>Root extract</th><th>Leaf extract</th><th>Root and leaf blend</th></tr></thead><tbody>
+<tr><td>Main withanolides</td><td>Withanolide A and related compounds</td><td>Higher in withaferin A</td><td>A mix; the ratio depends on the blend</td></tr>
+<tr><td>Human trials on stress and sleep</td><td>Most of them, including the 600 mg sleep trials</td><td>None on leaf alone among the trials the NIH reviews</td><td>Some, at lower doses</td></tr>
+<tr><td>Traditional use</td><td>The root: traditional use is root only</td><td>Not the traditional part</td><td>Not traditional</td></tr>
+<tr><td>India's rule for Ayush products (April 2026)</td><td>Required</td><td>Prohibited in any form</td><td>Not allowed, because leaf is prohibited</td></tr>
+</tbody></table></div>
+<h2>What withanolides are, and why the plant part matters</h2>
+<p>Withanolides are natural steroid-like compounds (steroidal lactones) thought to be behind many of ashwagandha's effects. There are dozens of them, and the root and the leaf make different ones. A laboratory study at the ICMR National Institute of Traditional Medicine in Belagavi measured three of them and found that <strong>leaves had the most withaferin A</strong>, while <strong>roots had the most withanolide A and withanolide B</strong>. Work at CSIR-CIMAP in Lucknow linked withaferin A production to the green, leafy parts of the plant.</p>
+<p>This matters because the trials you read about were mostly done with root extracts. A leaf extract with the same "withanolide %" is not the same product: it carries a different mix of compounds, with far less human research behind it.</p>
+<h2>India's root-only rule for ashwagandha</h2>
+<p>On 15 April 2026 the Ministry of Ayush wrote to all Ayush drug manufacturers, exporters and sellers. The letter:</p>
+<ul>
+<li>recalls a 2021 advisory against using ashwagandha leaves, and notes that some makers still used them;</li>
+<li>cites a 2024 expert committee safety dossier that recommended the <strong>root</strong> for health use, and studies linking leaves to higher levels of withaferin A;</li>
+<li>directs makers to use <strong>only ashwagandha roots</strong>, in crude, extract or any other form, and states that leaves in any form are <strong>strictly prohibited</strong>;</li>
+<li>asks them to name the plant part on the label, as Rule 161 of the Drugs Rules, 1945 already requires.</li>
+</ul>
+<p>The letter is addressed to Ayush products and was copied to the FSSAI for information and action. For anyone buying ashwagandha as a food supplement in India, the practical lesson is the same: <strong>look for the word "root" on the label</strong>.</p>
+<h2>What the withanolide percentage on a label means</h2>
+<p>You will see labels claiming 1.5%, 2.5%, 5% or more withanolides. These numbers are not directly comparable, for three reasons:</p>
+<ol>
+<li><strong>Different test methods give different numbers.</strong> A 2026 study compared the British and US Pharmacopoeia methods on the same products. Over 44% of products failed the British standard and 60% failed the US standard, partly because a compound found mainly in leaves interfered with the measurement.</li>
+<li><strong>Leaf raises some withanolides.</strong> A leaf-containing extract can reach a high percentage through withaferin A, which is not the profile studied in most root trials.</li>
+<li><strong>The percentage says nothing about the dose.</strong> 5% of a 300 mg capsule is 15 mg of withanolides; 2.5% of a 600 mg dose is also 15 mg.</li>
+</ol>
+<p>The same 2026 study tested 25 ashwagandha supplements sold in the US. Only 10 met both pharmacopoeia standards, and <strong>only 2 were confirmed as root-derived</strong>; the rest contained varying amounts of aerial parts (leaves and stems), declared or not. The products tested were not Indian, but the lesson applies anywhere: the label is a claim, and a batch test is the proof.</p>
+<h2>Extract vs powder (churna): how the doses compare</h2>
+<p>Ashwagandha is sold in two main ways. A <strong>standardised extract</strong> concentrates the root, so the doses are small: the trials reviewed by the NIH used mostly 240 to 1,250 mg a day, with clearer benefits at 500 to 600 mg. A <strong>root powder (churna)</strong> is simply dried, ground root. One trial in the NIH review used 12,000 mg (12 g) a day of whole root granules. So a spoonful of churna and a 600 mg extract capsule are different amounts of the plant, and you cannot swap one for the other by weight.</p>
+<h2>5 checks before you buy ashwagandha</h2>
+<div class="tw"><table><thead><tr><th>Check</th><th>What to look for</th></tr></thead><tbody>
+<tr><td>1. Plant part</td><td>"Root" or "root extract" stated clearly. Treat "ashwagandha extract" with no part named as unknown</td></tr>
+<tr><td>2. Amount of extract</td><td>Milligrams of extract per daily dose; 250–600 mg a day is the range most trials used</td></tr>
+<tr><td>3. Standardisation</td><td>A withanolide percentage, ideally with the test method named</td></tr>
+<tr><td>4. Licence</td><td>An FSSAI licence number for a food supplement, or an Ayush licence for an Ayush medicine</td></tr>
+<tr><td>5. Batch test</td><td>A certificate of analysis for the batch: withanolides, heavy metals, microbes</td></tr>
+</tbody></table></div>
+<p>Our <a href="/science/supplement-label-calculator/">supplement label calculator</a> helps with the maths for other nutrients on the same label.</p>
+<h2>Who should be careful with any ashwagandha</h2>
+<p>Root or leaf, the safety advice is the same. The NCCIH says ashwagandha should be avoided in pregnancy and while breastfeeding, is not recommended for people with thyroid or autoimmune disorders, and should be avoided by people with hormone-sensitive prostate cancer. Rare cases of liver injury have been reported. It may interact with medicines for diabetes, blood pressure, thyroid, immune suppression, seizures and sedation. Safety beyond about 3 months has not been well studied. The full list, with the liver and thyroid details, is on our <a href="/ingredients/ashwagandha-ksm-66/">ashwagandha KSM-66 guide</a>.</p>
+<h2>How the Super Routine Night Pack fits</h2>
+<p>The <a href="/night-pack/">Super Routine Night Pack</a> contains <strong>600 mg of KSM-66</strong>, a root-only ashwagandha extract, taken after dinner with <a href="/ingredients/magnesium-glycinate/">magnesium glycinate</a>. We chose a root-only extract because that is what the trials used and what India's rules now require for Ayush products. If you want to combine ashwagandha with magnesium, read <a href="/science/magnesium-glycinate-and-ashwagandha-together/">magnesium glycinate and ashwagandha together</a>.</p>
+''',
+ "faq": [
+  ("Which is better, ashwagandha root or leaf?", "Root. Most human trials on stress and sleep used root extract, leaves contain more withaferin A, and in April 2026 India's Ministry of Ayush directed Ayush makers to use only the root and prohibited leaves in any form."),
+  ("Is KSM-66 root or leaf?", "KSM-66 is made from the root only and is standardised to more than 5% withanolides, according to the NIH."),
+  ("What does 5% withanolides mean?", "It means about 5% of the extract, by weight, is measured as withanolides. Different test methods give different results, so percentages from different products are not directly comparable, and the figure does not tell you the plant part or the dose."),
+  ("Is ashwagandha powder the same as ashwagandha extract?", "No. Powder (churna) is dried ground root; an extract is concentrated. Trials used 250 to 600 mg of extract a day, while one trial of whole root granules used 12 g a day."),
+ ],
+ "sources": [S_AYUSH_ROOT, S_ASH, S_NCCIH_ASH, S_AVULA, S_ANKAD, S_SABIR, S_AKHGARJAND, S_CHEAH],
+},
+# ---------------------------------------------------------------- B12 TABLETS VS INJECTIONS
+{
+ "path": SCI + "vitamin-b12-tablets-vs-injections/", "crumb": "B12 Tablets vs Injections", "crumbs": SCI_CRUMB,
+ "schema_type": "Article", "published": "2027-01-01", "modified": "2027-01-01", "reviewed": "2027-01-01",
+ "about": "Vitamin B12 tablets, sublingual B12 and B12 injections",
+ "title": "Vitamin B12 Tablets vs Injections: Does Oral B12 Work?",
+ "description": "Do B12 tablets work as well as injections? What Cochrane and 16 studies found, how much B12 you absorb, sublingual vs swallowed, and who needs a doctor.",
+ "h1": "Vitamin B12 tablets vs injections: does oral B12 work as well?",
+ "blurb": "What the trials show on high-dose tablets, sublingual B12 and injections, how much of a dose you absorb, and when injections are still the right call.",
+ "answer": "For many people, yes. Reviews of the trials found that <strong>high-dose B12 tablets</strong> (1,000 to 2,000 mcg a day) raised blood B12 about as well as <strong>injections</strong>, and a 2025 review of 16 studies found no difference between swallowed, under-the-tongue (sublingual) and injected B12. The evidence is low in quality, and the choice in a real deficiency belongs to your doctor. A small daily dose near the Indian requirement of <strong>2.2 mcg</strong> is for keeping levels normal, not for correcting a deficiency.",
+ "facts": [("Indian RDA (adults)", "2.2 mcg/day"), ("Absorbed from 1,000 mcg tablet", "About 10 mcg (1%)"), ("Tablets vs injections", "Similar B12 levels, low-quality evidence"), ("Upper limit", "None set")],
+ "body": '''
+<p>If your B12 test comes back low, the first question is usually "tablets or injections?". Many people in India are told injections are the only real fix. The research is more encouraging about tablets than that, with some important exceptions. This guide uses the Cochrane review, a 2025 meta-analysis, the Linus Pauling Institute and the ICMR-NIN requirement for Indians.</p>
+<h2>How your body absorbs B12 from a tablet</h2>
+<p>B12 from food or a tablet is absorbed in two ways:</p>
+<ul>
+<li><strong>The intrinsic factor route.</strong> A protein made in the stomach, intrinsic factor, carries small amounts of B12 into the body. It handles the small amounts in food and everyday supplements well, but it fills up quickly.</li>
+<li><strong>Passive diffusion.</strong> A small fixed share of any dose soaks through the gut without intrinsic factor: about <strong>1 to 2%</strong>, according to the Linus Pauling Institute. So a 1,000 mcg (1 mg) tablet gives about <strong>10 mcg</strong>, several times the daily requirement, even in someone whose intrinsic factor route has failed.</li>
+</ul>
+<p>That second route is why very large tablets can work even for people who cannot absorb B12 normally. It is also why B12 tablets come in doses of 500 to 2,000 mcg, far above the 2.2 mcg an Indian adult needs.</p>
+<h2>Tablets, sublingual, injections and nasal spray compared</h2>
+<div class="tw"><table><thead><tr><th>Form</th><th>How it gets in</th><th>Typical use</th><th>What the evidence says</th></tr></thead><tbody>
+<tr><td>Swallowed tablet</td><td>Intrinsic factor for small doses; about 1–2% by diffusion for large ones</td><td>Daily maintenance (low dose) or 1,000–2,000 mcg a day for deficiency</td><td>Similar B12 levels to injections in trials; low-quality evidence</td></tr>
+<tr><td>Sublingual (under the tongue)</td><td>Mostly swallowed in the end, then absorbed as above</td><td>Same as tablets</td><td>No difference from swallowed tablets or injections in a 2025 review</td></tr>
+<tr><td>Injection (intramuscular)</td><td>Straight into the blood, no gut needed</td><td>Usual treatment for pernicious anaemia; severe deficiency; 1 mg doses</td><td>Reliable; needs a clinic visit or a trained person</td></tr>
+<tr><td>Nasal spray</td><td>Through the lining of the nose</td><td>Prescription product in some countries</td><td>Less common; ask your doctor</td></tr>
+</tbody></table></div>
+<h2>What the trials found: oral vs injection</h2>
+<p>The <strong>Cochrane review</strong> (2018) found three randomised trials with 153 people followed for three to four months. In two trials that used <strong>1,000 mcg a day by mouth</strong>, blood B12 levels were not meaningfully different from injections. A third trial using <strong>2,000 mcg a day</strong> found higher levels with tablets than with injections. Oral treatment cost less. The reviewers rated the evidence <strong>low quality</strong>, because the trials were few and small, and none measured symptoms such as tingling or tiredness.</p>
+<p>A larger 2025 meta-analysis pooled <strong>16 studies with 6,098 people</strong>. B12 levels rose and homocysteine fell with every route, and there was <strong>no significant difference between oral, sublingual and injected B12</strong>, including in older people and after stomach surgery. The authors noted high variation between studies and possible publication bias, so this is encouraging rather than final.</p>
+<h2>When injections are still the right call</h2>
+<p>Tablets are not the answer for everyone. Ask your doctor about injections, and do not switch on your own, if any of these apply:</p>
+<ul>
+<li><strong>Pernicious anaemia</strong>, where the body stops making intrinsic factor. Injections are the usual treatment, although daily oral doses of up to 2,000 mcg have also been used. It affects an estimated 2 to 3% of people over 65.</li>
+<li><strong>Nerve symptoms</strong> such as numbness, tingling, balance problems or memory changes, where doctors often want levels up quickly and reliably.</li>
+<li><strong>Stomach or bowel surgery</strong>, or conditions that affect the gut.</li>
+<li>You were <strong>prescribed injections</strong>. Follow that plan and ask before changing it.</li>
+</ul>
+<h2>Who is more likely to need extra B12</h2>
+<div class="tw"><table><thead><tr><th>Group</th><th>Why</th></tr></thead><tbody>
+<tr><td>Vegetarians and vegans</td><td>B12 comes almost only from animal foods; see <a href="/science/vitamin-b12-foods-vegetarian-india/">B12 foods for vegetarians in India</a></td></tr>
+<tr><td>People over 60</td><td>Atrophic gastritis, which reduces B12 release from food, affects an estimated 10 to 30% of people over 60</td></tr>
+<tr><td>People on metformin</td><td>Lowered blood B12 in short trials (by about 57 pmol/L in a meta-analysis)</td></tr>
+<tr><td>Long-term acid-reducing medicines</td><td>Deficiency usually takes at least two to three years of continuous use to develop</td></tr>
+</tbody></table></div>
+<p>For the symptoms and which blood tests to ask for, read <a href="/science/low-b12-signs-in-vegetarians/">signs of low B12 in vegetarians</a>.</p>
+<h2>Maintenance vs correction: two different doses</h2>
+<p>ICMR-NIN (2020) sets the B12 requirement for Indian adults at <strong>2.2 mcg a day</strong>, up from 1 mcg in 2010. A daily dose around that level is meant to <strong>keep</strong> normal levels in people who absorb B12 normally. Correcting a deficiency is different: that is where 1,000 to 2,000 mcg tablets or injections come in, under a doctor's care, with a repeat blood test.</p>
+<p>B12 is one of the safest vitamins at high doses. No upper limit has been set, and the Linus Pauling Institute notes that no toxic or adverse effects have been linked to large intakes in healthy people. In the Cochrane trials, 2 of 30 people in one oral group stopped early because of side effects.</p>
+<h2>Does the form of B12 matter?</h2>
+<p>Cyanocobalamin is the most common form in oral supplements and is well studied. Methylcobalamin and hydroxocobalamin are alternatives; the Linus Pauling Institute suggests them for people with kidney disease because of concerns about high-dose cyanocobalamin in that group. For everyone else, the dose and the route matter more than the form. See <a href="/ingredients/vitamin-b12-methylcobalamin/">methylcobalamin vs cyanocobalamin</a> for the details.</p>
+<p>One caution if you also take folic acid: high folic acid can hide the anaemia of B12 deficiency while nerve damage continues. Read <a href="/science/folate-vs-folic-acid/">folate vs folic acid</a>.</p>
+<h2>How the Super Routine Day Pack fits</h2>
+<p>The <a href="/day-pack/">Super Routine Day Pack</a> contains <strong>2.2 mcg of vitamin B12</strong> as cyanocobalamin, 100% of the Indian RDA, taken after breakfast. It is a maintenance dose, not a treatment. If you have a diagnosed deficiency, follow your doctor's tablet or injection plan; the Day Pack does not replace it. For timing, see <a href="/science/best-time-to-take-vitamin-d3-and-b12/">the best time to take vitamin D3 and B12</a>.</p>
+''',
+ "faq": [
+  ("Are B12 tablets as good as injections?", "For raising blood B12 levels, trials found high-dose tablets (1,000 to 2,000 mcg a day) worked about as well as injections, but the evidence is low in quality. People with pernicious anaemia, nerve symptoms or gut surgery should follow their doctor's advice, which is often injections."),
+  ("Is sublingual B12 better than a normal tablet?", "Not according to the evidence so far. A 2025 review of 16 studies found no significant difference between sublingual, swallowed and injected B12."),
+  ("How much B12 is absorbed from a 1,000 mcg tablet?", "About 1%, or roughly 10 mcg, by passive diffusion, according to the Linus Pauling Institute. That is still several times the Indian requirement of 2.2 mcg a day."),
+  ("How long do B12 tablets take to work?", "The trials comparing tablets with injections measured results after three to four months. Your doctor will usually repeat the blood test to check the response."),
+ ],
+ "sources": [S_COCHRANE_B12, S_MAZUR, S_LPI_B12, S_NIN],
+},
 # ---------------------------------------------------------------- FISH OIL SIDE EFFECTS
 {
  "path": SCI + "fish-oil-side-effects/", "crumb": "Fish Oil Side Effects", "crumbs": SCI_CRUMB,

@@ -346,7 +346,7 @@ FOOD_PAGES = [
 <h2>Look for the +F logo</h2>
 <p>FSSAI lets makers add vitamin B12, iron and folic acid to atta and rice. These packs carry a <strong>+F</strong> mark. Fortified milk and oil carry the same mark, but their added vitamins are A and D, not B12.</p>
 <h2>Do vegans and light dairy eaters need a supplement?</h2>
-<p>If you eat no dairy or eggs, yes: a fortified food or supplement is the only dependable source. If you have dairy most days, a small daily dose near 2.2 mcg is a simple safety net. Read about <a href="/ingredients/vitamin-b12-methylcobalamin/">methylcobalamin vs cyanocobalamin</a>, <a href="/science/low-b12-signs-in-vegetarians/">signs of low B12 and which tests to ask for</a>, and <a href="/science/best-time-to-take-vitamin-d3-and-b12/">the best time to take B12</a>. The <a href="/day-pack/">Super Routine Day Pack</a> has 2.2 mcg of vitamin B12.</p>
+<p>If you eat no dairy or eggs, yes: a fortified food or supplement is the only dependable source. If you have dairy most days, a small daily dose near 2.2 mcg is a simple safety net. Read about <a href="/ingredients/vitamin-b12-methylcobalamin/">methylcobalamin vs cyanocobalamin</a>, <a href="/science/low-b12-signs-in-vegetarians/">signs of low B12 and which tests to ask for</a>, <a href="/science/vitamin-b12-tablets-vs-injections/">whether B12 tablets work as well as injections</a>, and <a href="/science/best-time-to-take-vitamin-d3-and-b12/">the best time to take B12</a>. The <a href="/day-pack/">Super Routine Day Pack</a> has 2.2 mcg of vitamin B12.</p>
 ''',
  "faq": [
   ("Which fruit is rich in vitamin B12?", "None. Fruits do not contain vitamin B12. Vegetarian sources are milk, curd, paneer, cheese, eggs and foods with B12 added."),
