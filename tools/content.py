@@ -527,7 +527,81 @@ S_CHEAH = ("Cheah et al. (2021), PLoS One: effect of ashwagandha extract on slee
 S_LPI_B12 = ("Linus Pauling Institute, Oregon State University: Vitamin B12", "https://lpi.oregonstate.edu/mic/vitamins/vitamin-b12")
 S_COCHRANE_B12 = ("Wang et al. (2018), Cochrane Database of Systematic Reviews: oral vs intramuscular vitamin B12 for vitamin B12 deficiency", "https://doi.org/10.1002/14651858.CD004655.pub3")
 S_MAZUR = ("Mazur et al. (2025), Frontiers in Pharmacology: sublingual and oral vs intramuscular vitamin B12, systematic review and meta-analysis of 16 studies", "https://doi.org/10.3389/fphar.2025.1602976")
+S_OWEN = ("Owen et al. (2008), Nutritional Neuroscience: the combined effects of L-theanine and caffeine on cognitive performance and mood", "https://doi.org/10.1179/147683008X301513")
+S_GIESBRECHT = ("Giesbrecht et al. (2010), Nutritional Neuroscience: L-theanine and caffeine improve cognitive performance and subjective alertness", "https://doi.org/10.1179/147683010X12611460764840")
+S_HASKELL = ("Haskell et al. (2008), Biological Psychology: the effects of L-theanine, caffeine and their combination on cognition and mood", "https://doi.org/10.1016/j.biopsycho.2007.09.008")
+S_ROGERS = ("Rogers et al. (2008), Psychopharmacology: mood, blood pressure and cognitive effects of caffeine and theanine alone and together", "https://doi.org/10.1007/s00213-007-0938-1")
+S_PAYNE = ("Payne et al. (2025), Nutrition Reviews: tea, L-theanine or L-theanine plus caffeine on cognition, sleep and mood, systematic review and meta-analysis", "https://doi.org/10.1093/nutrit/nuaf054")
+S_EFSA_CAF = ("European Food Safety Authority: Caffeine", "https://www.efsa.europa.eu/en/topics/topic/caffeine")
 SCIENCE = [
+# ---------------------------------------------------------------- L-THEANINE AND CAFFEINE
+{
+ "path": SCI + "l-theanine-and-caffeine/", "crumb": "L-Theanine and Caffeine", "crumbs": SCI_CRUMB,
+ "schema_type": "Article", "published": "2027-01-02", "modified": "2027-01-02", "reviewed": "2027-01-02",
+ "about": "L-theanine taken with caffeine, tea and coffee",
+ "title": "L-Theanine and Caffeine: What Studies Show, Doses, Ratio",
+ "description": "Can you take L-theanine with coffee or chai? What the trials found, the doses and ratios they used, safe caffeine limits, and who should be careful.",
+ "h1": "L-theanine and caffeine: what the studies show, the doses used and who should be careful",
+ "blurb": "What the trials on L-theanine with caffeine found, the doses and ratios they used, how much caffeine is in coffee and tea, and the safe daily limits.",
+ "answer": "Yes, healthy adults can take L-theanine with coffee or tea. In small trials, <strong>L-theanine plus caffeine</strong> improved attention on demanding tasks and alertness for an hour or two more than either alone, and a 2025 meta-analysis found <strong>small-to-moderate</strong> benefits with wide uncertainty. Trials used roughly <strong>100 to 250 mg of L-theanine with 40 to 250 mg of caffeine</strong>. Keep total caffeine within <strong>400 mg a day</strong> (200 mg in pregnancy), the levels Europe's food safety authority considers safe.",
+ "facts": [("Doses in trials", "97–250 mg L-theanine"), ("Caffeine in trials", "40–250 mg"), ("Safe caffeine, adults", "Up to 400 mg/day"), ("Evidence", "Small, short trials")],
+ "body": '''
+<p>L-theanine is an amino acid found in tea leaves, and tea is the one drink that naturally contains both it and caffeine. That is why "L-theanine with coffee" has become a popular pairing. This guide looks at what the controlled trials actually measured, the doses they used, and what it means if your morning already includes chai or filter coffee. It uses the original trials on PubMed, a 2025 meta-analysis and the European Food Safety Authority's caffeine limits.</p>
+<h2>What the trials found</h2>
+<p>Most studies gave a single dose of L-theanine, caffeine, both or a placebo, then tested attention, memory and mood over the next one to two hours.</p>
+<div class="tw"><table><thead><tr><th>Study</th><th>People</th><th>Doses</th><th>Main finding</th></tr></thead><tbody>
+<tr><td>Giesbrecht 2010</td><td>44 young adults</td><td>97 mg L-theanine + 40 mg caffeine</td><td>Better accuracy when switching between tasks, more alert, less tired. No effect on visual search, reaction time or mental rotation</td></tr>
+<tr><td>Owen 2008</td><td>27 adults</td><td>100 mg L-theanine + 50 mg caffeine</td><td>Faster and more accurate task switching, less distracted on a memory task. Caffeine alone improved alertness</td></tr>
+<tr><td>Haskell 2008</td><td>Healthy adults, crossover</td><td>250 mg L-theanine + 150 mg caffeine</td><td>The pair improved several speed and accuracy measures and lowered headache and tiredness ratings. L-theanine alone slightly raised headache ratings</td></tr>
+<tr><td>Rogers 2008</td><td>48 adults</td><td>200 mg L-theanine + 250 mg caffeine</td><td>L-theanine blunted the rise in blood pressure from caffeine, but did not reduce the jitteriness caffeine caused</td></tr>
+</tbody></table></div>
+<p>A <strong>2025 systematic review and meta-analysis</strong> reviewed 50 randomised trials in healthy people, 15 of which could be pooled. In the first two hours, L-theanine plus caffeine did better than placebo on measures such as reaction time, vigilance and attention switching, with small-to-moderate effect sizes. The authors stressed that the confidence intervals were often wide, so the size and even the direction of some effects remain uncertain, and that more research with real tea and in everyday settings is needed.</p>
+<h2>How strong is the evidence?</h2>
+<div class="tw"><table><thead><tr><th>Claim you will see online</th><th>What the evidence supports</th></tr></thead><tbody>
+<tr><td>"Better focus"</td><td>Small, short-term gains on demanding attention tasks in lab tests. Moderate at best</td></tr>
+<tr><td>"No jitters"</td><td>Not shown. In the one trial that measured it, jitteriness from 250 mg caffeine was not reduced</td></tr>
+<tr><td>"No caffeine crash"</td><td>Not directly tested; most trials only followed people for 1 to 2 hours</td></tr>
+<tr><td>"Calmer blood pressure"</td><td>One trial found L-theanine blunted the blood pressure rise from a large caffeine dose</td></tr>
+<tr><td>"Works long term"</td><td>Unknown: almost all trials were single doses</td></tr>
+</tbody></table></div>
+<p>Two more cautions. The trials were small: 27 to 48 people in those above that report their size. And several were carried out by researchers working at a company that sells tea, which does not make them wrong but is worth knowing. Treat L-theanine with caffeine as a modest, reasonably safe pairing, not a proven brain booster.</p>
+<h2>How much caffeine is in coffee and tea?</h2>
+<p>To combine L-theanine with caffeine sensibly, you first need to know your caffeine. EFSA gives these typical figures:</p>
+<div class="tw"><table><thead><tr><th>Drink</th><th>Serving</th><th>Caffeine (about)</th></tr></thead><tbody>
+<tr><td>Filter coffee</td><td>200 ml cup</td><td>90 mg</td></tr>
+<tr><td>Espresso</td><td>60 ml</td><td>80 mg</td></tr>
+<tr><td>Black tea</td><td>220 ml cup</td><td>50 mg</td></tr>
+</tbody></table></div>
+<p>Indian chai is usually black tea boiled with milk, often in a smaller cup, so its caffeine varies with how much tea, how long it boils and the cup size. Two or three cups of chai and one filter coffee a day is well within the safe limit for most adults.</p>
+<h2>Safe caffeine limits</h2>
+<div class="tw"><table><thead><tr><th>Who</th><th>Considered safe by EFSA</th></tr></thead><tbody>
+<tr><td>Healthy adults, single dose</td><td>Up to 200 mg (about 3 mg per kg of body weight)</td></tr>
+<tr><td>Healthy adults, per day</td><td>Up to 400 mg, spread through the day</td></tr>
+<tr><td>Pregnant or breastfeeding women</td><td>Up to 200 mg a day</td></tr>
+<tr><td>Children and teenagers</td><td>3 mg per kg of body weight a day</td></tr>
+</tbody></table></div>
+<p>L-theanine does not change these limits. It does not cancel out caffeine, so count every cup, energy drink and caffeine tablet.</p>
+<h2>What dose and ratio did the studies use?</h2>
+<p>There is no established "best ratio". The trials above used between about <strong>1:1 and 2.5:1</strong> L-theanine to caffeine for the attention results (97 mg with 40 mg, 100 mg with 50 mg, 250 mg with 150 mg), and 200 mg with 250 mg in the blood pressure trial. The popular "2:1" rule of thumb sits inside that range, but no trial compared ratios head to head. For L-theanine on its own, studies of stress and sleep used 200 to 400 mg a day; see <a href="/ingredients/l-theanine-panax-ginseng/">L-theanine benefits and dose</a>.</p>
+<h2>Who should be careful</h2>
+<ul>
+<li><strong>Pregnant or breastfeeding women:</strong> keep caffeine within 200 mg a day, and ask your doctor before taking any L-theanine supplement.</li>
+<li><strong>Under 18:</strong> caffeine limits are lower, and L-theanine supplements are not meant for children.</li>
+<li><strong>Blood pressure medicines:</strong> in one trial L-theanine blunted the rise in blood pressure from caffeine. Ask your doctor if you take medicines for blood pressure.</li>
+<li><strong>Heart rhythm problems, anxiety or poor sleep:</strong> the caffeine is the bigger issue. Cut caffeine first; L-theanine was not shown to stop jitteriness.</li>
+</ul>
+<p>More on spacing supplements and drinks: <a href="/science/supplements-not-to-take-together/">supplements not to take together</a>.</p>
+<h2>How the Super Routine Day Pack fits</h2>
+<p>The <a href="/day-pack/">Super Routine Day Pack</a> contains <strong>200 mg of L-theanine</strong> and <strong>no caffeine</strong>, taken after breakfast. If you drink tea or coffee in the morning, you are combining the two, within the range the trials used. The Day Pack itself has not been tested as a combination with caffeine, so we make no claim about focus. If caffeine makes you jittery, the simplest fix is less caffeine. For what else belongs in the morning, read <a href="/science/best-supplements-to-take-in-the-morning/">the best supplements to take in the morning</a>, and for timing every nutrient, see <a href="/science/when-to-take-vitamins-chart/">when to take vitamins</a>.</p>
+''',
+ "faq": [
+  ("Can I take L-theanine with coffee?", "Yes, for most healthy adults. Trials combined 97 to 250 mg of L-theanine with 40 to 250 mg of caffeine in healthy adults. Keep total caffeine within 400 mg a day, or 200 mg in pregnancy."),
+  ("What is the best ratio of L-theanine to caffeine?", "No trial has compared ratios. The attention studies used about 1:1 to 2.5:1 L-theanine to caffeine, for example 100 mg with 50 mg, so the popular 2:1 rule falls within that range."),
+  ("Does L-theanine stop caffeine jitters?", "Not in the trial that tested it. L-theanine blunted the rise in blood pressure from 250 mg of caffeine, but people felt just as jittery. Less caffeine works better for jitters."),
+  ("Can I take L-theanine with chai?", "Yes. Tea already contains some L-theanine and caffeine, and a cup of black tea has about 50 mg of caffeine. Count your cups toward the 400 mg daily caffeine limit."),
+ ],
+ "sources": [S_PAYNE, S_GIESBRECHT, S_OWEN, S_HASKELL, S_ROGERS, S_EFSA_CAF],
+},
 # ---------------------------------------------------------------- ASHWAGANDHA ROOT VS LEAF
 {
  "path": SCI + "ashwagandha-root-vs-leaf-extract/", "crumb": "Ashwagandha Root vs Leaf", "crumbs": SCI_CRUMB,
